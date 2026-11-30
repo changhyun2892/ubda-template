@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-11-27 17:47 KST",
+    "checked_at": "2026-11-30 18:10 KST",
     "corp_code": "00164788",
     "reports_total": 19,
     "new_reports": [],
@@ -15,26 +15,26 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-11-27 17:48 KST",
-    "rows": 952,
-    "last_date": "2026-11-27",
-    "last_close": 339000,
+    "checked_at": "2026-11-30 18:10 KST",
+    "rows": 953,
+    "last_date": "2026-11-30",
+    "last_close": 357000,
     "source": "Yahoo Finance 012330.KS 일봉 (분할 반영 종가)",
     "index": "^KS11"
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-11-27 17:48 KST",
+    "checked_at": "2026-11-30 18:10 KST",
     "spike_days": 34,
     "with_major_disclosure": 9,
-    "news_total": 745,
-    "disclosures_total": 607,
+    "news_total": 762,
+    "disclosures_total": 608,
     "disclosures_new": 1,
     "rule": "시장 대비 = 등락률 − 베타×시장지수 등락률(베타는 직전 250거래일, 수정주가). |시장 대비| ≥ 평소 변동폭의 2.5배 또는 ≥ 5.0%, 연도별 상위 10일"
   },
   "search": {
     "status": "성공",
-    "checked_at": "2026-11-27 17:48 KST",
+    "checked_at": "2026-11-30 18:10 KST",
     "rows": 615,
     "groups": [
       "현대모비스",
@@ -46,31 +46,31 @@
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-11-27 17:48 KST",
-    "new": 23,
-    "total": 745,
+    "checked_at": "2026-11-30 18:10 KST",
+    "new": 17,
+    "total": 762,
     "first": "2026-11-03 21:43",
-    "pages": 6,
+    "pages": 8,
     "source": "NAVER API HUB 뉴스 검색 (제목에 회사명 포함 기사만)"
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-11-27 17:47 KST",
+    "checked_at": "2026-11-30 18:10 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-11-27 17:48 KST",
-    "rows": 935,
-    "as_of": "2026-11-27",
-    "per": 9.09,
-    "pbr": 0.606
+    "checked_at": "2026-11-30 18:10 KST",
+    "rows": 936,
+    "as_of": "2026-11-30",
+    "per": 9.57,
+    "pbr": 0.638
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-11-27 17:47 KST",
+    "checked_at": "2026-11-30 18:10 KST",
     "matched": 56,
     "total": 56,
     "message": ""
