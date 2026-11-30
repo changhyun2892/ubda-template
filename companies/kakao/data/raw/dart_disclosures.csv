@@ -870,3 +870,6 @@ rcept_no,rcept_dt,report_nm,flr_nm,rm,category,viewer_url
 20261125000540,20261125,대규모기업집단현황공시[분기별공시(대표회사용)],카카오,공,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000540
 20261127001321,20261127,자기주식취득결과보고서,카카오,,자기주식,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001321
 20261127800597,20261127,[기재정정]주식소각결정,카카오,유,자기주식,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800597
+20261130001358,20261130,주요사항보고서(자기주식처분결정),카카오,,자기주식,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001358
+20261130001555,20261130,특수관계인과의내부거래,카카오,공,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001555
+20261130800662,20261130,주식소각결정,카카오,유,자기주식,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800662
