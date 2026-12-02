@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-11-30 18:08 KST",
+    "checked_at": "2026-12-02 14:00 KST",
     "corp_code": "00126371",
     "reports_total": 17,
     "new_reports": [],
@@ -15,62 +15,62 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-11-30 18:08 KST",
-    "rows": 953,
-    "last_date": "2026-11-30",
-    "last_close": 915000,
+    "checked_at": "2026-12-02 14:00 KST",
+    "rows": 955,
+    "last_date": "2026-12-02",
+    "last_close": 1005000,
     "source": "Yahoo Finance 009150.KS 일봉 (분할 반영 종가)",
     "index": "^KS11"
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-11-30 18:08 KST",
+    "checked_at": "2026-12-02 14:00 KST",
     "spike_days": 30,
     "with_major_disclosure": 4,
-    "news_total": 717,
-    "disclosures_total": 334,
-    "disclosures_new": 1,
+    "news_total": 767,
+    "disclosures_total": 337,
+    "disclosures_new": 3,
     "rule": "시장 대비 = 등락률 − 베타×시장지수 등락률(베타는 직전 250거래일, 수정주가). |시장 대비| ≥ 평소 변동폭의 2.5배 또는 ≥ 5.0%, 연도별 상위 10일"
   },
   "search": {
     "status": "성공",
-    "checked_at": "2026-11-30 18:08 KST",
-    "rows": 615,
+    "checked_at": "2026-12-02 14:00 KST",
+    "rows": 618,
     "groups": [
       "삼성전기",
       "LG전자",
       "삼성전자"
     ],
-    "last_period": "2026-11-23",
+    "last_period": "2026-11-30",
     "source": "NAVER API HUB 검색어 트렌드 (주 단위, 상대 비율)"
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-11-30 18:08 KST",
-    "new": 17,
-    "total": 717,
+    "checked_at": "2026-12-02 14:00 KST",
+    "new": 50,
+    "total": 767,
     "first": "2026-11-11 06:22",
     "pages": 10,
     "source": "NAVER API HUB 뉴스 검색 (제목에 회사명 포함 기사만)"
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-11-30 18:08 KST",
+    "checked_at": "2026-12-02 14:00 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-11-30 18:08 KST",
-    "rows": 910,
-    "as_of": "2026-11-30",
-    "per": 55.02,
-    "pbr": 6.766
+    "checked_at": "2026-12-02 14:00 KST",
+    "rows": 912,
+    "as_of": "2026-12-02",
+    "per": 60.43,
+    "pbr": 7.431
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-11-30 18:08 KST",
+    "checked_at": "2026-12-02 14:00 KST",
     "matched": 55,
     "total": 55,
     "message": ""
