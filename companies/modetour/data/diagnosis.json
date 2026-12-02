@@ -1,5 +1,5 @@
 {
- "built_at": "2026-11-30 18:12 KST",
+ "built_at": "2026-12-02 14:02 KST",
  "method": "같은 산업 기업 사이 백분위(0~100, 50 = 가운데) · 성향별 가중치는 UBDA가 임의로 정한 기준 · 투자 권유 아님",
  "weights": {
   "stable": {
@@ -68,7 +68,7 @@
   },
   "value": {
    "label": "가격 매력",
-   "score": 11,
+   "score": 6,
    "factors": [
     "per",
     "pbr"
@@ -120,9 +120,9 @@
   "neutral": {
    "label": "위험중립형",
    "focus": "수익성과 가격의 균형",
-   "score": 43,
+   "score": 41,
    "level": "보통",
-   "comment": "ROE 17.7%(업종 10곳 중 3위)는 강점, PER 49.0배(업종 8곳 중 8위)는 확인할 지점",
+   "comment": "ROE 17.7%(업종 10곳 중 3위)는 강점, PER 48.9배(업종 8곳 중 8위)는 확인할 지점",
    "parts": [
     {
      "key": "axis:profit",
@@ -136,7 +136,7 @@
      "key": "axis:value",
      "label": "가격 매력",
      "weight": 0.3,
-     "score": 11,
+     "score": 6,
      "best": "pbr",
      "worst": "per"
     },
@@ -302,8 +302,8 @@
   },
   "per": {
    "label": "PER",
-   "value": 49.04,
-   "text": "49.0배",
+   "value": 48.9,
+   "text": "48.9배",
    "pctile": 0,
    "rank": 8,
    "n": 8,
@@ -311,17 +311,17 @@
   },
   "pbr": {
    "label": "PBR",
-   "value": 2.039,
-   "text": "2.04배",
-   "pctile": 22,
-   "rank": 8,
+   "value": 2.033,
+   "text": "2.03배",
+   "pctile": 11,
+   "rank": 9,
    "n": 10,
    "higher_better": false
   },
   "div_yield": {
    "label": "배당수익률",
-   "value": 3.365,
-   "text": "3.37%",
+   "value": 3.375,
+   "text": "3.38%",
    "pctile": 75,
    "rank": 3,
    "n": 9,
@@ -329,7 +329,7 @@
   },
   "vol_1y": {
    "label": "주가 변동성(연환산)",
-   "value": 51.53756544895184,
+   "value": 51.51737826382755,
    "text": "51.5%",
    "pctile": 44,
    "rank": 6,
@@ -347,13 +347,13 @@
   },
   "ret_1y": {
    "label": "1년 시장 대비 수익률",
-   "value": 21.314109338023624,
-   "text": "+21.3%p",
+   "value": 21.900280264454665,
+   "text": "+21.9%p",
    "pctile": 100,
    "rank": 1,
    "n": 10,
    "higher_better": true
   }
  },
- "stock_asof": "2026-11-30"
+ "stock_asof": "2026-12-02"
 }
