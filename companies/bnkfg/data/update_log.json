@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-11-30 18:08 KST",
+    "checked_at": "2026-12-02 13:57 KST",
     "corp_code": "00858364",
     "reports_total": 17,
     "new_reports": [],
@@ -15,16 +15,16 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-11-30 18:08 KST",
-    "rows": 953,
-    "last_date": "2026-11-30",
-    "last_close": 12550,
+    "checked_at": "2026-12-02 13:57 KST",
+    "rows": 955,
+    "last_date": "2026-12-02",
+    "last_close": 13000,
     "source": "Yahoo Finance 138930.KS 일봉 (분할 반영 종가)",
     "index": "^KS11"
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-11-30 18:08 KST",
+    "checked_at": "2026-12-02 13:57 KST",
     "spike_days": 26,
     "with_major_disclosure": 12,
     "news_total": 120,
@@ -34,20 +34,20 @@
   },
   "search": {
     "status": "성공",
-    "checked_at": "2026-11-30 18:08 KST",
-    "rows": 543,
+    "checked_at": "2026-12-02 13:57 KST",
+    "rows": 546,
     "groups": [
       "BNK금융지주",
       "JB금융지주",
       "iM금융지주"
     ],
-    "last_period": "2026-11-23",
+    "last_period": "2026-11-30",
     "source": "NAVER API HUB 검색어 트렌드 (주 단위, 상대 비율)"
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-11-30 18:08 KST",
-    "new": 1,
+    "checked_at": "2026-12-02 13:57 KST",
+    "new": 0,
     "total": 120,
     "first": "2026-09-18 08:38",
     "pages": 5,
@@ -55,22 +55,22 @@
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-11-30 18:08 KST",
+    "checked_at": "2026-12-02 13:57 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-11-30 18:08 KST",
-    "rows": 740,
-    "as_of": "2026-11-30",
-    "per": 5.77,
-    "pbr": 0.35
+    "checked_at": "2026-12-02 13:57 KST",
+    "rows": 742,
+    "as_of": "2026-12-02",
+    "per": 5.98,
+    "pbr": 0.363
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-11-30 18:08 KST",
+    "checked_at": "2026-12-02 13:57 KST",
     "matched": 48,
     "total": 48,
     "message": ""

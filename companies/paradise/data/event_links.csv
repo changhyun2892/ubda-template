@@ -28,8 +28,6 @@ date,rcept_dt,category,major,report_nm,flr_nm,rcept_no,viewer_url
 2025-11-11,20251111,기타,,타인에대한담보제공결정,파라다이스,20251111800638,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251111800638
 2026-02-04,20260203,실적,Y,연결재무제표기준영업(잠정)실적(공정공시),파라다이스,20260203800729,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260203800729
 2026-03-04,20260304,실적,Y,연결재무제표기준영업(잠정)실적(공정공시),파라다이스,20260304800954,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260304800954
-2026-03-19,20260319,정기보고서,Y,사업보고서 (2025.12),파라다이스,20260319001270,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319001270
-2026-03-19,20260319,기타,,감사보고서제출,파라다이스,20260319800703,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319800703
 2026-04-03,20260402,기타,,임원ㆍ주요주주특정증권등소유상황보고서,국민연금공단,20260402002015,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260402002015
 2026-04-03,20260402,실적,Y,연결재무제표기준영업(잠정)실적(공정공시),파라다이스,20260402800944,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260402800944
 2026-06-04,20260602,기타,,주식등의대량보유상황보고서(일반),파라다이스글로벌,20260602000287,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260602000287
@@ -48,3 +46,22 @@ date,rcept_dt,category,major,report_nm,flr_nm,rcept_no,viewer_url
 2026-11-19,20261119,보도,,파라다이스 10.22% 급등…3분기 영업이익 641억원,job-post.co.kr,,https://www.job-post.co.kr/news/articleView.html?idxno=239632
 2026-11-19,20261119,보도,,"[특징주] 파라다이스, 중국인 방한 기대감·3분기 실적 호조에 10%대 급...",widedaily.com,,https://www.widedaily.com/news/articleView.html?idxno=304196
 2026-11-19,20261119,보도,,"파라다이스시티, 겨울 미식 프로모션…7개 식음업장서 시즌 메뉴 운영",megaeconomy.co.kr,,https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065601281430336
+2026-12-01,20261128,보도,,"파라다이스, 겨울 미식 메뉴 강화…호텔 식음업장 계절 수요 공략",megaeconomy.co.kr,,https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065581921689290
+2026-12-01,20261128,보도,,"파라다이스시티·파라다이스 호텔 부산, 겨울 시즌 신메뉴 선보여",gukjenews.com,,https://www.gukjenews.com/news/articleView.html?idxno=3766057
+2026-12-01,20261128,보도,,객실점유율 73% 돌파…파라다이스 하얏트 리젠시 인수 효과 나타났다,pinpointnews.co.kr,,https://www.pinpointnews.co.kr/news/articleView.html?idxno=509155
+2026-12-01,20261129,보도,,"파라다이스, 겨울 제철 식재료 활용 시즌 메뉴 출시…연말 미식 수요 공...",thepublic.kr,,https://www.thepublic.kr/news/articleView.html?idxno=328862
+2026-12-01,20261129,보도,,파라다이스 지속가능경영보고서 美 LACP 금상,sportsworldi.com,,https://n.news.naver.com/mnews/article/396/0000762311?sid=103
+2026-12-01,20261130,보도,,"파라다이스복지재단, 발달장애인 가족 돌봄 지원…내년에도 지속",paxetv.com,,http://www.paxetv.com/news/articleView.html?idxno=288190
+2026-12-01,20261130,보도,,발달장애 자녀 돌보는 어머니에 쉼을… 파라다이스복지재단 ‘안녕 프로...,view.asiae.co.kr,,https://n.news.naver.com/mnews/article/277/0005849480?sid=102
+2026-12-01,20261130,보도,,"파라다이스복지재단, 발달장애자녀 어머니 위한 '2026 안녕 프로젝트' 성...",newsdream.kr,,http://www.newsdream.kr/news/articleView.html?idxno=123273
+2026-12-01,20261130,보도,,"파라다이스복지재단, 발달장애인 가족 돌봄 부담 완화 나선다…어머니...",megaeconomy.co.kr,,https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065589255729567
+2026-12-01,20261130,보도,,지배구조 B에서 A로…파라다이스 ESG 경영의 변곡점,asiatoday.co.kr,,https://www.asiatoday.co.kr/kn/view.php?key=20261130010011625
+2026-12-01,20261130,보도,,"파라다이스복지재단, 엄마에게도 안녕을 묻다 [PS]",sports.donga.com,,https://n.news.naver.com/mnews/article/382/0001307598?sid=102
+2026-12-01,20261130,보도,,"""돌보는 사람에게도 돌봄을""...파라다이스복지재단, '2026 안녕 프로젝트...",hbnpress.com,,https://hbnpress.com/news/view/1065598947730665
+2026-12-01,20261130,보도,,"넥슨, '낙원 라스트 파라다이스' 총기류 얻기 어려워진다",greened.kr,,https://www.greened.kr/news/articleView.html?idxno=355977
+2026-12-01,20261130,보도,,"발달장애 자녀 돌봄에 지친 어머니의 쉼…파라다이스복지재단, 돌봄가족...",sportschosun.com,,https://n.news.naver.com/mnews/article/076/0004471033?sid=103
+2026-12-01,20261201,보도,,파라다이스 30일 3.31% 하락…종가 1만1380원,vegannews.co.kr,,https://www.vegannews.co.kr/news/article.html?no=414163
+2026-12-01,20261201,보도,,파라다이스 9640원으로 하락…장중 1만원 아래,job-post.co.kr,,https://www.job-post.co.kr/news/articleView.html?idxno=242144
+2026-12-01,20261201,보도,,"[여행브리핑] 파라다이스시티, 크리스마스 프로모션 外",asiatoday.co.kr,,https://www.asiatoday.co.kr/kn/view.php?key=20261201010000256
+2026-12-01,20261201,보도,,"이익 돌아온 파라다이스, 확장 비용은 '현재진행형'",bloter.net,,https://n.news.naver.com/mnews/article/293/0000094095?sid=101
+2026-12-01,20261201,보도,,"파라다이스 주가, 12월 1일 애프터마켓 9,750원 14.32% 하락",joongangenews.com,,https://www.joongangenews.com/news/articleView.html?idxno=567951
