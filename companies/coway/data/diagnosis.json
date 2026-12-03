@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-02 14:02 KST",
+ "built_at": "2026-12-03 18:28 KST",
  "method": "같은 산업 기업 사이 백분위(0~100, 50 = 가운데) · 성향별 가중치는 UBDA가 임의로 정한 기준 · 투자 권유 아님",
  "weights": {
   "stable": {
@@ -68,7 +68,7 @@
   },
   "value": {
    "label": "가격 매력",
-   "score": 38,
+   "score": 44,
    "factors": [
     "per",
     "pbr"
@@ -79,9 +79,9 @@
   "stable": {
    "label": "안정형",
    "focus": "재무 안정·배당·주가 변동",
-   "score": 66,
-   "level": "높음",
-   "comment": "주가 변동성(연환산) 41.0%(업종 10곳 중 2위)는 강점, 배당수익률 1.35%(업종 9곳 중 6위)는 확인할 지점",
+   "score": 64,
+   "level": "보통",
+   "comment": "부채비율 94%(업종 10곳 중 3위)는 강점, 배당수익률 1.31%(업종 9곳 중 6위)는 확인할 지점",
    "parts": [
     {
      "key": "axis:stable",
@@ -103,7 +103,7 @@
      "key": "vol_1y",
      "label": "주가 변동성(연환산)",
      "weight": 0.25,
-     "score": 89,
+     "score": 78,
      "best": "vol_1y",
      "worst": "vol_1y"
     },
@@ -120,9 +120,9 @@
   "neutral": {
    "label": "위험중립형",
    "focus": "수익성과 가격의 균형",
-   "score": 64,
-   "level": "보통",
-   "comment": "영업이익률 17.7%(업종 10곳 중 2위)는 강점, PBR 1.83배(업종 10곳 중 7위)는 확인할 지점",
+   "score": 65,
+   "level": "높음",
+   "comment": "영업이익률 17.7%(업종 10곳 중 2위) 등 이 성향이 보는 지표가 업종 중간 이상",
    "parts": [
     {
      "key": "axis:profit",
@@ -136,9 +136,9 @@
      "key": "axis:value",
      "label": "가격 매력",
      "weight": 0.3,
-     "score": 38,
-     "best": "per",
-     "worst": "pbr"
+     "score": 44,
+     "best": "pbr",
+     "worst": "per"
     },
     {
      "key": "axis:growth",
@@ -161,7 +161,7 @@
   "active": {
    "label": "적극투자형",
    "focus": "성장과 주가 흐름",
-   "score": 70,
+   "score": 73,
    "level": "높음",
    "comment": "매출 증가율 15.2%(업종 10곳 중 2위) 등 이 성향이 보는 지표가 업종 중간 이상 · 2023년 이후 주가 급변일 38일",
    "parts": [
@@ -177,7 +177,7 @@
      "key": "ret_1y",
      "label": "1년 시장 대비 수익률",
      "weight": 0.3,
-     "score": 67,
+     "score": 78,
      "best": "ret_1y",
      "worst": "ret_1y"
     },
@@ -302,8 +302,8 @@
   },
   "per": {
    "label": "PER",
-   "value": 10.93,
-   "text": "10.9배",
+   "value": 11.24,
+   "text": "11.2배",
    "pctile": 43,
    "rank": 5,
    "n": 8,
@@ -311,17 +311,17 @@
   },
   "pbr": {
    "label": "PBR",
-   "value": 1.828,
-   "text": "1.83배",
-   "pctile": 33,
-   "rank": 7,
+   "value": 1.879,
+   "text": "1.88배",
+   "pctile": 44,
+   "rank": 6,
    "n": 10,
    "higher_better": false
   },
   "div_yield": {
    "label": "배당수익률",
-   "value": 1.347,
-   "text": "1.35%",
+   "value": 1.31,
+   "text": "1.31%",
    "pctile": 38,
    "rank": 6,
    "n": 9,
@@ -329,10 +329,10 @@
   },
   "vol_1y": {
    "label": "주가 변동성(연환산)",
-   "value": 41.01824683088959,
-   "text": "41.0%",
-   "pctile": 89,
-   "rank": 2,
+   "value": 40.89907379811729,
+   "text": "40.9%",
+   "pctile": 78,
+   "rank": 3,
    "n": 10,
    "higher_better": false
   },
@@ -347,13 +347,13 @@
   },
   "ret_1y": {
    "label": "1년 시장 대비 수익률",
-   "value": -20.045087040415453,
-   "text": "-20.0%p",
-   "pctile": 67,
-   "rank": 4,
+   "value": -16.09280904399808,
+   "text": "-16.1%p",
+   "pctile": 78,
+   "rank": 3,
    "n": 10,
    "higher_better": true
   }
  },
- "stock_asof": "2026-12-02"
+ "stock_asof": "2026-12-03"
 }

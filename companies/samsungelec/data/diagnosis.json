@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-02 14:02 KST",
+ "built_at": "2026-12-03 18:28 KST",
  "method": "같은 산업 기업 사이 백분위(0~100, 50 = 가운데) · 성향별 가중치는 UBDA가 임의로 정한 기준 · 투자 권유 아님",
  "weights": {
   "stable": {
@@ -79,9 +79,9 @@
   "stable": {
    "label": "안정형",
    "focus": "재무 안정·배당·주가 변동",
-   "score": 78,
+   "score": 82,
    "level": "높음",
-   "comment": "부채비율 30%(업종 7곳 중 2위) 등 이 성향이 보는 지표가 업종 중간 이상",
+   "comment": "배당수익률 0.83%(업종 7곳 중 1위) 등 이 성향이 보는 지표가 업종 중간 이상",
    "parts": [
     {
      "key": "axis:stable",
@@ -95,7 +95,7 @@
      "key": "div_yield",
      "label": "배당수익률",
      "weight": 0.25,
-     "score": 83,
+     "score": 100,
      "best": "div_yield",
      "worst": "div_yield"
     },
@@ -122,7 +122,7 @@
    "focus": "수익성과 가격의 균형",
    "score": 74,
    "level": "높음",
-   "comment": "PER 6.0배(업종 6곳 중 2위) 등 이 성향이 보는 지표가 업종 중간 이상",
+   "comment": "PER 6.2배(업종 6곳 중 2위) 등 이 성향이 보는 지표가 업종 중간 이상",
    "parts": [
     {
      "key": "axis:profit",
@@ -302,8 +302,8 @@
   },
   "per": {
    "label": "PER",
-   "value": 6.01,
-   "text": "6.0배",
+   "value": 6.2,
+   "text": "6.2배",
    "pctile": 80,
    "rank": 2,
    "n": 6,
@@ -311,8 +311,8 @@
   },
   "pbr": {
    "label": "PBR",
-   "value": 2.114,
-   "text": "2.11배",
+   "value": 2.18,
+   "text": "2.18배",
    "pctile": 67,
    "rank": 3,
    "n": 7,
@@ -320,16 +320,16 @@
   },
   "div_yield": {
    "label": "배당수익률",
-   "value": 0.856,
-   "text": "0.86%",
-   "pctile": 83,
-   "rank": 2,
+   "value": 0.83,
+   "text": "0.83%",
+   "pctile": 100,
+   "rank": 1,
    "n": 7,
    "higher_better": true
   },
   "vol_1y": {
    "label": "주가 변동성(연환산)",
-   "value": 79.26707071995726,
+   "value": 79.30444591736442,
    "text": "79.3%",
    "pctile": 83,
    "rank": 2,
@@ -338,7 +338,7 @@
   },
   "mdd_1y": {
    "label": "1년 최대 낙폭",
-   "value": -52.041161326509446,
+   "value": -52.04115728424161,
    "text": "-52.0%",
    "pctile": 100,
    "rank": 1,
@@ -347,13 +347,13 @@
   },
   "ret_1y": {
    "label": "1년 시장 대비 수익률",
-   "value": 59.21751621429401,
-   "text": "+59.2%p",
+   "value": 60.53847913637129,
+   "text": "+60.5%p",
    "pctile": 50,
    "rank": 4,
    "n": 7,
    "higher_better": true
   }
  },
- "stock_asof": "2026-12-02"
+ "stock_asof": "2026-12-03"
 }
