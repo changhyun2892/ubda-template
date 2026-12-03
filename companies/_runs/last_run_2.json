@@ -1,5 +1,5 @@
 {
- "started_at": "2026-12-02 13:56:44 KST",
+ "started_at": "2026-12-03 18:24:13 KST",
  "steps": [
   "collect",
   "shares",
@@ -14,55 +14,9 @@
   "verify"
  ],
  "companies": {
-  "bgfretail": {
-   "collect": {
-    "sec": 1.5,
-    "result": 0
-   },
-   "shares": {
-    "sec": 0.1,
-    "result": 0
-   },
-   "text": {
-    "sec": 0.1,
-    "result": 0
-   },
-   "fincheck": {
-    "sec": 0.1,
-    "result": 0
-   },
-   "stock": {
-    "sec": 0.6,
-    "result": 0
-   },
-   "search": {
-    "sec": 2.3,
-    "result": 0
-   },
-   "news": {
-    "sec": 12.0,
-    "result": 0
-   },
-   "events": {
-    "sec": 0.9,
-    "result": 0
-   },
-   "valuation": {
-    "sec": 0.1,
-    "result": 0
-   },
-   "build": {
-    "sec": 0.2,
-    "result": 0
-   },
-   "verify": {
-    "sec": 0.1,
-    "result": 0
-   }
-  },
   "classys": {
    "collect": {
-    "sec": 1.0,
+    "sec": 1.1,
     "result": 0
    },
    "shares": {
@@ -74,19 +28,19 @@
     "result": 0
    },
    "fincheck": {
-    "sec": 0.1,
+    "sec": 0.2,
     "result": 0
    },
    "stock": {
-    "sec": 0.6,
+    "sec": 0.3,
     "result": 0
    },
    "search": {
-    "sec": 1.3,
+    "sec": 1.6,
     "result": 0
    },
    "news": {
-    "sec": 3.7,
+    "sec": 3.6,
     "result": 0
    },
    "events": {
@@ -98,7 +52,7 @@
     "result": 0
    },
    "build": {
-    "sec": 0.2,
+    "sec": 0.3,
     "result": 0
    },
    "verify": {
@@ -128,11 +82,11 @@
     "result": 0
    },
    "search": {
-    "sec": 1.3,
+    "sec": 1.5,
     "result": 0
    },
    "news": {
-    "sec": 11.8,
+    "sec": 12.1,
     "result": 0
    },
    "events": {
@@ -144,7 +98,7 @@
     "result": 0
    },
    "build": {
-    "sec": 0.2,
+    "sec": 0.3,
     "result": 0
    },
    "verify": {
@@ -170,7 +124,7 @@
     "result": 0
    },
    "stock": {
-    "sec": 0.4,
+    "sec": 0.2,
     "result": 0
    },
    "search": {
@@ -178,7 +132,7 @@
     "result": 0
    },
    "news": {
-    "sec": 12.3,
+    "sec": 12.1,
     "result": 0
    },
    "events": {
@@ -190,7 +144,7 @@
     "result": 0
    },
    "build": {
-    "sec": 0.4,
+    "sec": 0.5,
     "result": 0
    },
    "verify": {
@@ -200,7 +154,7 @@
   },
   "hanon": {
    "collect": {
-    "sec": 1.1,
+    "sec": 1.2,
     "result": 0
    },
    "shares": {
@@ -216,11 +170,11 @@
     "result": 0
    },
    "stock": {
-    "sec": 0.4,
+    "sec": 0.2,
     "result": 0
    },
    "search": {
-    "sec": 1.3,
+    "sec": 1.4,
     "result": 0
    },
    "news": {
@@ -228,7 +182,7 @@
     "result": 0
    },
    "events": {
-    "sec": 1.1,
+    "sec": 1.0,
     "result": 0
    },
    "valuation": {
@@ -258,11 +212,11 @@
     "result": 0
    },
    "fincheck": {
-    "sec": 0.1,
+    "sec": 0.2,
     "result": 0
    },
    "stock": {
-    "sec": 0.4,
+    "sec": 0.2,
     "result": 0
    },
    "search": {
@@ -270,11 +224,11 @@
     "result": 0
    },
    "news": {
-    "sec": 2.5,
+    "sec": 3.6,
     "result": 0
    },
    "events": {
-    "sec": 0.9,
+    "sec": 1.0,
     "result": 0
    },
    "valuation": {
@@ -292,7 +246,7 @@
   },
   "imfg": {
    "collect": {
-    "sec": 1.2,
+    "sec": 1.6,
     "result": 0
    },
    "shares": {
@@ -304,11 +258,11 @@
     "result": 0
    },
    "fincheck": {
-    "sec": 0.1,
+    "sec": 0.2,
     "result": 0
    },
    "stock": {
-    "sec": 0.3,
+    "sec": 0.2,
     "result": 0
    },
    "search": {
@@ -316,11 +270,11 @@
     "result": 0
    },
    "news": {
-    "sec": 12.0,
+    "sec": 12.7,
     "result": 0
    },
    "events": {
-    "sec": 0.9,
+    "sec": 1.0,
     "result": 0
    },
    "valuation": {
@@ -338,7 +292,7 @@
   },
   "jusung": {
    "collect": {
-    "sec": 1.2,
+    "sec": 1.3,
     "result": 0
    },
    "shares": {
@@ -350,23 +304,23 @@
     "result": 0
    },
    "fincheck": {
-    "sec": 0.1,
+    "sec": 0.2,
     "result": 0
    },
    "stock": {
-    "sec": 0.3,
+    "sec": 0.2,
     "result": 0
    },
    "search": {
-    "sec": 1.6,
+    "sec": 1.3,
     "result": 0
    },
    "news": {
-    "sec": 11.9,
+    "sec": 12.0,
     "result": 0
    },
    "events": {
-    "sec": 0.9,
+    "sec": 1.1,
     "result": 0
    },
    "valuation": {
@@ -374,7 +328,7 @@
     "result": 0
    },
    "build": {
-    "sec": 0.2,
+    "sec": 0.3,
     "result": 0
    },
    "verify": {
@@ -384,7 +338,7 @@
   },
   "kgm": {
    "collect": {
-    "sec": 1.0,
+    "sec": 1.2,
     "result": 0
    },
    "shares": {
@@ -396,15 +350,15 @@
     "result": 0
    },
    "fincheck": {
-    "sec": 0.1,
+    "sec": 0.2,
     "result": 0
    },
    "stock": {
-    "sec": 0.3,
+    "sec": 0.2,
     "result": 0
    },
    "search": {
-    "sec": 1.2,
+    "sec": 1.3,
     "result": 0
    },
    "news": {
@@ -420,7 +374,7 @@
     "result": 0
    },
    "build": {
-    "sec": 0.2,
+    "sec": 0.3,
     "result": 0
    },
    "verify": {
@@ -442,23 +396,23 @@
     "result": 0
    },
    "fincheck": {
-    "sec": 0.1,
+    "sec": 0.2,
     "result": 0
    },
    "stock": {
-    "sec": 0.3,
+    "sec": 0.2,
     "result": 0
    },
    "search": {
-    "sec": 1.2,
+    "sec": 1.4,
     "result": 0
    },
    "news": {
-    "sec": 12.0,
+    "sec": 12.2,
     "result": 0
    },
    "events": {
-    "sec": 0.9,
+    "sec": 1.0,
     "result": 0
    },
    "valuation": {
@@ -496,7 +450,7 @@
     "result": 0
    },
    "search": {
-    "sec": 1.4,
+    "sec": 1.3,
     "result": 0
    },
    "news": {
@@ -512,7 +466,7 @@
     "result": 0
    },
    "build": {
-    "sec": 0.2,
+    "sec": 0.3,
     "result": 0
    },
    "verify": {
@@ -522,7 +476,7 @@
   },
   "naver": {
    "collect": {
-    "sec": 1.0,
+    "sec": 1.1,
     "result": 0
    },
    "shares": {
@@ -534,7 +488,7 @@
     "result": 0
    },
    "fincheck": {
-    "sec": 0.1,
+    "sec": 0.2,
     "result": 0
    },
    "stock": {
@@ -546,11 +500,11 @@
     "result": 0
    },
    "news": {
-    "sec": 11.8,
+    "sec": 12.1,
     "result": 0
    },
    "events": {
-    "sec": 1.1,
+    "sec": 1.3,
     "result": 0
    },
    "valuation": {
@@ -558,7 +512,7 @@
     "result": 0
    },
    "build": {
-    "sec": 0.3,
+    "sec": 0.4,
     "result": 0
    },
    "verify": {
@@ -580,7 +534,7 @@
     "result": 0
    },
    "fincheck": {
-    "sec": 0.1,
+    "sec": 0.2,
     "result": 0
    },
    "stock": {
@@ -592,7 +546,7 @@
     "result": 0
    },
    "news": {
-    "sec": 7.3,
+    "sec": 3.6,
     "result": 0
    },
    "events": {
@@ -604,7 +558,7 @@
     "result": 0
    },
    "build": {
-    "sec": 0.2,
+    "sec": 0.3,
     "result": 0
    },
    "verify": {
@@ -630,11 +584,11 @@
     "result": 0
    },
    "stock": {
-    "sec": 0.4,
+    "sec": 0.2,
     "result": 0
    },
    "search": {
-    "sec": 1.1,
+    "sec": 1.2,
     "result": 0
    },
    "news": {
@@ -642,7 +596,7 @@
     "result": 0
    },
    "events": {
-    "sec": 1.1,
+    "sec": 1.2,
     "result": 0
    },
    "valuation": {
@@ -650,7 +604,7 @@
     "result": 0
    },
    "build": {
-    "sec": 0.2,
+    "sec": 0.4,
     "result": 0
    },
    "verify": {
@@ -660,7 +614,7 @@
   },
   "shinhan": {
    "collect": {
-    "sec": 1.2,
+    "sec": 1.3,
     "result": 0
    },
    "shares": {
@@ -672,23 +626,23 @@
     "result": 0
    },
    "fincheck": {
-    "sec": 0.1,
+    "sec": 0.2,
     "result": 0
    },
    "stock": {
-    "sec": 0.3,
+    "sec": 0.2,
     "result": 0
    },
    "search": {
-    "sec": 1.1,
+    "sec": 1.2,
     "result": 0
    },
    "news": {
-    "sec": 11.9,
+    "sec": 1.3,
     "result": 0
    },
    "events": {
-    "sec": 1.4,
+    "sec": 1.1,
     "result": 0
    },
    "valuation": {
@@ -706,6 +660,52 @@
   },
   "wontech": {
    "collect": {
+    "sec": 1.2,
+    "result": 0
+   },
+   "shares": {
+    "sec": 0.1,
+    "result": 0
+   },
+   "text": {
+    "sec": 0.1,
+    "result": 0
+   },
+   "fincheck": {
+    "sec": 0.2,
+    "result": 0
+   },
+   "stock": {
+    "sec": 0.2,
+    "result": 0
+   },
+   "search": {
+    "sec": 1.1,
+    "result": 0
+   },
+   "news": {
+    "sec": 8.4,
+    "result": 0
+   },
+   "events": {
+    "sec": 0.9,
+    "result": 0
+   },
+   "valuation": {
+    "sec": 0.1,
+    "result": 0
+   },
+   "build": {
+    "sec": 0.3,
+    "result": 0
+   },
+   "verify": {
+    "sec": 0.1,
+    "result": 0
+   }
+  },
+  "bgfretail": {
+   "collect": {
     "sec": 1.3,
     "result": 0
    },
@@ -722,19 +722,19 @@
     "result": 0
    },
    "stock": {
-    "sec": 0.5,
+    "sec": 0.2,
     "result": 0
    },
    "search": {
-    "sec": 1.1,
+    "sec": 1.2,
     "result": 0
    },
    "news": {
-    "sec": 11.0,
+    "sec": 12.1,
     "result": 0
    },
    "events": {
-    "sec": 1.0,
+    "sec": 0.9,
     "result": 0
    },
    "valuation": {
@@ -742,7 +742,7 @@
     "result": 0
    },
    "build": {
-    "sec": 0.2,
+    "sec": 0.3,
     "result": 0
    },
    "verify": {
@@ -751,7 +751,7 @@
    }
   }
  },
- "finished_at": "2026-12-02 14:00:20 KST",
+ "finished_at": "2026-12-03 18:27:38 KST",
  "failed": [],
  "deferred": []
 }

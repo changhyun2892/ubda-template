@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-02 13:57 KST",
+    "checked_at": "2026-12-03 18:24 KST",
     "corp_code": "00547583",
     "reports_total": 22,
     "new_reports": [],
@@ -15,26 +15,26 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-02 13:57 KST",
-    "rows": 955,
-    "last_date": "2026-12-02",
-    "last_close": 120200,
+    "checked_at": "2026-12-03 18:24 KST",
+    "rows": 956,
+    "last_date": "2026-12-03",
+    "last_close": 121900,
     "source": "Yahoo Finance 086790.KS 일봉 (분할 반영 종가)",
     "index": "^KS11"
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-12-02 13:57 KST",
+    "checked_at": "2026-12-03 18:24 KST",
     "spike_days": 25,
     "with_major_disclosure": 5,
-    "news_total": 86,
-    "disclosures_total": 745,
-    "disclosures_new": 0,
+    "news_total": 98,
+    "disclosures_total": 746,
+    "disclosures_new": 1,
     "rule": "시장 대비 = 등락률 − 베타×시장지수 등락률(베타는 직전 250거래일, 수정주가). |시장 대비| ≥ 평소 변동폭의 2.5배 또는 ≥ 5.0%, 연도별 상위 10일"
   },
   "search": {
     "status": "성공",
-    "checked_at": "2026-12-02 13:57 KST",
+    "checked_at": "2026-12-03 18:24 KST",
     "rows": 824,
     "groups": [
       "하나금융지주",
@@ -47,31 +47,31 @@
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-12-02 13:57 KST",
-    "new": 2,
-    "total": 86,
+    "checked_at": "2026-12-03 18:24 KST",
+    "new": 12,
+    "total": 98,
     "first": "2026-10-12 12:22",
     "pages": 10,
     "source": "NAVER API HUB 뉴스 검색 (제목에 회사명 포함 기사만)"
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-12-02 13:57 KST",
+    "checked_at": "2026-12-03 18:24 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-12-02 13:57 KST",
-    "rows": 661,
-    "as_of": "2026-12-02",
-    "per": 7.75,
-    "pbr": 0.712
+    "checked_at": "2026-12-03 18:24 KST",
+    "rows": 662,
+    "as_of": "2026-12-03",
+    "per": 7.86,
+    "pbr": 0.722
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-12-02 13:57 KST",
+    "checked_at": "2026-12-03 18:24 KST",
     "matched": 48,
     "total": 48,
     "message": ""

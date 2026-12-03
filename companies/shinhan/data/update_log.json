@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-02 13:59 KST",
+    "checked_at": "2026-12-03 18:27 KST",
     "corp_code": "00382199",
     "reports_total": 19,
     "new_reports": [],
@@ -15,26 +15,26 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-02 13:59 KST",
-    "rows": 955,
-    "last_date": "2026-12-02",
-    "last_close": 86600,
+    "checked_at": "2026-12-03 18:27 KST",
+    "rows": 956,
+    "last_date": "2026-12-03",
+    "last_close": 87900,
     "source": "Yahoo Finance 055550.KS 일봉 (분할 반영 종가)",
     "index": "^KS11"
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-12-02 14:00 KST",
+    "checked_at": "2026-12-03 18:27 KST",
     "spike_days": 26,
     "with_major_disclosure": 5,
-    "news_total": 43,
+    "news_total": 44,
     "disclosures_total": 843,
     "disclosures_new": 0,
     "rule": "시장 대비 = 등락률 − 베타×시장지수 등락률(베타는 직전 250거래일, 수정주가). |시장 대비| ≥ 평소 변동폭의 2.5배 또는 ≥ 5.0%, 연도별 상위 10일"
   },
   "search": {
     "status": "성공",
-    "checked_at": "2026-12-02 13:59 KST",
+    "checked_at": "2026-12-03 18:27 KST",
     "rows": 824,
     "groups": [
       "신한지주",
@@ -47,31 +47,31 @@
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-12-02 13:59 KST",
-    "new": 2,
-    "total": 43,
+    "checked_at": "2026-12-03 18:27 KST",
+    "new": 1,
+    "total": 44,
     "first": "2026-10-27 20:22",
-    "pages": 10,
+    "pages": 1,
     "source": "NAVER API HUB 뉴스 검색 (제목에 회사명 포함 기사만)"
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-12-02 13:59 KST",
+    "checked_at": "2026-12-03 18:27 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-12-02 14:00 KST",
-    "rows": 742,
-    "as_of": "2026-12-02",
-    "per": 7.34,
-    "pbr": 0.681
+    "checked_at": "2026-12-03 18:27 KST",
+    "rows": 743,
+    "as_of": "2026-12-03",
+    "per": 7.45,
+    "pbr": 0.691
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-12-02 13:59 KST",
+    "checked_at": "2026-12-03 18:27 KST",
     "matched": 48,
     "total": 48,
     "message": ""
