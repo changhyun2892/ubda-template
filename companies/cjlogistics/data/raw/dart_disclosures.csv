@@ -380,3 +380,12 @@ rcept_no,rcept_dt,report_nm,flr_nm,rm,category,viewer_url
 20261118000109,20261118,주주총회소집공고,CJ대한통운,,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261118000109
 20261118000120,20261118,의결권대리행사권유참고서류,CJ대한통운,,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261118000120
 20261130000182,20261130,대규모기업집단현황공시[분기별공시(개별회사용)],CJ대한통운,공,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000182
+20261203000358,20261203,주요사항보고서(자기주식처분결정),CJ대한통운,,자기주식,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000358
+20261203000479,20261203,특수관계인에대한증여,CJ대한통운,공,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000479
+20261203000482,20261203,특수관계인과의내부거래,CJ대한통운,공,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000482
+20261203000485,20261203,동일인등출자계열회사와의상품ㆍ용역거래,CJ대한통운,공,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000485
+20261203000486,20261203,동일인등출자계열회사와의상품ㆍ용역거래,CJ대한통운,공,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000486
+20261203800440,20261203,임시주주총회결과,CJ대한통운,유,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800440
+20261203800636,20261203,현금ㆍ현물배당결정,CJ대한통운,유,배당,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800636
+20261203800664,20261203,현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정,CJ대한통운,유,배당,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800664
+20261203800674,20261203,단기차입금증가결정,CJ대한통운,유,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800674
