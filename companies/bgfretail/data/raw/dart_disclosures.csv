@@ -344,3 +344,8 @@ rcept_no,rcept_dt,report_nm,flr_nm,rm,category,viewer_url
 20261116001748,20261116,분기보고서 (2026.09),BGF리테일,,정기보고서,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001748
 20261126000407,20261126,대규모기업집단현황공시[분기별공시(개별회사용)],BGF리테일,공,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000407
 20261203800504,20261203,주주명부폐쇄기간또는기준일설정,BGF리테일,유,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800504
+20261204000518,20261204,주식등의대량보유상황보고서(일반),BGF,,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000518
+20261204000582,20261204,특수관계인과의내부거래,BGF리테일,공,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000582
+20261204000584,20261204,특수관계인에대한자산양도,BGF리테일,공,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000584
+20261204000592,20261204,특수관계인에대한부동산임대,BGF리테일,공,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000592
+20261204800718,20261204,최대주주등소유주식변동신고서,BGF리테일,유,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800718

@@ -346,3 +346,7 @@ rcept_no,rcept_dt,report_nm,flr_nm,rm,category,viewer_url
 20261130001790,20261130,주식등의대량보유상황보고서(일반),김기병,,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001790
 20261130801143,20261130,타법인주식및출자증권취득결정,롯데관광개발,유,지분·출자,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130801143
 20261201800869,20261201,연결재무제표기준영업(잠정)실적(공정공시),롯데관광개발,유,실적,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800869
+20261204000641,20261204,주식등의대량보유상황보고서(일반),김기병,,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000641
+20261204000643,20261204,임원ㆍ주요주주특정증권등소유상황보고서,김한준,,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000643
+20261204000644,20261204,임원ㆍ주요주주특정증권등소유상황보고서,동화투자개발,,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000644
+20261204800835,20261204,최대주주등소유주식변동신고서,롯데관광개발,유,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800835
