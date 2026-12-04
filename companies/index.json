@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03 18:28 KST",
+ "updated_at": "2026-12-05 01:26 KST",
  "industries": {
   "auto": {
    "name": "자동차",
@@ -84,7 +84,7 @@
    },
    "industry_kpis_found": 9,
    "industry_kpis_total": 10,
-   "updated_at": "2026-12-03 18:27 KST",
+   "updated_at": "2026-12-05 01:25 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 8282574674400,
@@ -133,7 +133,7 @@
    },
    "industry_kpis_found": 2,
    "industry_kpis_total": 8,
-   "updated_at": "2026-12-03 18:27 KST",
+   "updated_at": "2026-12-05 01:25 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 11811737902500,
@@ -182,7 +182,7 @@
    },
    "industry_kpis_found": 3,
    "industry_kpis_total": 7,
-   "updated_at": "2026-12-03 18:27 KST",
+   "updated_at": "2026-12-05 01:25 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 2267648467200,
@@ -230,7 +230,7 @@
    },
    "industry_kpis_found": 4,
    "industry_kpis_total": 8,
-   "updated_at": "2026-12-03 18:27 KST",
+   "updated_at": "2026-12-05 01:25 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 695177325000,
@@ -279,7 +279,7 @@
    },
    "industry_kpis_found": 5,
    "industry_kpis_total": 11,
-   "updated_at": "2026-12-03 18:24 KST",
+   "updated_at": "2026-12-05 01:25 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 4102447470870,
@@ -328,7 +328,7 @@
    },
    "industry_kpis_found": 6,
    "industry_kpis_total": 8,
-   "updated_at": "2026-12-03 18:24 KST",
+   "updated_at": "2026-12-05 01:26 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 1619676424000,
@@ -375,7 +375,7 @@
    },
    "industry_kpis_found": 5,
    "industry_kpis_total": 8,
-   "updated_at": "2026-12-03 18:24 KST",
+   "updated_at": "2026-12-05 01:25 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 1546085118300,
@@ -421,7 +421,7 @@
    },
    "industry_kpis_found": 6,
    "industry_kpis_total": 10,
-   "updated_at": "2026-12-03 18:24 KST",
+   "updated_at": "2026-12-05 01:25 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 3796410760500,
@@ -470,7 +470,7 @@
    },
    "industry_kpis_found": 5,
    "industry_kpis_total": 8,
-   "updated_at": "2026-12-03 18:24 KST",
+   "updated_at": "2026-12-05 01:25 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 7020128659200,
@@ -519,7 +519,7 @@
    },
    "industry_kpis_found": 4,
    "industry_kpis_total": 8,
-   "updated_at": "2026-12-03 18:24 KST",
+   "updated_at": "2026-12-05 01:26 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 83033125500,
@@ -567,7 +567,7 @@
    },
    "industry_kpis_found": 5,
    "industry_kpis_total": 8,
-   "updated_at": "2026-12-03 18:24 KST",
+   "updated_at": "2026-12-05 01:26 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 490255660500,
@@ -616,7 +616,7 @@
    },
    "industry_kpis_found": 2,
    "industry_kpis_total": 7,
-   "updated_at": "2026-12-03 18:24 KST",
+   "updated_at": "2026-12-05 01:26 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 1821324054000,
@@ -663,7 +663,7 @@
    },
    "industry_kpis_found": 3,
    "industry_kpis_total": 7,
-   "updated_at": "2026-12-03 18:24 KST",
+   "updated_at": "2026-12-05 01:23 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 1739034232000,
@@ -713,7 +713,7 @@
    },
    "industry_kpis_found": 4,
    "industry_kpis_total": 8,
-   "updated_at": "2026-12-03 18:24 KST",
+   "updated_at": "2026-12-05 01:23 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 133355044760,
@@ -762,7 +762,7 @@
    },
    "industry_kpis_found": 6,
    "industry_kpis_total": 11,
-   "updated_at": "2026-12-03 18:24 KST",
+   "updated_at": "2026-12-05 01:23 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 33927916726600,
@@ -810,7 +810,7 @@
    },
    "industry_kpis_found": 3,
    "industry_kpis_total": 8,
-   "updated_at": "2026-12-03 18:24 KST",
+   "updated_at": "2026-12-05 01:23 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 498775810400,
@@ -857,7 +857,7 @@
    },
    "industry_kpis_found": 1,
    "industry_kpis_total": 8,
-   "updated_at": "2026-12-03 18:24 KST",
+   "updated_at": "2026-12-05 01:23 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 335202105600,
@@ -905,7 +905,7 @@
    },
    "industry_kpis_found": 4,
    "industry_kpis_total": 10,
-   "updated_at": "2026-12-03 18:25 KST",
+   "updated_at": "2026-12-05 01:23 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 17461195040000,
@@ -952,7 +952,7 @@
    },
    "industry_kpis_found": 6,
    "industry_kpis_total": 10,
-   "updated_at": "2026-12-03 18:25 KST",
+   "updated_at": "2026-12-05 01:23 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 3776646191360,
@@ -1000,7 +1000,7 @@
    },
    "industry_kpis_found": 10,
    "industry_kpis_total": 10,
-   "updated_at": "2026-12-03 18:24 KST",
+   "updated_at": "2026-12-05 01:23 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 15994779166800,
@@ -1048,7 +1048,7 @@
    },
    "industry_kpis_found": 10,
    "industry_kpis_total": 10,
-   "updated_at": "2026-12-03 18:25 KST",
+   "updated_at": "2026-12-05 01:23 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 28601933812500,
@@ -1097,7 +1097,7 @@
    },
    "industry_kpis_found": 9,
    "industry_kpis_total": 10,
-   "updated_at": "2026-12-03 18:25 KST",
+   "updated_at": "2026-12-05 01:23 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 17870211790000,
@@ -1145,7 +1145,7 @@
    },
    "industry_kpis_found": 6,
    "industry_kpis_total": 10,
-   "updated_at": "2026-12-03 18:25 KST",
+   "updated_at": "2026-12-05 01:23 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 1805501264000,
@@ -1196,7 +1196,7 @@
    },
    "industry_kpis_found": 8,
    "industry_kpis_total": 10,
-   "updated_at": "2026-12-03 18:25 KST",
+   "updated_at": "2026-12-05 01:23 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 57332174480000,
@@ -1244,7 +1244,7 @@
    },
    "industry_kpis_found": 3,
    "industry_kpis_total": 7,
-   "updated_at": "2026-12-03 18:25 KST",
+   "updated_at": "2026-12-05 01:23 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 1815765590400,
@@ -1293,7 +1293,7 @@
    },
    "industry_kpis_found": 2,
    "industry_kpis_total": 11,
-   "updated_at": "2026-12-03 18:25 KST",
+   "updated_at": "2026-12-05 01:23 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 15262731132660,
@@ -1343,7 +1343,7 @@
    },
    "industry_kpis_found": 6,
    "industry_kpis_total": 11,
-   "updated_at": "2026-12-03 18:25 KST",
+   "updated_at": "2026-12-05 01:23 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 2601910793440,
@@ -1392,7 +1392,7 @@
    },
    "industry_kpis_found": 2,
    "industry_kpis_total": 11,
-   "updated_at": "2026-12-03 18:25 KST",
+   "updated_at": "2026-12-05 01:23 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 4583974770400,
@@ -1441,7 +1441,7 @@
    },
    "industry_kpis_found": 5,
    "industry_kpis_total": 8,
-   "updated_at": "2026-12-03 18:25 KST",
+   "updated_at": "2026-12-05 01:24 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 646740699700,
@@ -1490,7 +1490,7 @@
    },
    "industry_kpis_found": 6,
    "industry_kpis_total": 8,
-   "updated_at": "2026-12-03 18:25 KST",
+   "updated_at": "2026-12-05 01:23 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 417078000000,
@@ -1539,7 +1539,7 @@
    },
    "industry_kpis_found": 6,
    "industry_kpis_total": 10,
-   "updated_at": "2026-12-03 18:25 KST",
+   "updated_at": "2026-12-05 01:23 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 7966864139400,
@@ -1587,7 +1587,7 @@
    },
    "industry_kpis_found": 3,
    "industry_kpis_total": 9,
-   "updated_at": "2026-12-03 18:25 KST",
+   "updated_at": "2026-12-05 01:24 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 14065266192500,
@@ -1635,7 +1635,7 @@
    },
    "industry_kpis_found": 7,
    "industry_kpis_total": 11,
-   "updated_at": "2026-12-03 18:26 KST",
+   "updated_at": "2026-12-05 01:24 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 10926058007300,
@@ -1685,7 +1685,7 @@
    },
    "industry_kpis_found": 7,
    "industry_kpis_total": 11,
-   "updated_at": "2026-12-03 18:26 KST",
+   "updated_at": "2026-12-05 01:24 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 53380503967000,
@@ -1735,7 +1735,7 @@
    },
    "industry_kpis_found": 7,
    "industry_kpis_total": 10,
-   "updated_at": "2026-12-03 18:26 KST",
+   "updated_at": "2026-12-05 01:24 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 402321325056,
@@ -1784,7 +1784,7 @@
    },
    "industry_kpis_found": 8,
    "industry_kpis_total": 10,
-   "updated_at": "2026-12-03 18:25 KST",
+   "updated_at": "2026-12-05 01:24 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 38650886802000,
@@ -1831,7 +1831,7 @@
    },
    "industry_kpis_found": 7,
    "industry_kpis_total": 10,
-   "updated_at": "2026-12-03 18:26 KST",
+   "updated_at": "2026-12-05 01:24 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 3340118395500,
@@ -1881,7 +1881,7 @@
    },
    "industry_kpis_found": 5,
    "industry_kpis_total": 9,
-   "updated_at": "2026-12-03 18:26 KST",
+   "updated_at": "2026-12-05 01:24 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 9121449584100,
@@ -1929,7 +1929,7 @@
    },
    "industry_kpis_found": 6,
    "industry_kpis_total": 10,
-   "updated_at": "2026-12-03 18:26 KST",
+   "updated_at": "2026-12-05 01:24 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 3620000000000,
@@ -1978,7 +1978,7 @@
    },
    "industry_kpis_found": 6,
    "industry_kpis_total": 10,
-   "updated_at": "2026-12-03 18:26 KST",
+   "updated_at": "2026-12-05 01:24 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 26713080632000,
@@ -2026,7 +2026,7 @@
    },
    "industry_kpis_found": 8,
    "industry_kpis_total": 10,
-   "updated_at": "2026-12-03 18:26 KST",
+   "updated_at": "2026-12-05 01:24 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 3706441942500,
@@ -2077,7 +2077,7 @@
    },
    "industry_kpis_found": 3,
    "industry_kpis_total": 7,
-   "updated_at": "2026-12-03 18:26 KST",
+   "updated_at": "2026-12-05 01:24 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 2274415902000,
@@ -2126,7 +2126,7 @@
    },
    "industry_kpis_found": 1,
    "industry_kpis_total": 8,
-   "updated_at": "2026-12-03 18:26 KST",
+   "updated_at": "2026-12-05 01:24 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 714340103680,
@@ -2178,7 +2178,7 @@
    },
    "industry_kpis_found": 5,
    "industry_kpis_total": 8,
-   "updated_at": "2026-12-03 18:26 KST",
+   "updated_at": "2026-12-05 01:24 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 1160696781400,
@@ -2226,7 +2226,7 @@
    },
    "industry_kpis_found": 7,
    "industry_kpis_total": 10,
-   "updated_at": "2026-12-03 18:26 KST",
+   "updated_at": "2026-12-05 01:24 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 32255433256500,
@@ -2273,7 +2273,7 @@
    },
    "industry_kpis_found": 3,
    "industry_kpis_total": 8,
-   "updated_at": "2026-12-03 18:26 KST",
+   "updated_at": "2026-12-05 01:24 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 196938000000,
@@ -2322,7 +2322,7 @@
    },
    "industry_kpis_found": 3,
    "industry_kpis_total": 9,
-   "updated_at": "2026-12-03 18:26 KST",
+   "updated_at": "2026-12-05 01:24 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 26617743443200,
@@ -2371,7 +2371,7 @@
    },
    "industry_kpis_found": 3,
    "industry_kpis_total": 9,
-   "updated_at": "2026-12-03 18:26 KST",
+   "updated_at": "2026-12-05 01:24 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 4063202549200,
@@ -2418,7 +2418,7 @@
    },
    "industry_kpis_found": 3,
    "industry_kpis_total": 9,
-   "updated_at": "2026-12-03 18:26 KST",
+   "updated_at": "2026-12-05 01:24 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 2585035715050,
@@ -2470,7 +2470,7 @@
    },
    "industry_kpis_found": 7,
    "industry_kpis_total": 8,
-   "updated_at": "2026-12-03 18:26 KST",
+   "updated_at": "2026-12-05 01:24 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 2116759416000,
@@ -2520,7 +2520,7 @@
    },
    "industry_kpis_found": 5,
    "industry_kpis_total": 8,
-   "updated_at": "2026-12-03 18:26 KST",
+   "updated_at": "2026-12-05 01:24 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 4498376074400,
@@ -2570,7 +2570,7 @@
    },
    "industry_kpis_found": 7,
    "industry_kpis_total": 8,
-   "updated_at": "2026-12-03 18:26 KST",
+   "updated_at": "2026-12-05 01:24 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 1174294190000,
@@ -2619,7 +2619,7 @@
    },
    "industry_kpis_found": 4,
    "industry_kpis_total": 8,
-   "updated_at": "2026-12-03 18:27 KST",
+   "updated_at": "2026-12-05 01:25 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 911473118880,
@@ -2670,7 +2670,7 @@
    },
    "industry_kpis_found": 7,
    "industry_kpis_total": 10,
-   "updated_at": "2026-12-03 18:27 KST",
+   "updated_at": "2026-12-05 01:25 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 1175102000208000,
@@ -2718,7 +2718,7 @@
    },
    "industry_kpis_found": 9,
    "industry_kpis_total": 10,
-   "updated_at": "2026-12-03 18:27 KST",
+   "updated_at": "2026-12-05 01:24 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 14608000000000,
@@ -2766,7 +2766,7 @@
    },
    "industry_kpis_found": 5,
    "industry_kpis_total": 9,
-   "updated_at": "2026-12-03 18:26 KST",
+   "updated_at": "2026-12-05 01:25 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 17990338500000,
@@ -2818,7 +2818,7 @@
    },
    "industry_kpis_found": 6,
    "industry_kpis_total": 8,
-   "updated_at": "2026-12-03 18:27 KST",
+   "updated_at": "2026-12-05 01:25 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 9499131915000,
@@ -2867,7 +2867,7 @@
    },
    "industry_kpis_found": 8,
    "industry_kpis_total": 10,
-   "updated_at": "2026-12-03 18:27 KST",
+   "updated_at": "2026-12-05 01:25 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 79175317760000,
@@ -2917,7 +2917,7 @@
    },
    "industry_kpis_found": 5,
    "industry_kpis_total": 11,
-   "updated_at": "2026-12-03 18:27 KST",
+   "updated_at": "2026-12-05 01:25 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 41722118331900,
@@ -2965,7 +2965,7 @@
    },
    "industry_kpis_found": 3,
    "industry_kpis_total": 7,
-   "updated_at": "2026-12-03 18:27 KST",
+   "updated_at": "2026-12-05 01:25 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 2521863327000,
@@ -3014,7 +3014,7 @@
    },
    "industry_kpis_found": 3,
    "industry_kpis_total": 10,
-   "updated_at": "2026-12-03 18:27 KST",
+   "updated_at": "2026-12-05 01:25 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 2290100500600,
@@ -3064,7 +3064,7 @@
    },
    "industry_kpis_found": 6,
    "industry_kpis_total": 10,
-   "updated_at": "2026-12-03 18:27 KST",
+   "updated_at": "2026-12-05 01:25 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 976668292005000,
@@ -3111,7 +3111,7 @@
    },
    "industry_kpis_found": 6,
    "industry_kpis_total": 8,
-   "updated_at": "2026-12-03 18:27 KST",
+   "updated_at": "2026-12-05 01:25 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 339266454800,
@@ -3160,7 +3160,7 @@
    },
    "industry_kpis_found": 6,
    "industry_kpis_total": 11,
-   "updated_at": "2026-12-03 18:27 KST",
+   "updated_at": "2026-12-05 01:25 KST",
    "valuation": {
     "as_of": "2026-12-03",
     "market_cap": 23189656371700,
