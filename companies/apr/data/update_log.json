@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-03 18:27 KST",
+    "checked_at": "2026-12-05 01:25 KST",
     "corp_code": "01190568",
     "reports_total": 16,
     "new_reports": [],
@@ -15,7 +15,7 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-03 18:27 KST",
+    "checked_at": "2026-12-05 01:25 KST",
     "rows": 673,
     "last_date": "2026-12-03",
     "last_close": 315500,
@@ -24,17 +24,17 @@
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-12-03 18:27 KST",
+    "checked_at": "2026-12-05 01:25 KST",
     "spike_days": 30,
     "with_major_disclosure": 6,
-    "news_total": 896,
+    "news_total": 957,
     "disclosures_total": 217,
-    "disclosures_new": 1,
+    "disclosures_new": 0,
     "rule": "시장 대비 = 등락률 − 베타×시장지수 등락률(베타는 직전 250거래일, 수정주가). |시장 대비| ≥ 평소 변동폭의 2.5배 또는 ≥ 5.0%, 연도별 상위 10일"
   },
   "search": {
     "status": "성공",
-    "checked_at": "2026-12-03 18:27 KST",
+    "checked_at": "2026-12-05 01:25 KST",
     "rows": 618,
     "groups": [
       "에이피알",
@@ -46,23 +46,23 @@
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-12-03 18:27 KST",
-    "new": 8,
-    "total": 896,
+    "checked_at": "2026-12-05 01:25 KST",
+    "new": 61,
+    "total": 957,
     "first": "2026-10-19 14:26",
-    "pages": 2,
+    "pages": 3,
     "source": "NAVER API HUB 뉴스 검색 (제목에 회사명 포함 기사만)"
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-12-03 18:27 KST",
+    "checked_at": "2026-12-05 01:25 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-12-03 18:27 KST",
+    "checked_at": "2026-12-05 01:25 KST",
     "rows": 673,
     "as_of": "2026-12-03",
     "per": 25.25,
@@ -70,7 +70,7 @@
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-12-03 18:27 KST",
+    "checked_at": "2026-12-05 01:25 KST",
     "matched": 52,
     "total": 52,
     "message": ""
