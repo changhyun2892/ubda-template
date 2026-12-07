@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-05 01:26 KST",
+ "built_at": "2026-12-08 06:03 KST",
  "method": "같은 산업 기업 사이 백분위(0~100, 50 = 가운데) · 성향별 가중치는 UBDA가 임의로 정한 기준 · 투자 권유 아님",
  "weights": {
   "stable": {
@@ -79,7 +79,7 @@
   "stable": {
    "label": "안정형",
    "focus": "재무 안정·배당·주가 변동",
-   "score": 62,
+   "score": 58,
    "level": "보통",
    "comment": "영업이익률 48.6%(업종 7곳 중 1위)는 강점, 유동비율 186%(업종 7곳 중 5위)는 확인할 지점",
    "parts": [
@@ -95,7 +95,7 @@
      "key": "div_yield",
      "label": "배당수익률",
      "weight": 0.25,
-     "score": 50,
+     "score": 33,
      "best": "div_yield",
      "worst": "div_yield"
     },
@@ -122,7 +122,7 @@
    "focus": "수익성과 가격의 균형",
    "score": 82,
    "level": "높음",
-   "comment": "PER 5.0배(업종 6곳 중 1위)는 강점, 유동비율 186%(업종 7곳 중 5위)는 확인할 지점",
+   "comment": "PER 4.7배(업종 6곳 중 1위)는 강점, 유동비율 186%(업종 7곳 중 5위)는 확인할 지점",
    "parts": [
     {
      "key": "axis:profit",
@@ -302,8 +302,8 @@
   },
   "per": {
    "label": "PER",
-   "value": 5.03,
-   "text": "5.0배",
+   "value": 4.72,
+   "text": "4.7배",
    "pctile": 100,
    "rank": 1,
    "n": 6,
@@ -311,8 +311,8 @@
   },
   "pbr": {
    "label": "PBR",
-   "value": 3.082,
-   "text": "3.08배",
+   "value": 2.888,
+   "text": "2.89배",
    "pctile": 50,
    "rank": 4,
    "n": 7,
@@ -320,17 +320,17 @@
   },
   "div_yield": {
    "label": "배당수익률",
-   "value": 0.224,
-   "text": "0.22%",
-   "pctile": 50,
-   "rank": 4,
+   "value": 0.239,
+   "text": "0.24%",
+   "pctile": 33,
+   "rank": 5,
    "n": 7,
    "higher_better": true
   },
   "vol_1y": {
    "label": "주가 변동성(연환산)",
-   "value": 94.4427481136761,
-   "text": "94.4%",
+   "value": 94.66498032289472,
+   "text": "94.7%",
    "pctile": 67,
    "rank": 3,
    "n": 7,
@@ -347,13 +347,13 @@
   },
   "ret_1y": {
    "label": "1년 시장 대비 수익률",
-   "value": 110.73414234102339,
-   "text": "+110.7%p",
+   "value": 106.07084644478093,
+   "text": "+106.1%p",
    "pctile": 67,
    "rank": 3,
    "n": 7,
    "higher_better": true
   }
  },
- "stock_asof": "2026-12-03"
+ "stock_asof": "2026-12-04"
 }

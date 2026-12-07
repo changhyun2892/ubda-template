@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05 01:26 KST",
+ "updated_at": "2026-12-08 06:03 KST",
  "industries": {
   "auto": {
    "name": "자동차",
@@ -84,13 +84,13 @@
    },
    "industry_kpis_found": 9,
    "industry_kpis_total": 10,
-   "updated_at": "2026-12-05 01:25 KST",
+   "updated_at": "2026-12-08 06:01 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 8282574674400,
-    "per": 35.35,
-    "pbr": 1.751,
-    "div_yield_pct": 0.876
+    "as_of": "2026-12-04",
+    "market_cap": 8224081915400,
+    "per": 35.1,
+    "pbr": 1.738,
+    "div_yield_pct": 0.882
    }
   },
   {
@@ -133,13 +133,13 @@
    },
    "industry_kpis_found": 2,
    "industry_kpis_total": 8,
-   "updated_at": "2026-12-05 01:25 KST",
+   "updated_at": "2026-12-08 06:01 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 11811737902500,
-    "per": 25.25,
-    "pbr": 17.789,
-    "div_yield_pct": 1.613
+    "as_of": "2026-12-04",
+    "market_cap": 11512232662500,
+    "per": 24.61,
+    "pbr": 17.338,
+    "div_yield_pct": 1.655
    }
   },
   {
@@ -182,13 +182,13 @@
    },
    "industry_kpis_found": 3,
    "industry_kpis_total": 7,
-   "updated_at": "2026-12-05 01:25 KST",
+   "updated_at": "2026-12-08 06:02 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 2267648467200,
-    "per": 10.79,
-    "pbr": 1.622,
-    "div_yield_pct": 3.125
+    "as_of": "2026-12-04",
+    "market_cap": 2274562029600,
+    "per": 10.82,
+    "pbr": 1.627,
+    "div_yield_pct": 3.116
    }
   },
   {
@@ -230,13 +230,13 @@
    },
    "industry_kpis_found": 4,
    "industry_kpis_total": 8,
-   "updated_at": "2026-12-05 01:25 KST",
+   "updated_at": "2026-12-08 06:01 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 695177325000,
-    "per": 7.61,
-    "pbr": 0.803,
-    "div_yield_pct": 4.4
+    "as_of": "2026-12-04",
+    "market_cap": 706300162200,
+    "per": 7.73,
+    "pbr": 0.816,
+    "div_yield_pct": 4.331
    }
   },
   {
@@ -279,13 +279,13 @@
    },
    "industry_kpis_found": 5,
    "industry_kpis_total": 11,
-   "updated_at": "2026-12-05 01:25 KST",
+   "updated_at": "2026-12-08 06:01 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 4102447470870,
-    "per": 6.15,
-    "pbr": 0.373,
-    "div_yield_pct": 5.497
+    "as_of": "2026-12-04",
+    "market_cap": 3988916763000,
+    "per": 5.98,
+    "pbr": 0.363,
+    "div_yield_pct": 5.654
    }
   },
   {
@@ -328,13 +328,13 @@
    },
    "industry_kpis_found": 6,
    "industry_kpis_total": 8,
-   "updated_at": "2026-12-05 01:26 KST",
+   "updated_at": "2026-12-08 06:01 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 1619676424000,
-    "per": 6.89,
-    "pbr": 0.345,
-    "div_yield_pct": 1.127
+    "as_of": "2026-12-04",
+    "market_cap": 1631082596000,
+    "per": 6.93,
+    "pbr": 0.347,
+    "div_yield_pct": 1.119
    }
   },
   {
@@ -375,13 +375,13 @@
    },
    "industry_kpis_found": 5,
    "industry_kpis_total": 8,
-   "updated_at": "2026-12-05 01:25 KST",
+   "updated_at": "2026-12-08 06:02 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 1546085118300,
-    "per": 13.94,
-    "pbr": 2.793,
-    "div_yield_pct": 4.219
+    "as_of": "2026-12-04",
+    "market_cap": 1448231629800,
+    "per": 13.06,
+    "pbr": 2.617,
+    "div_yield_pct": 4.505
    }
   },
   {
@@ -421,13 +421,13 @@
    },
    "industry_kpis_found": 6,
    "industry_kpis_total": 10,
-   "updated_at": "2026-12-05 01:25 KST",
+   "updated_at": "2026-12-08 06:02 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 3796410760500,
-    "per": 17.42,
-    "pbr": 5.944,
-    "div_yield_pct": 0.987
+    "as_of": "2026-12-04",
+    "market_cap": 3751012724500,
+    "per": 17.21,
+    "pbr": 5.873,
+    "div_yield_pct": 0.998
    }
   },
   {
@@ -470,13 +470,13 @@
    },
    "industry_kpis_found": 5,
    "industry_kpis_total": 8,
-   "updated_at": "2026-12-05 01:25 KST",
+   "updated_at": "2026-12-08 06:01 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 7020128659200,
-    "per": 11.24,
-    "pbr": 1.879,
-    "div_yield_pct": 1.31
+    "as_of": "2026-12-04",
+    "market_cap": 7048435629600,
+    "per": 11.28,
+    "pbr": 1.886,
+    "div_yield_pct": 1.305
    }
   },
   {
@@ -519,13 +519,13 @@
    },
    "industry_kpis_found": 4,
    "industry_kpis_total": 8,
-   "updated_at": "2026-12-05 01:26 KST",
+   "updated_at": "2026-12-08 06:01 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 83033125500,
-    "per": 9.1,
+    "as_of": "2026-12-04",
+    "market_cap": 83158364000,
+    "per": 9.11,
     "pbr": 0.367,
-    "div_yield_pct": 4.223
+    "div_yield_pct": 4.217
    }
   },
   {
@@ -567,13 +567,13 @@
    },
    "industry_kpis_found": 5,
    "industry_kpis_total": 8,
-   "updated_at": "2026-12-05 01:26 KST",
+   "updated_at": "2026-12-08 06:02 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 490255660500,
-    "per": 3.86,
-    "pbr": 0.432,
-    "div_yield_pct": 5.492
+    "as_of": "2026-12-04",
+    "market_cap": 494743126500,
+    "per": 3.9,
+    "pbr": 0.436,
+    "div_yield_pct": 5.442
    }
   },
   {
@@ -616,13 +616,13 @@
    },
    "industry_kpis_found": 2,
    "industry_kpis_total": 7,
-   "updated_at": "2026-12-05 01:26 KST",
+   "updated_at": "2026-12-08 06:02 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 1821324054000,
+    "as_of": "2026-12-04",
+    "market_cap": 1802006980700,
     "per": null,
-    "pbr": 0.157,
-    "div_yield_pct": 3.788
+    "pbr": 0.155,
+    "div_yield_pct": 3.828
    }
   },
   {
@@ -663,13 +663,13 @@
    },
    "industry_kpis_found": 3,
    "industry_kpis_total": 7,
-   "updated_at": "2026-12-05 01:23 KST",
+   "updated_at": "2026-12-08 06:02 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 1739034232000,
-    "per": 20.33,
-    "pbr": 0.512,
-    "div_yield_pct": 2.885
+    "as_of": "2026-12-04",
+    "market_cap": 1747394973500,
+    "per": 20.43,
+    "pbr": 0.514,
+    "div_yield_pct": 2.871
    }
   },
   {
@@ -713,13 +713,13 @@
    },
    "industry_kpis_found": 4,
    "industry_kpis_total": 8,
-   "updated_at": "2026-12-05 01:23 KST",
+   "updated_at": "2026-12-08 06:01 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 133355044760,
-    "per": 5.99,
-    "pbr": 0.385,
-    "div_yield_pct": 5.459
+    "as_of": "2026-12-04",
+    "market_cap": 131753619550,
+    "per": 5.92,
+    "pbr": 0.38,
+    "div_yield_pct": 5.525
    }
   },
   {
@@ -762,13 +762,13 @@
    },
    "industry_kpis_found": 6,
    "industry_kpis_total": 11,
-   "updated_at": "2026-12-05 01:23 KST",
+   "updated_at": "2026-12-08 06:03 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 33927916726600,
-    "per": 7.86,
-    "pbr": 0.722,
-    "div_yield_pct": 3.368
+    "as_of": "2026-12-04",
+    "market_cap": 34512400936000,
+    "per": 8.0,
+    "pbr": 0.734,
+    "div_yield_pct": 3.31
    }
   },
   {
@@ -810,13 +810,13 @@
    },
    "industry_kpis_found": 3,
    "industry_kpis_total": 8,
-   "updated_at": "2026-12-05 01:23 KST",
+   "updated_at": "2026-12-08 06:02 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 498775810400,
-    "per": 12.28,
-    "pbr": 3.242,
-    "div_yield_pct": 3.727
+    "as_of": "2026-12-04",
+    "market_cap": 480962388600,
+    "per": 11.84,
+    "pbr": 3.126,
+    "div_yield_pct": 3.865
    }
   },
   {
@@ -857,13 +857,13 @@
    },
    "industry_kpis_found": 1,
    "industry_kpis_total": 8,
-   "updated_at": "2026-12-05 01:23 KST",
+   "updated_at": "2026-12-08 06:02 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 335202105600,
+    "as_of": "2026-12-04",
+    "market_cap": 327442797600,
     "per": null,
-    "pbr": 0.234,
-    "div_yield_pct": 2.778
+    "pbr": 0.229,
+    "div_yield_pct": 2.844
    }
   },
   {
@@ -905,13 +905,13 @@
    },
    "industry_kpis_found": 4,
    "industry_kpis_total": 10,
-   "updated_at": "2026-12-05 01:23 KST",
+   "updated_at": "2026-12-08 06:02 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 17461195040000,
-    "per": 90.86,
-    "pbr": 22.232,
-    "div_yield_pct": 0.437
+    "as_of": "2026-12-04",
+    "market_cap": 16117293020000,
+    "per": 83.86,
+    "pbr": 20.521,
+    "div_yield_pct": 0.473
    }
   },
   {
@@ -952,12 +952,12 @@
    },
    "industry_kpis_found": 6,
    "industry_kpis_total": 10,
-   "updated_at": "2026-12-05 01:23 KST",
+   "updated_at": "2026-12-08 06:03 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 3776646191360,
+    "as_of": "2026-12-04",
+    "market_cap": 3571393680960,
     "per": null,
-    "pbr": 1.063,
+    "pbr": 1.005,
     "div_yield_pct": null
    }
   },
@@ -1000,12 +1000,12 @@
    },
    "industry_kpis_found": 10,
    "industry_kpis_total": 10,
-   "updated_at": "2026-12-05 01:23 KST",
+   "updated_at": "2026-12-08 06:02 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 15994779166800,
-    "per": 8.2,
-    "pbr": 2.153,
+    "as_of": "2026-12-04",
+    "market_cap": 14937652957500,
+    "per": 7.66,
+    "pbr": 2.011,
     "div_yield_pct": null
    }
   },
@@ -1048,13 +1048,13 @@
    },
    "industry_kpis_found": 10,
    "industry_kpis_total": 10,
-   "updated_at": "2026-12-05 01:23 KST",
+   "updated_at": "2026-12-08 06:02 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 28601933812500,
-    "per": 11.72,
-    "pbr": 2.798,
-    "div_yield_pct": 2.077
+    "as_of": "2026-12-04",
+    "market_cap": 26607670537500,
+    "per": 10.9,
+    "pbr": 2.603,
+    "div_yield_pct": 2.233
    }
   },
   {
@@ -1097,13 +1097,13 @@
    },
    "industry_kpis_found": 9,
    "industry_kpis_total": 10,
-   "updated_at": "2026-12-05 01:23 KST",
+   "updated_at": "2026-12-08 06:02 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 17870211790000,
-    "per": 5.19,
-    "pbr": 1.199,
-    "div_yield_pct": 4.871
+    "as_of": "2026-12-04",
+    "market_cap": 17162480630000,
+    "per": 4.99,
+    "pbr": 1.152,
+    "div_yield_pct": 5.072
    }
   },
   {
@@ -1145,13 +1145,13 @@
    },
    "industry_kpis_found": 6,
    "industry_kpis_total": 10,
-   "updated_at": "2026-12-05 01:23 KST",
+   "updated_at": "2026-12-08 06:03 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 1805501264000,
-    "per": 23.05,
-    "pbr": 0.66,
-    "div_yield_pct": 1.951
+    "as_of": "2026-12-04",
+    "market_cap": 1737413440000,
+    "per": 22.18,
+    "pbr": 0.635,
+    "div_yield_pct": 2.027
    }
   },
   {
@@ -1196,13 +1196,13 @@
    },
    "industry_kpis_found": 8,
    "industry_kpis_total": 10,
-   "updated_at": "2026-12-05 01:23 KST",
+   "updated_at": "2026-12-08 06:03 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 57332174480000,
-    "per": 9.66,
-    "pbr": 0.631,
-    "div_yield_pct": 3.571
+    "as_of": "2026-12-04",
+    "market_cap": 55182217937000,
+    "per": 9.3,
+    "pbr": 0.607,
+    "div_yield_pct": 3.711
    }
   },
   {
@@ -1244,13 +1244,13 @@
    },
    "industry_kpis_found": 3,
    "industry_kpis_total": 7,
-   "updated_at": "2026-12-05 01:23 KST",
+   "updated_at": "2026-12-08 05:59 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 1815765590400,
-    "per": 7.57,
-    "pbr": 0.383,
-    "div_yield_pct": 2.553
+    "as_of": "2026-12-04",
+    "market_cap": 1753227345600,
+    "per": 7.31,
+    "pbr": 0.37,
+    "div_yield_pct": 2.645
    }
   },
   {
@@ -1293,13 +1293,13 @@
    },
    "industry_kpis_found": 2,
    "industry_kpis_total": 11,
-   "updated_at": "2026-12-05 01:23 KST",
+   "updated_at": "2026-12-08 05:59 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 15262731132660,
-    "per": 5.73,
-    "pbr": 0.405,
-    "div_yield_pct": 5.475
+    "as_of": "2026-12-04",
+    "market_cap": 15047426148030,
+    "per": 5.65,
+    "pbr": 0.399,
+    "div_yield_pct": 5.554
    }
   },
   {
@@ -1343,13 +1343,13 @@
    },
    "industry_kpis_found": 6,
    "industry_kpis_total": 11,
-   "updated_at": "2026-12-05 01:23 KST",
+   "updated_at": "2026-12-08 05:59 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 2601910793440,
-    "per": 6.02,
-    "pbr": 0.406,
-    "div_yield_pct": 4.26
+    "as_of": "2026-12-04",
+    "market_cap": 2559152673280,
+    "per": 5.92,
+    "pbr": 0.399,
+    "div_yield_pct": 4.332
    }
   },
   {
@@ -1392,13 +1392,13 @@
    },
    "industry_kpis_found": 2,
    "industry_kpis_total": 11,
-   "updated_at": "2026-12-05 01:23 KST",
+   "updated_at": "2026-12-08 05:59 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 4583974770400,
-    "per": 6.16,
-    "pbr": 0.739,
-    "div_yield_pct": 4.682
+    "as_of": "2026-12-04",
+    "market_cap": 4480435299200,
+    "per": 6.02,
+    "pbr": 0.722,
+    "div_yield_pct": 4.79
    }
   },
   {
@@ -1441,12 +1441,12 @@
    },
    "industry_kpis_found": 5,
    "industry_kpis_total": 8,
-   "updated_at": "2026-12-05 01:24 KST",
+   "updated_at": "2026-12-08 05:59 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 646740699700,
-    "per": 4.31,
-    "pbr": 1.217,
+    "as_of": "2026-12-04",
+    "market_cap": 669320175500,
+    "per": 4.46,
+    "pbr": 1.259,
     "div_yield_pct": null
    }
   },
@@ -1490,12 +1490,12 @@
    },
    "industry_kpis_found": 6,
    "industry_kpis_total": 8,
-   "updated_at": "2026-12-05 01:23 KST",
+   "updated_at": "2026-12-08 05:59 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 417078000000,
+    "as_of": "2026-12-04",
+    "market_cap": 412902000000,
     "per": null,
-    "pbr": 1.969,
+    "pbr": 1.95,
     "div_yield_pct": null
    }
   },
@@ -1539,13 +1539,13 @@
    },
    "industry_kpis_found": 6,
    "industry_kpis_total": 10,
-   "updated_at": "2026-12-05 01:23 KST",
+   "updated_at": "2026-12-08 06:00 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 7966864139400,
-    "per": 283.12,
-    "pbr": 12.712,
-    "div_yield_pct": 0.031
+    "as_of": "2026-12-04",
+    "market_cap": 7185981306600,
+    "per": 255.37,
+    "pbr": 11.466,
+    "div_yield_pct": 0.034
    }
   },
   {
@@ -1587,13 +1587,13 @@
    },
    "industry_kpis_found": 3,
    "industry_kpis_total": 9,
-   "updated_at": "2026-12-05 01:24 KST",
+   "updated_at": "2026-12-08 05:59 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 14065266192500,
-    "per": 36.9,
-    "pbr": 1.189,
-    "div_yield_pct": 0.236
+    "as_of": "2026-12-04",
+    "market_cap": 13489365529500,
+    "per": 35.39,
+    "pbr": 1.14,
+    "div_yield_pct": 0.246
    }
   },
   {
@@ -1635,13 +1635,13 @@
    },
    "industry_kpis_found": 7,
    "industry_kpis_total": 11,
-   "updated_at": "2026-12-05 01:24 KST",
+   "updated_at": "2026-12-08 06:00 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 10926058007300,
-    "per": 18.98,
-    "pbr": 1.616,
-    "div_yield_pct": 2.009
+    "as_of": "2026-12-04",
+    "market_cap": 10806777898050,
+    "per": 18.77,
+    "pbr": 1.598,
+    "div_yield_pct": 2.031
    }
   },
   {
@@ -1685,13 +1685,13 @@
    },
    "industry_kpis_found": 7,
    "industry_kpis_total": 11,
-   "updated_at": "2026-12-05 01:24 KST",
+   "updated_at": "2026-12-08 05:59 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 53380503967000,
-    "per": 8.37,
-    "pbr": 0.876,
-    "div_yield_pct": 2.902
+    "as_of": "2026-12-04",
+    "market_cap": 52954878686200,
+    "per": 8.3,
+    "pbr": 0.869,
+    "div_yield_pct": 2.925
    }
   },
   {
@@ -1735,12 +1735,12 @@
    },
    "industry_kpis_found": 7,
    "industry_kpis_total": 10,
-   "updated_at": "2026-12-05 01:24 KST",
+   "updated_at": "2026-12-08 06:00 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 402321325056,
+    "as_of": "2026-12-04",
+    "market_cap": 392000204544,
     "per": null,
-    "pbr": 0.286,
+    "pbr": 0.278,
     "div_yield_pct": null
    }
   },
@@ -1784,13 +1784,13 @@
    },
    "industry_kpis_found": 8,
    "industry_kpis_total": 10,
-   "updated_at": "2026-12-05 01:24 KST",
+   "updated_at": "2026-12-08 06:00 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 38650886802000,
-    "per": 5.56,
-    "pbr": 0.618,
-    "div_yield_pct": 6.869
+    "as_of": "2026-12-04",
+    "market_cap": 38221432504200,
+    "per": 5.5,
+    "pbr": 0.611,
+    "div_yield_pct": 6.946
    }
   },
   {
@@ -1831,13 +1831,13 @@
    },
    "industry_kpis_found": 7,
    "industry_kpis_total": 10,
-   "updated_at": "2026-12-05 01:24 KST",
+   "updated_at": "2026-12-08 06:00 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 3340118395500,
-    "per": 17.25,
-    "pbr": 3.208,
-    "div_yield_pct": 0.611
+    "as_of": "2026-12-04",
+    "market_cap": 3259861133700,
+    "per": 16.83,
+    "pbr": 3.131,
+    "div_yield_pct": 0.626
    }
   },
   {
@@ -1881,13 +1881,13 @@
    },
    "industry_kpis_found": 5,
    "industry_kpis_total": 9,
-   "updated_at": "2026-12-05 01:24 KST",
+   "updated_at": "2026-12-08 06:00 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 9121449584100,
-    "per": 21.3,
-    "pbr": 1.254,
-    "div_yield_pct": 1.133
+    "as_of": "2026-12-04",
+    "market_cap": 8946125818700,
+    "per": 20.89,
+    "pbr": 1.229,
+    "div_yield_pct": 1.155
    }
   },
   {
@@ -1929,12 +1929,12 @@
    },
    "industry_kpis_found": 6,
    "industry_kpis_total": 10,
-   "updated_at": "2026-12-05 01:24 KST",
+   "updated_at": "2026-12-08 06:00 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 3620000000000,
+    "as_of": "2026-12-04",
+    "market_cap": 3360000000000,
     "per": null,
-    "pbr": 0.581,
+    "pbr": 0.54,
     "div_yield_pct": null
    }
   },
@@ -1978,13 +1978,13 @@
    },
    "industry_kpis_found": 6,
    "industry_kpis_total": 10,
-   "updated_at": "2026-12-05 01:24 KST",
+   "updated_at": "2026-12-08 06:00 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 26713080632000,
-    "per": 22.3,
-    "pbr": 1.191,
-    "div_yield_pct": 0.823
+    "as_of": "2026-12-04",
+    "market_cap": 24839907295000,
+    "per": 20.74,
+    "pbr": 1.107,
+    "div_yield_pct": 0.885
    }
   },
   {
@@ -2026,13 +2026,13 @@
    },
    "industry_kpis_found": 8,
    "industry_kpis_total": 10,
-   "updated_at": "2026-12-05 01:24 KST",
+   "updated_at": "2026-12-08 06:00 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 3706441942500,
+    "as_of": "2026-12-04",
+    "market_cap": 3654027612000,
     "per": null,
-    "pbr": 0.753,
-    "div_yield_pct": 0.808
+    "pbr": 0.742,
+    "div_yield_pct": 0.82
    }
   },
   {
@@ -2077,13 +2077,13 @@
    },
    "industry_kpis_found": 3,
    "industry_kpis_total": 7,
-   "updated_at": "2026-12-05 01:24 KST",
+   "updated_at": "2026-12-08 06:00 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 2274415902000,
-    "per": 6.16,
-    "pbr": 0.15,
-    "div_yield_pct": 4.975
+    "as_of": "2026-12-04",
+    "market_cap": 2200865139000,
+    "per": 5.96,
+    "pbr": 0.145,
+    "div_yield_pct": 5.141
    }
   },
   {
@@ -2126,12 +2126,12 @@
    },
    "industry_kpis_found": 1,
    "industry_kpis_total": 8,
-   "updated_at": "2026-12-05 01:24 KST",
+   "updated_at": "2026-12-08 06:00 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 714340103680,
-    "per": 16.11,
-    "pbr": 1.912,
+    "as_of": "2026-12-04",
+    "market_cap": 696003248340,
+    "per": 15.7,
+    "pbr": 1.863,
     "div_yield_pct": null
    }
   },
@@ -2178,13 +2178,13 @@
    },
    "industry_kpis_found": 5,
    "industry_kpis_total": 8,
-   "updated_at": "2026-12-05 01:24 KST",
+   "updated_at": "2026-12-08 06:00 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 1160696781400,
-    "per": 12.72,
-    "pbr": 0.5,
-    "div_yield_pct": 2.617
+    "as_of": "2026-12-04",
+    "market_cap": 1228810629000,
+    "per": 13.46,
+    "pbr": 0.529,
+    "div_yield_pct": 2.472
    }
   },
   {
@@ -2226,13 +2226,13 @@
    },
    "industry_kpis_found": 7,
    "industry_kpis_total": 10,
-   "updated_at": "2026-12-05 01:24 KST",
+   "updated_at": "2026-12-08 06:00 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 32255433256500,
-    "per": 9.53,
-    "pbr": 0.635,
-    "div_yield_pct": 1.828
+    "as_of": "2026-12-04",
+    "market_cap": 31166642260500,
+    "per": 9.21,
+    "pbr": 0.614,
+    "div_yield_pct": 1.892
    }
   },
   {
@@ -2273,13 +2273,13 @@
    },
    "industry_kpis_found": 3,
    "industry_kpis_total": 8,
-   "updated_at": "2026-12-05 01:24 KST",
+   "updated_at": "2026-12-08 06:00 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 196938000000,
-    "per": 49.14,
-    "pbr": 2.043,
-    "div_yield_pct": 3.359
+    "as_of": "2026-12-04",
+    "market_cap": 190323000000,
+    "per": 47.49,
+    "pbr": 1.974,
+    "div_yield_pct": 3.476
    }
   },
   {
@@ -2322,13 +2322,13 @@
    },
    "industry_kpis_found": 3,
    "industry_kpis_total": 9,
-   "updated_at": "2026-12-05 01:24 KST",
+   "updated_at": "2026-12-08 06:01 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 26617743443200,
-    "per": 14.97,
-    "pbr": 0.922,
-    "div_yield_pct": 1.551
+    "as_of": "2026-12-04",
+    "market_cap": 25456356052400,
+    "per": 14.32,
+    "pbr": 0.882,
+    "div_yield_pct": 1.621
    }
   },
   {
@@ -2371,13 +2371,13 @@
    },
    "industry_kpis_found": 3,
    "industry_kpis_total": 9,
-   "updated_at": "2026-12-05 01:24 KST",
+   "updated_at": "2026-12-08 06:00 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 4063202549200,
-    "per": 12.8,
-    "pbr": 1.074,
-    "div_yield_pct": 0.61
+    "as_of": "2026-12-04",
+    "market_cap": 3925320808400,
+    "per": 12.37,
+    "pbr": 1.037,
+    "div_yield_pct": 0.631
    }
   },
   {
@@ -2418,13 +2418,13 @@
    },
    "industry_kpis_found": 3,
    "industry_kpis_total": 9,
-   "updated_at": "2026-12-05 01:24 KST",
+   "updated_at": "2026-12-08 06:00 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 2585035715050,
-    "per": 6.67,
-    "pbr": 0.457,
-    "div_yield_pct": 2.777
+    "as_of": "2026-12-04",
+    "market_cap": 2511294601150,
+    "per": 6.48,
+    "pbr": 0.444,
+    "div_yield_pct": 2.858
    }
   },
   {
@@ -2470,13 +2470,13 @@
    },
    "industry_kpis_found": 7,
    "industry_kpis_total": 8,
-   "updated_at": "2026-12-05 01:24 KST",
+   "updated_at": "2026-12-08 06:00 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 2116759416000,
-    "per": 11.54,
-    "pbr": 0.699,
-    "div_yield_pct": 1.724
+    "as_of": "2026-12-04",
+    "market_cap": 2150213947000,
+    "per": 11.72,
+    "pbr": 0.711,
+    "div_yield_pct": 1.697
    }
   },
   {
@@ -2520,9 +2520,9 @@
    },
    "industry_kpis_found": 5,
    "industry_kpis_total": 8,
-   "updated_at": "2026-12-05 01:24 KST",
+   "updated_at": "2026-12-08 06:01 KST",
    "valuation": {
-    "as_of": "2026-12-03",
+    "as_of": "2026-12-04",
     "market_cap": 4498376074400,
     "per": 12.11,
     "pbr": 1.187,
@@ -2570,13 +2570,13 @@
    },
    "industry_kpis_found": 7,
    "industry_kpis_total": 8,
-   "updated_at": "2026-12-05 01:24 KST",
+   "updated_at": "2026-12-08 06:01 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 1174294190000,
-    "per": 18.31,
-    "pbr": 0.475,
-    "div_yield_pct": 3.072
+    "as_of": "2026-12-04",
+    "market_cap": 1166278530000,
+    "per": 18.18,
+    "pbr": 0.471,
+    "div_yield_pct": 3.093
    }
   },
   {
@@ -2619,13 +2619,13 @@
    },
    "industry_kpis_found": 4,
    "industry_kpis_total": 8,
-   "updated_at": "2026-12-05 01:25 KST",
+   "updated_at": "2026-12-08 06:00 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 911473118880,
-    "per": 11.09,
-    "pbr": 0.487,
-    "div_yield_pct": 1.524
+    "as_of": "2026-12-04",
+    "market_cap": 887389479560,
+    "per": 10.79,
+    "pbr": 0.474,
+    "div_yield_pct": 1.566
    }
   },
   {
@@ -2670,13 +2670,13 @@
    },
    "industry_kpis_found": 7,
    "industry_kpis_total": 10,
-   "updated_at": "2026-12-05 01:25 KST",
+   "updated_at": "2026-12-08 06:00 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 1175102000208000,
-    "per": 6.2,
-    "pbr": 2.18,
-    "div_yield_pct": 0.83
+    "as_of": "2026-12-04",
+    "market_cap": 1103777401190400,
+    "per": 5.82,
+    "pbr": 2.048,
+    "div_yield_pct": 0.883
    }
   },
   {
@@ -2718,12 +2718,12 @@
    },
    "industry_kpis_found": 9,
    "industry_kpis_total": 10,
-   "updated_at": "2026-12-05 01:24 KST",
+   "updated_at": "2026-12-08 06:01 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 14608000000000,
-    "per": 15.86,
-    "pbr": 3.393,
+    "as_of": "2026-12-04",
+    "market_cap": 13534400000000,
+    "per": 14.7,
+    "pbr": 3.144,
     "div_yield_pct": null
    }
   },
@@ -2766,13 +2766,13 @@
    },
    "industry_kpis_found": 5,
    "industry_kpis_total": 9,
-   "updated_at": "2026-12-05 01:25 KST",
+   "updated_at": "2026-12-08 06:01 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 17990338500000,
-    "per": 28.53,
-    "pbr": 1.786,
-    "div_yield_pct": 1.372
+    "as_of": "2026-12-04",
+    "market_cap": 18415916400000,
+    "per": 29.21,
+    "pbr": 1.828,
+    "div_yield_pct": 1.34
    }
   },
   {
@@ -2818,13 +2818,13 @@
    },
    "industry_kpis_found": 6,
    "industry_kpis_total": 8,
-   "updated_at": "2026-12-05 01:25 KST",
+   "updated_at": "2026-12-08 06:01 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 9499131915000,
-    "per": 20.33,
-    "pbr": 6.057,
-    "div_yield_pct": 0.381
+    "as_of": "2026-12-04",
+    "market_cap": 9514197945000,
+    "per": 20.36,
+    "pbr": 6.066,
+    "div_yield_pct": 0.38
    }
   },
   {
@@ -2867,13 +2867,13 @@
    },
    "industry_kpis_found": 8,
    "industry_kpis_total": 10,
-   "updated_at": "2026-12-05 01:25 KST",
+   "updated_at": "2026-12-08 06:01 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 79175317760000,
-    "per": 63.74,
-    "pbr": 7.838,
-    "div_yield_pct": 0.222
+    "as_of": "2026-12-04",
+    "market_cap": 72079416640000,
+    "per": 58.03,
+    "pbr": 7.135,
+    "div_yield_pct": 0.244
    }
   },
   {
@@ -2917,13 +2917,13 @@
    },
    "industry_kpis_found": 5,
    "industry_kpis_total": 11,
-   "updated_at": "2026-12-05 01:25 KST",
+   "updated_at": "2026-12-08 06:01 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 41722118331900,
-    "per": 7.45,
-    "pbr": 0.691,
-    "div_yield_pct": 2.947
+    "as_of": "2026-12-04",
+    "market_cap": 41389860279200,
+    "per": 7.39,
+    "pbr": 0.685,
+    "div_yield_pct": 2.97
    }
   },
   {
@@ -2965,13 +2965,13 @@
    },
    "industry_kpis_found": 3,
    "industry_kpis_total": 7,
-   "updated_at": "2026-12-05 01:25 KST",
+   "updated_at": "2026-12-08 06:01 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 2521863327000,
-    "per": 9.3,
-    "pbr": 0.458,
-    "div_yield_pct": 1.948
+    "as_of": "2026-12-04",
+    "market_cap": 2408521155000,
+    "per": 8.88,
+    "pbr": 0.437,
+    "div_yield_pct": 2.039
    }
   },
   {
@@ -3014,13 +3014,13 @@
    },
    "industry_kpis_found": 3,
    "industry_kpis_total": 10,
-   "updated_at": "2026-12-05 01:25 KST",
+   "updated_at": "2026-12-08 06:01 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 2290100500600,
-    "per": 13.35,
-    "pbr": 3.186,
-    "div_yield_pct": 0.965
+    "as_of": "2026-12-04",
+    "market_cap": 2131166081000,
+    "per": 12.42,
+    "pbr": 2.965,
+    "div_yield_pct": 1.037
    }
   },
   {
@@ -3064,13 +3064,13 @@
    },
    "industry_kpis_found": 6,
    "industry_kpis_total": 10,
-   "updated_at": "2026-12-05 01:25 KST",
+   "updated_at": "2026-12-08 06:01 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 976668292005000,
-    "per": 5.03,
-    "pbr": 3.082,
-    "div_yield_pct": 0.224
+    "as_of": "2026-12-04",
+    "market_cap": 915306933345000,
+    "per": 4.72,
+    "pbr": 2.888,
+    "div_yield_pct": 0.239
    }
   },
   {
@@ -3111,13 +3111,13 @@
    },
    "industry_kpis_found": 6,
    "industry_kpis_total": 8,
-   "updated_at": "2026-12-05 01:25 KST",
+   "updated_at": "2026-12-08 06:02 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 339266454800,
-    "per": 11.43,
-    "pbr": 2.032,
-    "div_yield_pct": 1.316
+    "as_of": "2026-12-04",
+    "market_cap": 321856728830,
+    "per": 10.84,
+    "pbr": 1.928,
+    "div_yield_pct": 1.387
    }
   },
   {
@@ -3160,13 +3160,13 @@
    },
    "industry_kpis_found": 6,
    "industry_kpis_total": 11,
-   "updated_at": "2026-12-05 01:25 KST",
+   "updated_at": "2026-12-08 06:01 KST",
    "valuation": {
-    "as_of": "2026-12-03",
-    "market_cap": 23189656371700,
-    "per": 7.76,
-    "pbr": 0.592,
-    "div_yield_pct": 4.27
+    "as_of": "2026-12-04",
+    "market_cap": 22934824983000,
+    "per": 7.68,
+    "pbr": 0.585,
+    "div_yield_pct": 4.317
    }
   }
  ],

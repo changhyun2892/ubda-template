@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-05 01:26 KST",
+ "built_at": "2026-12-08 06:03 KST",
  "method": "같은 산업 기업 사이 백분위(0~100, 50 = 가운데) · 성향별 가중치는 UBDA가 임의로 정한 기준 · 투자 권유 아님",
  "weights": {
   "stable": {
@@ -79,9 +79,9 @@
   "stable": {
    "label": "안정형",
    "focus": "재무 안정·배당·주가 변동",
-   "score": 42,
+   "score": 46,
    "level": "보통",
-   "comment": "배당수익률 0.82%(업종 7곳 중 2위)는 강점, 부채비율 140%(업종 7곳 중 6위)는 확인할 지점",
+   "comment": "배당수익률 0.89%(업종 7곳 중 1위)는 강점, 부채비율 140%(업종 7곳 중 6위)는 확인할 지점",
    "parts": [
     {
      "key": "axis:stable",
@@ -95,7 +95,7 @@
      "key": "div_yield",
      "label": "배당수익률",
      "weight": 0.25,
-     "score": 83,
+     "score": 100,
      "best": "div_yield",
      "worst": "div_yield"
     },
@@ -122,7 +122,7 @@
    "focus": "수익성과 가격의 균형",
    "score": 35,
    "level": "보통",
-   "comment": "PBR 1.19배(업종 7곳 중 2위)는 강점, 부채비율 140%(업종 7곳 중 6위)는 확인할 지점",
+   "comment": "PBR 1.11배(업종 7곳 중 2위)는 강점, 부채비율 140%(업종 7곳 중 6위)는 확인할 지점",
    "parts": [
     {
      "key": "axis:profit",
@@ -302,8 +302,8 @@
   },
   "per": {
    "label": "PER",
-   "value": 22.3,
-   "text": "22.3배",
+   "value": 20.74,
+   "text": "20.7배",
    "pctile": 60,
    "rank": 3,
    "n": 6,
@@ -311,8 +311,8 @@
   },
   "pbr": {
    "label": "PBR",
-   "value": 1.191,
-   "text": "1.19배",
+   "value": 1.107,
+   "text": "1.11배",
    "pctile": 83,
    "rank": 2,
    "n": 7,
@@ -320,17 +320,17 @@
   },
   "div_yield": {
    "label": "배당수익률",
-   "value": 0.823,
-   "text": "0.82%",
-   "pctile": 83,
-   "rank": 2,
+   "value": 0.885,
+   "text": "0.89%",
+   "pctile": 100,
+   "rank": 1,
    "n": 7,
    "higher_better": true
   },
   "vol_1y": {
    "label": "주가 변동성(연환산)",
-   "value": 94.70807535217128,
-   "text": "94.7%",
+   "value": 94.83970262604494,
+   "text": "94.8%",
    "pctile": 50,
    "rank": 4,
    "n": 7,
@@ -347,13 +347,13 @@
   },
   "ret_1y": {
    "label": "1년 시장 대비 수익률",
-   "value": 48.4349715700565,
-   "text": "+48.4%p",
+   "value": 32.431059766181455,
+   "text": "+32.4%p",
    "pctile": 33,
    "rank": 5,
    "n": 7,
    "higher_better": true
   }
  },
- "stock_asof": "2026-12-03"
+ "stock_asof": "2026-12-04"
 }
