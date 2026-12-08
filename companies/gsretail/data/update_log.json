@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-08 06:01 KST",
+    "checked_at": "2026-12-09 04:47 KST",
     "corp_code": "00140177",
     "reports_total": 18,
     "new_reports": [],
@@ -15,16 +15,16 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-08 06:01 KST",
-    "rows": 957,
-    "last_date": "2026-12-04",
-    "last_close": 20900,
+    "checked_at": "2026-12-09 04:47 KST",
+    "rows": 958,
+    "last_date": "2026-12-07",
+    "last_close": 21500,
     "source": "Yahoo Finance 007070.KS 일봉 (분할 반영 종가)",
     "index": "^KS11"
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-12-08 06:02 KST",
+    "checked_at": "2026-12-09 04:47 KST",
     "spike_days": 27,
     "with_major_disclosure": 8,
     "news_total": 638,
@@ -34,19 +34,19 @@
   },
   "search": {
     "status": "성공",
-    "checked_at": "2026-12-08 06:01 KST",
-    "rows": 412,
+    "checked_at": "2026-12-09 04:47 KST",
+    "rows": 414,
     "groups": [
       "GS리테일",
       "BGF리테일"
     ],
-    "last_period": "2026-11-30",
+    "last_period": "2026-12-07",
     "source": "NAVER API HUB 검색어 트렌드 (주 단위, 상대 비율)"
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-12-08 06:01 KST",
-    "new": 15,
+    "checked_at": "2026-12-09 04:47 KST",
+    "new": 0,
     "total": 638,
     "first": "2026-10-29 16:31",
     "pages": 9,
@@ -54,22 +54,22 @@
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-12-08 06:01 KST",
+    "checked_at": "2026-12-09 04:47 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-12-08 06:02 KST",
-    "rows": 908,
-    "as_of": "2026-12-04",
-    "per": 20.43,
-    "pbr": 0.514
+    "checked_at": "2026-12-09 04:47 KST",
+    "rows": 909,
+    "as_of": "2026-12-07",
+    "per": 21.01,
+    "pbr": 0.529
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-12-08 06:01 KST",
+    "checked_at": "2026-12-09 04:47 KST",
     "matched": 56,
     "total": 56,
     "message": ""
