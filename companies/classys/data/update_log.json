@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-08 06:02 KST",
+    "checked_at": "2026-12-09 04:47 KST",
     "corp_code": "01061327",
     "reports_total": 16,
     "new_reports": [],
@@ -15,16 +15,16 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-08 06:02 KST",
-    "rows": 957,
-    "last_date": "2026-12-04",
-    "last_close": 22200,
+    "checked_at": "2026-12-09 04:47 KST",
+    "rows": 958,
+    "last_date": "2026-12-07",
+    "last_close": 22450,
     "source": "Yahoo Finance 214150.KQ 일봉 (분할 반영 종가)",
     "index": "^KQ11"
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-12-08 06:02 KST",
+    "checked_at": "2026-12-09 04:47 KST",
     "spike_days": 40,
     "with_major_disclosure": 12,
     "news_total": 392,
@@ -34,19 +34,19 @@
   },
   "search": {
     "status": "성공",
-    "checked_at": "2026-12-08 06:02 KST",
-    "rows": 412,
+    "checked_at": "2026-12-09 04:47 KST",
+    "rows": 414,
     "groups": [
       "클래시스",
       "원텍"
     ],
-    "last_period": "2026-11-30",
+    "last_period": "2026-12-07",
     "source": "NAVER API HUB 검색어 트렌드 (주 단위, 상대 비율)"
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-12-08 06:02 KST",
-    "new": 5,
+    "checked_at": "2026-12-09 04:47 KST",
+    "new": 0,
     "total": 392,
     "first": "2026-06-04 06:02",
     "pages": 3,
@@ -54,22 +54,22 @@
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-12-08 06:02 KST",
+    "checked_at": "2026-12-09 04:47 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-12-08 06:02 KST",
-    "rows": 903,
-    "as_of": "2026-12-04",
-    "per": 13.06,
-    "pbr": 2.617
+    "checked_at": "2026-12-09 04:47 KST",
+    "rows": 904,
+    "as_of": "2026-12-07",
+    "per": 13.2,
+    "pbr": 2.646
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-12-08 06:02 KST",
+    "checked_at": "2026-12-09 04:47 KST",
     "matched": 56,
     "total": 56,
     "message": ""

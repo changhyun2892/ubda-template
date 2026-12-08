@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-08 06:02 KST",
+    "checked_at": "2026-12-09 04:47 KST",
     "corp_code": "01267684",
     "reports_total": 19,
     "new_reports": [],
@@ -9,7 +9,7 @@
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-12-08 06:02 KST",
+    "checked_at": "2026-12-09 04:47 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
@@ -22,27 +22,27 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-08 06:02 KST",
-    "rows": 957,
-    "last_date": "2026-12-04",
-    "last_close": 22050,
+    "checked_at": "2026-12-09 04:47 KST",
+    "rows": 958,
+    "last_date": "2026-12-07",
+    "last_close": 22250,
     "source": "Yahoo Finance 284740.KS 일봉 (분할 반영 종가)",
     "index": "^KS11"
   },
   "search": {
     "status": "성공",
-    "checked_at": "2026-12-08 06:02 KST",
-    "rows": 412,
+    "checked_at": "2026-12-09 04:47 KST",
+    "rows": 414,
     "groups": [
       "쿠쿠홈시스",
       "코웨이"
     ],
-    "last_period": "2026-11-30",
+    "last_period": "2026-12-07",
     "source": "NAVER API HUB 검색어 트렌드 (주 단위, 상대 비율)"
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-12-08 06:02 KST",
+    "checked_at": "2026-12-09 04:47 KST",
     "new": 0,
     "total": 77,
     "first": "2025-09-10 10:46",
@@ -51,7 +51,7 @@
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-12-08 06:02 KST",
+    "checked_at": "2026-12-09 04:47 KST",
     "spike_days": 22,
     "with_major_disclosure": 4,
     "news_total": 77,
@@ -61,15 +61,15 @@
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-12-08 06:02 KST",
-    "rows": 905,
-    "as_of": "2026-12-04",
-    "per": 3.9,
-    "pbr": 0.436
+    "checked_at": "2026-12-09 04:47 KST",
+    "rows": 906,
+    "as_of": "2026-12-07",
+    "per": 3.93,
+    "pbr": 0.44
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-12-08 06:02 KST",
+    "checked_at": "2026-12-09 04:47 KST",
     "matched": 54,
     "total": 54,
     "message": ""
