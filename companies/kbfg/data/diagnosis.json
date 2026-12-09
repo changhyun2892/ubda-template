@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-09 04:49 KST",
+ "built_at": "2026-12-10 07:50 KST",
  "method": "같은 산업 기업 사이 백분위(0~100, 50 = 가운데) · 성향별 가중치는 UBDA가 임의로 정한 기준 · 투자 권유 아님",
  "weights": {
   "stable": {
@@ -81,7 +81,7 @@
    "focus": "재무 안정·배당·주가 변동",
    "score": 50,
    "level": "보통",
-   "comment": "대손비용률 0.49%(업종 9곳 중 3위)는 강점, 배당수익률 2.92%(업종 9곳 중 7위)는 확인할 지점",
+   "comment": "대손비용률 0.49%(업종 9곳 중 3위)는 강점, 배당수익률 2.83%(업종 9곳 중 7위)는 확인할 지점",
    "parts": [
     {
      "key": "axis:stable",
@@ -122,7 +122,7 @@
    "focus": "수익성과 가격의 균형",
    "score": 54,
    "level": "보통",
-   "comment": "ROE 9.7%(업종 9곳 중 2위)는 강점, PER 8.3배(업종 9곳 중 8위)는 확인할 지점",
+   "comment": "ROE 9.7%(업종 9곳 중 2위)는 강점, PER 8.6배(업종 9곳 중 8위)는 확인할 지점",
    "parts": [
     {
      "key": "axis:profit",
@@ -161,9 +161,9 @@
   "active": {
    "label": "적극투자형",
    "focus": "성장과 주가 흐름",
-   "score": 70,
-   "level": "높음",
-   "comment": "1년 시장 대비 수익률 -5.3%p(업종 9곳 중 2위) 등 이 성향이 보는 지표가 업종 중간 이상 · 2023년 이후 주가 급변일 30일",
+   "score": 63,
+   "level": "보통",
+   "comment": "ROE 9.7%(업종 9곳 중 2위) 등 이 성향이 보는 지표가 업종 중간 이상 · 2023년 이후 주가 급변일 30일",
    "parts": [
     {
      "key": "axis:growth",
@@ -177,9 +177,9 @@
      "key": "ret_1y",
      "label": "1년 시장 대비 수익률",
      "weight": 0.3,
-     "score": 88,
-     "best": "ret_1y",
-     "worst": "ret_1y"
+     "score": null,
+     "best": null,
+     "worst": null
     },
     {
      "key": "axis:profit",
@@ -302,8 +302,8 @@
   },
   "per": {
    "label": "PER",
-   "value": 8.3,
-   "text": "8.3배",
+   "value": 8.57,
+   "text": "8.6배",
    "pctile": 12,
    "rank": 8,
    "n": 9,
@@ -311,8 +311,8 @@
   },
   "pbr": {
    "label": "PBR",
-   "value": 0.869,
-   "text": "0.87배",
+   "value": 0.897,
+   "text": "0.90배",
    "pctile": 12,
    "rank": 8,
    "n": 9,
@@ -320,8 +320,8 @@
   },
   "div_yield": {
    "label": "배당수익률",
-   "value": 2.925,
-   "text": "2.92%",
+   "value": 2.834,
+   "text": "2.83%",
    "pctile": 25,
    "rank": 7,
    "n": 9,
@@ -329,7 +329,7 @@
   },
   "vol_1y": {
    "label": "주가 변동성(연환산)",
-   "value": 40.96961373742276,
+   "value": 41.00956423489494,
    "text": "41.0%",
    "pctile": 25,
    "rank": 7,
@@ -347,13 +347,13 @@
   },
   "ret_1y": {
    "label": "1년 시장 대비 수익률",
-   "value": -5.288180940078724,
-   "text": "-5.3%p",
-   "pctile": 88,
-   "rank": 2,
-   "n": 9,
+   "value": null,
+   "text": "–",
+   "pctile": null,
+   "rank": null,
+   "n": 0,
    "higher_better": true
   }
  },
- "stock_asof": "2026-12-07"
+ "stock_asof": "2026-12-09"
 }

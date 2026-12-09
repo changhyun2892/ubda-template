@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-09 04:49 KST",
+ "built_at": "2026-12-10 07:50 KST",
  "method": "같은 산업 기업 사이 백분위(0~100, 50 = 가운데) · 성향별 가중치는 UBDA가 임의로 정한 기준 · 투자 권유 아님",
  "weights": {
   "stable": {
@@ -68,7 +68,7 @@
   },
   "value": {
    "label": "가격 매력",
-   "score": 11,
+   "score": 22,
    "factors": [
     "per",
     "pbr"
@@ -120,9 +120,9 @@
   "neutral": {
    "label": "위험중립형",
    "focus": "수익성과 가격의 균형",
-   "score": 18,
+   "score": 21,
    "level": "낮음",
-   "comment": "강점으로 꼽을 지표가 없고 PBR 2.12배(업종 10곳 중 9위)가 가장 약함",
+   "comment": "강점으로 꼽을 지표가 없고 영업이익률 -1.4%(업종 10곳 중 9위)가 가장 약함",
    "parts": [
     {
      "key": "axis:profit",
@@ -136,7 +136,7 @@
      "key": "axis:value",
      "label": "가격 매력",
      "weight": 0.3,
-     "score": 11,
+     "score": 22,
      "best": "pbr",
      "worst": "pbr"
     },
@@ -161,9 +161,9 @@
   "active": {
    "label": "적극투자형",
    "focus": "성장과 주가 흐름",
-   "score": 38,
-   "level": "보통",
-   "comment": "1년 시장 대비 수익률 -4.5%p(업종 10곳 중 4위)는 강점, 영업이익 증가율 -111.7%(업종 10곳 중 9위)는 확인할 지점 · 2023년 이후 주가 급변일 32일",
+   "score": 25,
+   "level": "낮음",
+   "comment": "총자산회전율 1.15회(업종 10곳 중 2위)는 강점, 영업이익률 -1.4%(업종 10곳 중 9위)는 확인할 지점 · 2023년 이후 주가 급변일 32일",
    "parts": [
     {
      "key": "axis:growth",
@@ -177,9 +177,9 @@
      "key": "ret_1y",
      "label": "1년 시장 대비 수익률",
      "weight": 0.3,
-     "score": 67,
-     "best": "ret_1y",
-     "worst": "ret_1y"
+     "score": null,
+     "best": null,
+     "worst": null
     },
     {
      "key": "axis:profit",
@@ -311,10 +311,10 @@
   },
   "pbr": {
    "label": "PBR",
-   "value": 2.115,
-   "text": "2.12배",
-   "pctile": 11,
-   "rank": 9,
+   "value": 1.982,
+   "text": "1.98배",
+   "pctile": 22,
+   "rank": 8,
    "n": 10,
    "higher_better": false
   },
@@ -329,8 +329,8 @@
   },
   "vol_1y": {
    "label": "주가 변동성(연환산)",
-   "value": 54.8485026145665,
-   "text": "54.8%",
+   "value": 54.92615551136405,
+   "text": "54.9%",
    "pctile": 33,
    "rank": 7,
    "n": 10,
@@ -347,13 +347,13 @@
   },
   "ret_1y": {
    "label": "1년 시장 대비 수익률",
-   "value": -4.544692816624529,
-   "text": "-4.5%p",
-   "pctile": 67,
-   "rank": 4,
-   "n": 10,
+   "value": null,
+   "text": "–",
+   "pctile": null,
+   "rank": null,
+   "n": 0,
    "higher_better": true
   }
  },
- "stock_asof": "2026-12-07"
+ "stock_asof": "2026-12-09"
 }

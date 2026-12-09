@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-09 04:49 KST",
+ "built_at": "2026-12-10 07:50 KST",
  "method": "같은 산업 기업 사이 백분위(0~100, 50 = 가운데) · 성향별 가중치는 UBDA가 임의로 정한 기준 · 투자 권유 아님",
  "weights": {
   "stable": {
@@ -122,7 +122,7 @@
    "focus": "수익성과 가격의 균형",
    "score": 0,
    "level": "낮음",
-   "comment": "강점으로 꼽을 지표가 없고 부채비율 265%(업종 4곳 중 4위)가 가장 약함",
+   "comment": "강점으로 꼽을 지표가 없고 매출 증가율 7.5%(업종 4곳 중 4위)가 가장 약함",
    "parts": [
     {
      "key": "axis:profit",
@@ -161,9 +161,9 @@
   "active": {
    "label": "적극투자형",
    "focus": "성장과 주가 흐름",
-   "score": 20,
+   "score": 0,
    "level": "낮음",
-   "comment": "1년 시장 대비 수익률 -66.6%p(업종 4곳 중 2위)는 강점, 매출 증가율 7.5%(업종 4곳 중 4위)는 확인할 지점 · 2023년 이후 주가 급변일 34일",
+   "comment": "강점으로 꼽을 지표가 없고 매출 증가율 7.5%(업종 4곳 중 4위)가 가장 약함 · 2023년 이후 주가 급변일 34일",
    "parts": [
     {
      "key": "axis:growth",
@@ -177,9 +177,9 @@
      "key": "ret_1y",
      "label": "1년 시장 대비 수익률",
      "weight": 0.3,
-     "score": 67,
-     "best": "ret_1y",
-     "worst": "ret_1y"
+     "score": null,
+     "best": null,
+     "worst": null
     },
     {
      "key": "axis:profit",
@@ -302,8 +302,8 @@
   },
   "per": {
    "label": "PER",
-   "value": 14.64,
-   "text": "14.6배",
+   "value": 15.09,
+   "text": "15.1배",
    "pctile": 0,
    "rank": 4,
    "n": 4,
@@ -311,8 +311,8 @@
   },
   "pbr": {
    "label": "PBR",
-   "value": 3.131,
-   "text": "3.13배",
+   "value": 3.227,
+   "text": "3.23배",
    "pctile": 0,
    "rank": 4,
    "n": 4,
@@ -329,8 +329,8 @@
   },
   "vol_1y": {
    "label": "주가 변동성(연환산)",
-   "value": 60.62804214527703,
-   "text": "60.6%",
+   "value": 60.496853560315266,
+   "text": "60.5%",
    "pctile": 33,
    "rank": 3,
    "n": 4,
@@ -347,13 +347,13 @@
   },
   "ret_1y": {
    "label": "1년 시장 대비 수익률",
-   "value": -66.58055434401149,
-   "text": "-66.6%p",
-   "pctile": 67,
-   "rank": 2,
-   "n": 4,
+   "value": null,
+   "text": "–",
+   "pctile": null,
+   "rank": null,
+   "n": 0,
    "higher_better": true
   }
  },
- "stock_asof": "2026-12-07"
+ "stock_asof": "2026-12-09"
 }
