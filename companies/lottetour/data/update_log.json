@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-09 04:45 KST",
+    "checked_at": "2026-12-10 07:44 KST",
     "corp_code": "00231372",
     "reports_total": 17,
     "new_reports": [],
@@ -9,7 +9,7 @@
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-12-09 04:46 KST",
+    "checked_at": "2026-12-10 07:44 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
@@ -22,16 +22,16 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-09 04:46 KST",
-    "rows": 958,
-    "last_date": "2026-12-07",
-    "last_close": 8790,
+    "checked_at": "2026-12-10 07:44 KST",
+    "rows": 960,
+    "last_date": "2026-12-09",
+    "last_close": 8720,
     "source": "Yahoo Finance 032350.KS 일봉 (분할 반영 종가)",
     "index": "^KS11"
   },
   "search": {
     "status": "성공",
-    "checked_at": "2026-12-09 04:46 KST",
+    "checked_at": "2026-12-10 07:44 KST",
     "rows": 414,
     "groups": [
       "롯데관광개발",
@@ -42,34 +42,34 @@
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-12-09 04:46 KST",
-    "new": 11,
-    "total": 594,
+    "checked_at": "2026-12-10 07:44 KST",
+    "new": 1,
+    "total": 595,
     "first": "2026-06-16 16:52",
     "pages": 2,
     "source": "NAVER API HUB 뉴스 검색 (제목에 회사명 포함 기사만)"
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-12-09 04:46 KST",
+    "checked_at": "2026-12-10 07:44 KST",
     "spike_days": 37,
     "with_major_disclosure": 9,
-    "news_total": 594,
+    "news_total": 595,
     "disclosures_total": 351,
     "disclosures_new": 0,
     "rule": "시장 대비 = 등락률 − 베타×시장지수 등락률(베타는 직전 250거래일, 수정주가). |시장 대비| ≥ 평소 변동폭의 2.5배 또는 ≥ 5.0%, 연도별 상위 10일"
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-12-09 04:46 KST",
-    "rows": 908,
-    "as_of": "2026-12-07",
-    "per": 15.81,
-    "pbr": 1.876
+    "checked_at": "2026-12-10 07:44 KST",
+    "rows": 910,
+    "as_of": "2026-12-09",
+    "per": 15.68,
+    "pbr": 1.861
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-12-09 04:46 KST",
+    "checked_at": "2026-12-10 07:44 KST",
     "matched": 52,
     "total": 52,
     "message": ""
