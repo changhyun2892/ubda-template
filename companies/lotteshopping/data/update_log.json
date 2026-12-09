@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-09 04:45 KST",
+    "checked_at": "2026-12-10 07:44 KST",
     "corp_code": "00120526",
     "reports_total": 17,
     "new_reports": [],
@@ -15,16 +15,16 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-09 04:45 KST",
-    "rows": 958,
-    "last_date": "2026-12-07",
-    "last_close": 81700,
+    "checked_at": "2026-12-10 07:45 KST",
+    "rows": 960,
+    "last_date": "2026-12-09",
+    "last_close": 82700,
     "source": "Yahoo Finance 023530.KS 일봉 (분할 반영 종가)",
     "index": "^KS11"
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-12-09 04:45 KST",
+    "checked_at": "2026-12-10 07:45 KST",
     "spike_days": 29,
     "with_major_disclosure": 7,
     "news_total": 385,
@@ -34,7 +34,7 @@
   },
   "search": {
     "status": "성공",
-    "checked_at": "2026-12-09 04:45 KST",
+    "checked_at": "2026-12-10 07:45 KST",
     "rows": 828,
     "groups": [
       "롯데쇼핑",
@@ -47,8 +47,8 @@
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-12-09 04:45 KST",
-    "new": 3,
+    "checked_at": "2026-12-10 07:45 KST",
+    "new": 0,
     "total": 385,
     "first": "2026-11-01 19:50",
     "pages": 10,
@@ -56,22 +56,22 @@
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-12-09 04:45 KST",
+    "checked_at": "2026-12-10 07:45 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-12-09 04:45 KST",
-    "rows": 909,
-    "as_of": "2026-12-07",
-    "per": 6.26,
-    "pbr": 0.152
+    "checked_at": "2026-12-10 07:45 KST",
+    "rows": 911,
+    "as_of": "2026-12-09",
+    "per": 6.33,
+    "pbr": 0.154
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-12-09 04:45 KST",
+    "checked_at": "2026-12-10 07:45 KST",
     "matched": 56,
     "total": 56,
     "message": ""

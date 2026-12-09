@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-09 04:47 KST",
+    "checked_at": "2026-12-10 07:47 KST",
     "corp_code": "01190568",
     "reports_total": 16,
     "new_reports": [],
@@ -15,26 +15,26 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-09 04:47 KST",
-    "rows": 675,
-    "last_date": "2026-12-07",
-    "last_close": 303500,
+    "checked_at": "2026-12-10 07:47 KST",
+    "rows": 677,
+    "last_date": "2026-12-09",
+    "last_close": 289000,
     "source": "Yahoo Finance 278470.KS 일봉 (분할 반영 종가)",
     "index": "^KS11"
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-12-09 04:47 KST",
+    "checked_at": "2026-12-10 07:47 KST",
     "spike_days": 30,
     "with_major_disclosure": 6,
-    "news_total": 1057,
+    "news_total": 1107,
     "disclosures_total": 217,
     "disclosures_new": 0,
     "rule": "시장 대비 = 등락률 − 베타×시장지수 등락률(베타는 직전 250거래일, 수정주가). |시장 대비| ≥ 평소 변동폭의 2.5배 또는 ≥ 5.0%, 연도별 상위 10일"
   },
   "search": {
     "status": "성공",
-    "checked_at": "2026-12-09 04:47 KST",
+    "checked_at": "2026-12-10 07:47 KST",
     "rows": 621,
     "groups": [
       "에이피알",
@@ -46,31 +46,31 @@
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-12-09 04:47 KST",
-    "new": 76,
-    "total": 1057,
+    "checked_at": "2026-12-10 07:47 KST",
+    "new": 50,
+    "total": 1107,
     "first": "2026-10-19 14:26",
-    "pages": 5,
+    "pages": 2,
     "source": "NAVER API HUB 뉴스 검색 (제목에 회사명 포함 기사만)"
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-12-09 04:47 KST",
+    "checked_at": "2026-12-10 07:47 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-12-09 04:47 KST",
-    "rows": 675,
-    "as_of": "2026-12-07",
-    "per": 24.29,
-    "pbr": 17.112
+    "checked_at": "2026-12-10 07:47 KST",
+    "rows": 677,
+    "as_of": "2026-12-09",
+    "per": 23.13,
+    "pbr": 16.295
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-12-09 04:47 KST",
+    "checked_at": "2026-12-10 07:47 KST",
     "matched": 52,
     "total": 52,
     "message": ""

@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-09 04:47 KST",
+    "checked_at": "2026-12-10 07:48 KST",
     "corp_code": "00428321",
     "reports_total": 20,
     "new_reports": [],
@@ -15,16 +15,16 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-09 04:47 KST",
-    "rows": 958,
-    "last_date": "2026-12-07",
-    "last_close": 4560,
+    "checked_at": "2026-12-10 07:48 KST",
+    "rows": 960,
+    "last_date": "2026-12-09",
+    "last_close": 4640,
     "source": "Yahoo Finance 101530.KS 일봉 (분할 반영 종가)",
     "index": "^KS11"
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-12-09 04:47 KST",
+    "checked_at": "2026-12-10 07:48 KST",
     "spike_days": 25,
     "with_major_disclosure": 2,
     "news_total": 648,
@@ -34,7 +34,7 @@
   },
   "search": {
     "status": "성공",
-    "checked_at": "2026-12-09 04:47 KST",
+    "checked_at": "2026-12-10 07:48 KST",
     "rows": 825,
     "groups": [
       "해태제과",
@@ -47,8 +47,8 @@
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-12-09 04:47 KST",
-    "new": 7,
+    "checked_at": "2026-12-10 07:48 KST",
+    "new": 0,
     "total": 648,
     "first": "2026-09-21 08:56",
     "pages": 2,
@@ -56,22 +56,22 @@
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-12-09 04:47 KST",
+    "checked_at": "2026-12-10 07:48 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-12-09 04:47 KST",
-    "rows": 897,
-    "as_of": "2026-12-07",
-    "per": 5.97,
-    "pbr": 0.383
+    "checked_at": "2026-12-10 07:48 KST",
+    "rows": 899,
+    "as_of": "2026-12-09",
+    "per": 6.07,
+    "pbr": 0.39
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-12-09 04:47 KST",
+    "checked_at": "2026-12-10 07:48 KST",
     "matched": 56,
     "total": 56,
     "message": ""
