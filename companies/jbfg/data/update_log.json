@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-09 04:48 KST",
+    "checked_at": "2026-12-10 07:47 KST",
     "corp_code": "00980122",
     "reports_total": 20,
     "new_reports": [],
@@ -15,26 +15,26 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-09 04:48 KST",
-    "rows": 958,
-    "last_date": "2026-12-07",
-    "last_close": 23800,
+    "checked_at": "2026-12-10 07:47 KST",
+    "rows": 960,
+    "last_date": "2026-12-09",
+    "last_close": 24800,
     "source": "Yahoo Finance 175330.KS 일봉 (분할 반영 종가)",
     "index": "^KS11"
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-12-09 04:48 KST",
+    "checked_at": "2026-12-10 07:47 KST",
     "spike_days": 28,
     "with_major_disclosure": 3,
     "news_total": 55,
-    "disclosures_total": 685,
-    "disclosures_new": 0,
+    "disclosures_total": 687,
+    "disclosures_new": 2,
     "rule": "시장 대비 = 등락률 − 베타×시장지수 등락률(베타는 직전 250거래일, 수정주가). |시장 대비| ≥ 평소 변동폭의 2.5배 또는 ≥ 5.0%, 연도별 상위 10일"
   },
   "search": {
     "status": "성공",
-    "checked_at": "2026-12-09 04:48 KST",
+    "checked_at": "2026-12-10 07:47 KST",
     "rows": 549,
     "groups": [
       "JB금융지주",
@@ -46,7 +46,7 @@
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-12-09 04:48 KST",
+    "checked_at": "2026-12-10 07:47 KST",
     "new": 0,
     "total": 55,
     "first": "2026-08-13 19:40",
@@ -55,22 +55,22 @@
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-12-09 04:48 KST",
+    "checked_at": "2026-12-10 07:47 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-12-09 04:49 KST",
-    "rows": 745,
-    "as_of": "2026-12-07",
-    "per": 6.02,
-    "pbr": 0.722
+    "checked_at": "2026-12-10 07:47 KST",
+    "rows": 747,
+    "as_of": "2026-12-09",
+    "per": 6.27,
+    "pbr": 0.753
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-12-09 04:48 KST",
+    "checked_at": "2026-12-10 07:47 KST",
     "matched": 50,
     "total": 50,
     "message": ""
