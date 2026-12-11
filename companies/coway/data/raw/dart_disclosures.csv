@@ -341,3 +341,6 @@ rcept_no,rcept_dt,report_nm,flr_nm,rm,category,viewer_url
 20261208000243,20261208,주식등의대량보유상황보고서(일반),넷마블,,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000243
 20261208000247,20261208,임원ㆍ주요주주특정증권등소유상황보고서,넷마블,,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000247
 20261208800490,20261208,최대주주등소유주식변동신고서,코웨이,유,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800490
+20261210800955,20261210,타인에대한채무보증결정,코웨이,유,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800955
+20261210800971,20261210,타인에대한채무보증결정,코웨이,유,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800971
+20261210800985,20261210,타인에대한채무보증결정,코웨이,유,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800985
