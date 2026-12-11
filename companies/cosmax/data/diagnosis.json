@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-10 07:50 KST",
+ "built_at": "2026-12-11 09:41 KST",
  "method": "같은 산업 기업 사이 백분위(0~100, 50 = 가운데) · 성향별 가중치는 UBDA가 임의로 정한 기준 · 투자 권유 아님",
  "weights": {
   "stable": {
@@ -122,7 +122,7 @@
    "focus": "수익성과 가격의 균형",
    "score": 33,
    "level": "낮음",
-   "comment": "ROE 23.4%(업종 5곳 중 2위)는 강점, PBR 5.90배(업종 5곳 중 5위)는 확인할 지점",
+   "comment": "ROE 23.4%(업종 5곳 중 2위)는 강점, PBR 5.91배(업종 5곳 중 5위)는 확인할 지점",
    "parts": [
     {
      "key": "axis:profit",
@@ -161,9 +161,9 @@
   "active": {
    "label": "적극투자형",
    "focus": "성장과 주가 흐름",
-   "score": 50,
+   "score": 58,
    "level": "보통",
-   "comment": "ROE 23.4%(업종 5곳 중 2위)는 강점, 영업이익 증가율 11.6%(업종 5곳 중 4위)는 확인할 지점 · 2023년 이후 주가 급변일 40일",
+   "comment": "1년 시장 대비 수익률 +82.7%p(업종 5곳 중 2위)는 강점, 영업이익 증가율 11.6%(업종 5곳 중 4위)는 확인할 지점 · 2023년 이후 주가 급변일 40일",
    "parts": [
     {
      "key": "axis:growth",
@@ -177,9 +177,9 @@
      "key": "ret_1y",
      "label": "1년 시장 대비 수익률",
      "weight": 0.3,
-     "score": null,
-     "best": null,
-     "worst": null
+     "score": 75,
+     "best": "ret_1y",
+     "worst": "ret_1y"
     },
     {
      "key": "axis:profit",
@@ -302,7 +302,7 @@
   },
   "per": {
    "label": "PER",
-   "value": 17.29,
+   "value": 17.31,
    "text": "17.3배",
    "pctile": 33,
    "rank": 3,
@@ -311,8 +311,8 @@
   },
   "pbr": {
    "label": "PBR",
-   "value": 5.899,
-   "text": "5.90배",
+   "value": 5.908,
+   "text": "5.91배",
    "pctile": 0,
    "rank": 5,
    "n": 5,
@@ -320,7 +320,7 @@
   },
   "div_yield": {
    "label": "배당수익률",
-   "value": 0.994,
+   "value": 0.992,
    "text": "0.99%",
    "pctile": 75,
    "rank": 2,
@@ -329,8 +329,8 @@
   },
   "vol_1y": {
    "label": "주가 변동성(연환산)",
-   "value": 56.78795139268343,
-   "text": "56.8%",
+   "value": 56.93458441137902,
+   "text": "56.9%",
    "pctile": 50,
    "rank": 3,
    "n": 5,
@@ -347,13 +347,13 @@
   },
   "ret_1y": {
    "label": "1년 시장 대비 수익률",
-   "value": null,
-   "text": "–",
-   "pctile": null,
-   "rank": null,
-   "n": 0,
+   "value": 82.73870955420044,
+   "text": "+82.7%p",
+   "pctile": 75,
+   "rank": 2,
+   "n": 5,
    "higher_better": true
   }
  },
- "stock_asof": "2026-12-09"
+ "stock_asof": "2026-12-11"
 }
