@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-10 07:45 KST",
+    "checked_at": "2026-12-11 09:38 KST",
     "corp_code": "01407909",
     "reports_total": 24,
     "new_reports": [],
@@ -15,16 +15,16 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-10 07:45 KST",
-    "rows": 960,
-    "last_date": "2026-12-09",
-    "last_close": 3810,
+    "checked_at": "2026-12-11 09:38 KST",
+    "rows": 962,
+    "last_date": "2026-12-11",
+    "last_close": 3690,
     "source": "Yahoo Finance 336570.KQ 일봉 (분할 반영 종가)",
     "index": "^KQ11"
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-12-10 07:45 KST",
+    "checked_at": "2026-12-11 09:38 KST",
     "spike_days": 40,
     "with_major_disclosure": 11,
     "news_total": 542,
@@ -34,7 +34,7 @@
   },
   "search": {
     "status": "성공",
-    "checked_at": "2026-12-10 07:45 KST",
+    "checked_at": "2026-12-11 09:38 KST",
     "rows": 414,
     "groups": [
       "원텍",
@@ -45,8 +45,8 @@
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-12-10 07:45 KST",
-    "new": 8,
+    "checked_at": "2026-12-11 09:38 KST",
+    "new": 0,
     "total": 542,
     "first": "2026-01-26 15:26",
     "pages": 5,
@@ -54,22 +54,22 @@
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-12-10 07:45 KST",
+    "checked_at": "2026-12-11 09:38 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-12-10 07:45 KST",
-    "rows": 910,
-    "as_of": "2026-12-09",
-    "per": 11.46,
-    "pbr": 2.038
+    "checked_at": "2026-12-11 09:38 KST",
+    "rows": 912,
+    "as_of": "2026-12-11",
+    "per": 11.1,
+    "pbr": 1.973
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-12-10 07:45 KST",
+    "checked_at": "2026-12-11 09:38 KST",
     "matched": 56,
     "total": 56,
     "message": ""
