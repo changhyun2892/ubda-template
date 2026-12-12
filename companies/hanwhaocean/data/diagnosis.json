@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-11 09:41 KST",
+ "built_at": "2026-12-12 09:51 KST",
  "method": "같은 산업 기업 사이 백분위(0~100, 50 = 가운데) · 성향별 가중치는 UBDA가 임의로 정한 기준 · 투자 권유 아님",
  "weights": {
   "stable": {
@@ -161,9 +161,9 @@
   "active": {
    "label": "적극투자형",
    "focus": "성장과 주가 흐름",
-   "score": 50,
-   "level": "보통",
-   "comment": "영업이익 증가율 390.8%(업종 4곳 중 1위)는 강점, 1년 시장 대비 수익률 -79.7%p(업종 4곳 중 4위)는 확인할 지점 · 2023년 이후 주가 급변일 40일",
+   "score": 72,
+   "level": "높음",
+   "comment": "영업이익 증가율 390.8%(업종 4곳 중 1위)는 강점, 총자산회전율 0.67회(업종 4곳 중 3위)는 확인할 지점 · 2023년 이후 주가 급변일 40일",
    "parts": [
     {
      "key": "axis:growth",
@@ -177,9 +177,9 @@
      "key": "ret_1y",
      "label": "1년 시장 대비 수익률",
      "weight": 0.3,
-     "score": 0,
-     "best": "ret_1y",
-     "worst": "ret_1y"
+     "score": null,
+     "best": null,
+     "worst": null
     },
     {
      "key": "axis:profit",
@@ -302,8 +302,8 @@
   },
   "per": {
    "label": "PER",
-   "value": 8.06,
-   "text": "8.1배",
+   "value": 7.92,
+   "text": "7.9배",
    "pctile": 67,
    "rank": 2,
    "n": 4,
@@ -311,8 +311,8 @@
   },
   "pbr": {
    "label": "PBR",
-   "value": 2.116,
-   "text": "2.12배",
+   "value": 2.079,
+   "text": "2.08배",
    "pctile": 67,
    "rank": 2,
    "n": 4,
@@ -329,7 +329,7 @@
   },
   "vol_1y": {
    "label": "주가 변동성(연환산)",
-   "value": 72.96185608864745,
+   "value": 73.03651670771029,
    "text": "73.0%",
    "pctile": 0,
    "rank": 4,
@@ -347,11 +347,11 @@
   },
   "ret_1y": {
    "label": "1년 시장 대비 수익률",
-   "value": -79.73836728302662,
-   "text": "-79.7%p",
-   "pctile": 0,
-   "rank": 4,
-   "n": 4,
+   "value": null,
+   "text": "–",
+   "pctile": null,
+   "rank": null,
+   "n": 0,
    "higher_better": true
   }
  },

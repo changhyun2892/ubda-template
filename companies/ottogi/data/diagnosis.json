@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-11 09:41 KST",
+ "built_at": "2026-12-12 09:51 KST",
  "method": "같은 산업 기업 사이 백분위(0~100, 50 = 가운데) · 성향별 가중치는 UBDA가 임의로 정한 기준 · 투자 권유 아님",
  "weights": {
   "stable": {
@@ -79,7 +79,7 @@
   "stable": {
    "label": "안정형",
    "focus": "재무 안정·배당·주가 변동",
-   "score": 49,
+   "score": 45,
    "level": "보통",
    "comment": "주가 변동성(연환산) 27.7%(업종 8곳 중 2위)는 강점, ROE 3.3%(업종 8곳 중 7위)는 확인할 지점",
    "parts": [
@@ -95,7 +95,7 @@
      "key": "div_yield",
      "label": "배당수익률",
      "weight": 0.25,
-     "score": 57,
+     "score": 43,
      "best": "div_yield",
      "worst": "div_yield"
     },
@@ -161,7 +161,7 @@
   "active": {
    "label": "적극투자형",
    "focus": "성장과 주가 흐름",
-   "score": 39,
+   "score": 43,
    "level": "보통",
    "comment": "강점으로 꼽을 지표가 없고 ROE 3.3%(업종 8곳 중 7위)가 가장 약함",
    "parts": [
@@ -177,9 +177,9 @@
      "key": "ret_1y",
      "label": "1년 시장 대비 수익률",
      "weight": 0.3,
-     "score": 29,
-     "best": "ret_1y",
-     "worst": "ret_1y"
+     "score": null,
+     "best": null,
+     "worst": null
     },
     {
      "key": "axis:profit",
@@ -302,8 +302,8 @@
   },
   "per": {
    "label": "PER",
-   "value": 19.18,
-   "text": "19.2배",
+   "value": 19.12,
+   "text": "19.1배",
    "pctile": 14,
    "rank": 7,
    "n": 8,
@@ -311,7 +311,7 @@
   },
   "pbr": {
    "label": "PBR",
-   "value": 0.497,
+   "value": 0.496,
    "text": "0.50배",
    "pctile": 71,
    "rank": 3,
@@ -320,16 +320,16 @@
   },
   "div_yield": {
    "label": "배당수익률",
-   "value": 2.932,
-   "text": "2.93%",
-   "pctile": 57,
-   "rank": 4,
+   "value": 2.941,
+   "text": "2.94%",
+   "pctile": 43,
+   "rank": 5,
    "n": 8,
    "higher_better": true
   },
   "vol_1y": {
    "label": "주가 변동성(연환산)",
-   "value": 27.692948276647,
+   "value": 27.70554521185047,
    "text": "27.7%",
    "pctile": 86,
    "rank": 2,
@@ -347,11 +347,11 @@
   },
   "ret_1y": {
    "label": "1년 시장 대비 수익률",
-   "value": -44.41872456765867,
-   "text": "-44.4%p",
-   "pctile": 29,
-   "rank": 6,
-   "n": 8,
+   "value": null,
+   "text": "–",
+   "pctile": null,
+   "rank": null,
+   "n": 0,
    "higher_better": true
   }
  },
