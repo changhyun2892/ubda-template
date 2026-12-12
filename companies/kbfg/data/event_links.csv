@@ -63,8 +63,303 @@ date,rcept_dt,category,major,report_nm,flr_nm,rcept_no,viewer_url
 2026-07-02,20260702,기타,,증권발행실적보고서,KB금융,20260702000533,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260702000533
 2026-07-10,20260709,기타,,기업설명회(IR)개최(안내공시),KB금융,20260709800262,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260709800262
 2026-07-31,20260730,기타,,증권발행실적보고서,KB금융,20260730000322,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260730000322
-2026-08-20,20260819,기타,,[기재정정]주요사항보고서(상각형조건부자본증권발행결정),KB금융,20260819000279,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260819000279
-2026-08-20,20260819,기타,,증권신고서(채무증권),KB금융,20260819000353,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260819000353
-2026-08-20,20260820,기타,,기업설명회(IR)개최(안내공시),KB금융,20260820800320,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260820800320
-2026-08-20,20260820,기타,,기업설명회(IR)개최(안내공시),KB금융,20260820800322,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260820800322
-2026-08-20,20260820,기타,,기업설명회(IR)개최(안내공시),KB금융,20260820800325,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260820800325
+2026-12-11,20261210,기타,,[기재정정]일괄신고서,KB금융,20261210000405,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000405
+2026-12-11,20261210,보도,,KB금융 9일 외국인 순매수…기관은 104.9억 순매도,vegannews.co.kr,,https://www.vegannews.co.kr/news/article.html?no=419456
+2026-12-11,20261210,보도,,케빈 워시 매파 선언에 한미 금리차 1%p… KB금융·신한지주 수혜 볼까,pinpointnews.co.kr,,https://www.pinpointnews.co.kr/news/articleView.html?idxno=512749
+2026-12-11,20261210,보도,,"[단독]LG·KB금융, 英 바이오기업 '에나라 바이오'에 투자",thetracker.co.kr,,https://thetracker.co.kr/View.aspx?No=4351455
+2026-12-11,20261210,보도,,한미 금리차 다시 1%p…KB금융·신한지주 웃고 성장주는 부담,pinpointnews.co.kr,,https://www.pinpointnews.co.kr/news/articleView.html?idxno=512760
+2026-12-11,20261210,보도,,"이재근號, 호위함장들도 ""새판짜기(?)""...KB금융지주, 첫 비은행 계열 C...",youthdaily.co.kr,,https://www.youthdaily.co.kr/news/article.html?no=231007
+2026-12-11,20261210,보도,,실적으로 증명한 김재관…KB금융 세대교체 바람 버틸까,financialpost.co.kr,,https://www.financialpost.co.kr/news/articleView.html?idxno=306018
+2026-12-11,20261210,보도,,금융의 규모를 기술의 규모로... KB금융의 IT 내재화 전략,lkp.news,,http://www.lkp.news/news/articleView.html?idxno=86914
+2026-12-11,20261210,보도,,2026 한국광고대상 선정… 대상엔 KB금융그룹 차지,hankookilbo.com,,https://n.news.naver.com/mnews/article/469/0000970577?sid=101
+2026-12-11,20261210,보도,,"KB금융계열 보험사, 나눔 넘어 금융취약계층 보호까지",lcnews.co.kr,,https://www.lcnews.co.kr/news/articleView.html?idxno=212872
+2026-12-11,20261210,보도,,"KB금융, 73년생 오병주 손보 대표로 발탁…국민카드·라이프생명 대표 ...",news.einfomax.co.kr,,https://news.einfomax.co.kr/news/articleView.html?idxno=4448965
+2026-12-11,20261210,보도,,"[속보]KB금융, KB손보 대표이사 후보에 오병주 부사장 추천",thetracker.co.kr,,https://thetracker.co.kr/View.aspx?No=4352246
+2026-12-11,20261210,보도,,"변화와 안정 두축으로 '리딩 플랫폼' 도약 채비…KB금융, 7개 계열사 대...",thefairnews.co.kr,,https://www.thefairnews.co.kr/news/articleView.html?idxno=97238
+2026-12-11,20261210,보도,,"KB금융, 73년생 오병주 손보 대표로 발탁…국민카드·라이프생명 대표 ...",news.einfomax.co.kr,,https://news.einfomax.co.kr/news/articleView.html?idxno=4448968
+2026-12-11,20261210,보도,,"KB금융, 계열사 CEO 3곳 교체·4곳 연임 추천",finomy.com,,http://www.finomy.com/news/articleView.html?idxno=269520
+2026-12-11,20261210,보도,,"KB금융, 73년생 오병주 손보 대표로 발탁…국민카드·라이프생명 대표 ...",news.einfomax.co.kr,,https://news.einfomax.co.kr/news/articleView.html?idxno=4448970
+2026-12-11,20261210,보도,,"KB금융, 손보 등 3개 계열사 CEO 교체..증권, 단독체제 전환",smarttoday.co.kr,,https://www.smarttoday.co.kr/ko-kr/articles/114495
+2026-12-11,20261210,보도,,"KB금융, 계열사 CEO 3곳 교체…국민카드·라이프 등 4곳 연임",ajunews.com,,https://www.ajunews.com/view/20261210130122884
+2026-12-11,20261210,보도,,"KB금융, 손보 등 3곳 수장 교체·4곳 연임 추진",press9.kr,,http://www.press9.kr/news/articleView.html?idxno=88133
+2026-12-11,20261210,보도,,"KB금융, 오병주 KB손보 대표이사 후보 추천(종합)",thetracker.co.kr,,https://thetracker.co.kr/View.aspx?No=4352257
+2026-12-11,20261210,보도,,"KB금융, 계열사 대표 7곳 인사…KB손보·부동산신탁·데이타시스템 수장...",byline.network,,https://byline.network/?p=9004111222631419
+2026-12-11,20261210,보도,,"KB금융, 손보 등 3곳 CEO 교체…KB증권 단독대표 체제 전환",sentv.co.kr,,https://www.sentv.co.kr/article/view/sentv202612100131
+2026-12-11,20261210,보도,,'70년대생' CEO 3명…KB금융 계열사 CEO '세대교체' 단행(종합),news1.kr,,https://n.news.naver.com/mnews/article/421/0009337684?sid=101
+2026-12-11,20261210,보도,,KB금융 CEO 후보 추천… KB증권 강진두 단독대표 체제,newsclaim.co.kr,,https://www.newsclaim.co.kr/news/articleView.html?idxno=3086349
+2026-12-11,20261210,보도,,"KB금융, 손보 대표에 오병주 추천…카드·라이프 등 4곳 연임 추진",bravo.etoday.co.kr,,https://bravo.etoday.co.kr/view/atc_view/20714
+2026-12-11,20261210,보도,,"KB금융, 계열사 3곳 CEO 교체...KB손보 차기 대표에 오병주",chosun.com,,https://n.news.naver.com/mnews/article/023/0004014592?sid=101
+2026-12-11,20261210,보도,,"KB금융, 비은행 3사 CEO 교체...4개사는 유임",theviewers.co.kr,,https://theviewers.co.kr/View.aspx?No=4352262
+2026-12-11,20261210,보도,,"KB금융, 계열사 7곳 CEO 후보 추천…KB손보 등 3곳 새 수장 내정",iminju.net,,http://www.iminju.net/news/articleView.html?idxno=173912
+2026-12-11,20261210,보도,,"KB금융, 계열사 대표 후보 추천…KB손보 오병주 부사장 발탁",joongangenews.com,,https://www.joongangenews.com/news/articleView.html?idxno=570242
+2026-12-11,20261210,보도,,[인사] KB금융 계열사 대표,4th.kr,,http://www.4th.kr/news/articleView.html?idxno=2123876
+2026-12-11,20261210,보도,,"'리딩 플랫폼' 도약 채비…KB금융, 계열사 CEO 4명 연임·3명 교체",wolyo.co.kr,,https://www.wolyo.co.kr/news/articleView.html?idxno=321904
+2026-12-11,20261210,보도,,"KB금융, 7개 계열사 CEO 인사...손보·부동산신탁·IT 수장 교체",asiaa.co.kr,,https://www.asiaa.co.kr/news/articleView.html?idxno=275449
+2026-12-11,20261210,보도,,"KB금융, 손보 대표에 73년생 오병주…카드·라이프·캐피탈은 연임 추천",paxetv.com,,http://www.paxetv.com/news/articleView.html?idxno=289113
+2026-12-11,20261210,보도,,"KB금융, 72년생 은행장 이어 73년생 손보 대표 발탁 … 카드·생명 대표...",biz.newdaily.co.kr,,https://biz.newdaily.co.kr/site/data/html/2026/12/10/2026121050203.html
+2026-12-11,20261210,보도,,KB금융 '이재근호' 첫 비은행 인사…세대교체 속 안정·균형 강조,newsworks.co.kr,,https://www.newsworks.co.kr/news/articleView.html?idxno=906239
+2026-12-11,20261210,보도,,영업·내부통제·AI 전문가 발탁…이재근의 KB금융 밑그림,peoplewatch.co.kr,,https://www.peoplewatch.co.kr/article/view/ppw202612100005
+2026-12-11,20261210,보도,,"KB금융, 계열사 CEO 인사도 세대교체…3명 교체·4명 연임",biz.heraldcorp.com,,https://n.news.naver.com/mnews/article/016/0002735306?sid=101
+2026-12-11,20261210,보도,,"KB금융, 손보 73년생 오병주 대표 발탁…국민카드·라이프 등 4곳 재신임",newsroad.co.kr,,http://www.newsroad.co.kr/news/articleView.html?idxno=69290
+2026-12-11,20261210,보도,,"KB금융, 7개 계열사 대표이사 후보 추천…KB증권 강진두 단독대표 체제...",newsdream.kr,,http://www.newsdream.kr/news/articleView.html?idxno=124144
+2026-12-11,20261210,보도,,"KB금융, 계열사 CEO 3명 교체·4명 연임 추천…KB증권 단독대표 체제로",sateconomy.co.kr,,https://sateconomy.co.kr/news/view/1065586087631950
+2026-12-11,20261210,보도,,"[Invest]행장은 교체, 비은행은 안정…KB금융, 계열사 대표 '핀셋 인사'",investchosun.com,,https://www.investchosun.com/site/data/html_dir/2026/12/10/2026121080086.html
+2026-12-11,20261210,보도,,"KB금융, 계열사 CEO 7명 중 3명 교체… KB증권 단독대표 체제로",it.chosun.com,,https://it.chosun.com/news/articleView.html?idxno=3000000003058
+2026-12-11,20261210,보도,,"KB금융, 손보 등 계열사 3곳 수장 교체…KB증권 단독대표 체제로",newsis.com,,https://n.news.naver.com/mnews/article/003/0014375374?sid=101
+2026-12-11,20261210,보도,,"KB금융, 계열사 대표 인사…신임 3명·연임 4명 추천, KB증권 단독대표 ...",etnews.com,,https://n.news.naver.com/mnews/article/030/0003495499?sid=101
+2026-12-11,20261210,보도,,"KB금융, 계열사 CEO 윤곽…3곳 교체·4곳 연임",financialpost.co.kr,,https://www.financialpost.co.kr/news/articleView.html?idxno=306111
+2026-12-11,20261210,보도,,"KB금융, 계열사 CEO 3명 교체·4명 연임…KB증권 단독대표 체제로",joseilbo.com,,https://n.news.naver.com/mnews/article/123/0002395885?sid=101
+2026-12-11,20261210,보도,,"KB금융, 계열사 CEO 3명 교체·4명 연임…‘리딩 플랫폼’ 도약 균형 인...",g-enews.com,,https://www.g-enews.com/view.php?ud=202612101313111158bb91c46fcd_1
+2026-12-11,20261210,보도,,"KB금융, 계열사 대표이사 후보 추천 …손보 등 3곳 교체",datanews.co.kr,,http://datanews.co.kr/news/article.html?no=148108
+2026-12-11,20261210,보도,,"KB금융, 비은행 CEO 3명 교체·4명 연임…KB증권 ‘10년 투톱’ 마침표",ddaily.co.kr,,https://n.news.naver.com/mnews/article/138/0002251674?sid=101
+2026-12-11,20261210,보도,,"KB금융, 계열사 대표 후보 추천...'혁신ᆞ안정' 균형에 역점",choicenews.co.kr,,http://www.choicenews.co.kr/news/articleView.html?idxno=173941
+2026-12-11,20261210,보도,,"KB금융, 계열사 CEO 3명 교체·4명 연임…KB증권 단독대표 체제 전환",digitaltoday.co.kr,,https://www.digitaltoday.co.kr/news/articleView.html?idxno=721924
+2026-12-11,20261210,보도,,KB금융 계열사 CEO 인사…손보 등 3곳 교체·4곳 연임 추천,yna.co.kr,,https://n.news.naver.com/mnews/article/001/0016491505?sid=101
+2026-12-11,20261210,보도,,"이재근號 KB금융, 은행장 파격 발탁 이어 계열사 선별적 쇄신",news2day.co.kr,,https://www.news2day.co.kr/article/20261210500209
+2026-12-11,20261210,보도,,"‘70년대생’ CEO 3명… KB금융, ‘변화와 안정’ 세대교체",dt.co.kr,,https://n.news.naver.com/mnews/article/029/0003063869?sid=101
+2026-12-11,20261210,보도,,"이재근號 KB금융, 세대교체 속 안정 택했다…계열사 CEO 4곳 연임·3곳 교...",opinionnews.co.kr,,http://www.opinionnews.co.kr/news/articleView.html?idxno=148163
+2026-12-11,20261210,보도,,"KB금융, 손보 대표에 73년생 오병주 추천...카드·라이프·캐피탈은 연임",wowtv.co.kr,,https://n.news.naver.com/mnews/article/215/0001275719?sid=101
+2026-12-11,20261210,보도,,[인사] KB금융그룹 계열사 대표,newswell.co.kr,,http://www.newswell.co.kr/news/articleView.html?idxno=24448
+2026-12-11,20261210,보도,,"KB금융, 계열사 CEO 7곳 인사...신임 3명·현직 4명 재추천",thepublic.kr,,https://www.thepublic.kr/news/articleView.html?idxno=330875
+2026-12-11,20261210,보도,,"KB금융, 계열사 CEO 인사…세대교체·경영연속성 ""두마리 토끼 잡는다""",financialreview.co.kr,,http://www.financialreview.co.kr/news/articleView.html?idxno=47044
+2026-12-11,20261210,보도,,"KB금융, 계열사 CEO 3곳 교체…손보 대표에 73년생 오병주",dailian.co.kr,,https://n.news.naver.com/mnews/article/119/0003164940?sid=101
+2026-12-11,20261210,보도,,"KB손보 대표에 ‘73년생’ 오병주 발탁…KB금융, 세대교체 가속",newstopkorea.com,,https://www.newstopkorea.com/ko-kr/articles/49645
+2026-12-11,20261210,보도,,"KB금융, 계열사 CEO 3명 교체·4명 연임…세대교체와 안정 병행",fetv.co.kr,,https://www.fetv.co.kr/news/articleView.html?idxno=315138
+2026-12-11,20261210,보도,,"KB금융, 7개 계열사 대표 후보 추천…신임 3명·재추천 4명",onews.tv,,https://www.onews.tv/news/articleView.html?idxno=293681
+2026-12-11,20261210,보도,,"KB금융, 비은행 대표 4곳 연임·3곳 교체… 안정에 무게",the-biz.co.kr,,http://www.the-biz.co.kr/news/articleView.html?idxno=733205
+2026-12-11,20261210,보도,,"KB금융, 계열사 CEO 3명 교체·4명 연임 추진…혁신과 안정 병행",ziksir.com,,https://www.ziksir.com/news/articleView.html?idxno=156515
+2026-12-11,20261210,보도,,"KB금융, 세대교체와 전문성에 방점…달라지는 계열사 리더십",e-science.co.kr,,https://www.e-science.co.kr/news/articleView.html?idxno=141954
+2026-12-11,20261210,보도,,"KB금융, 계열사 CEO 인사…손보 등 3곳 교체·4곳 연임",biz.sbs.co.kr,,https://n.news.naver.com/mnews/article/374/0000548670?sid=101
+2026-12-11,20261210,보도,,"KB금융, 손보 등 3곳 새 대표 후보 추천…KB증권은 강진두 단독대표 체제...",newsian.co.kr,,https://www.newsian.co.kr/news/articleView.html?idxno=102976
+2026-12-11,20261210,보도,,"KB금융, 계열사 대표이사 후보 추천...손보 등 3곳 교체",fnnews.com,,https://n.news.naver.com/mnews/article/014/0005617321?sid=101
+2026-12-11,20261210,보도,,KB금융 계열사 대표 인사 단행... 손보 바뀌고 카드는 유임... 증권은 '단...,consumernews.co.kr,,http://www.consumernews.co.kr/news/articleView.html?idxno=770206
+2026-12-11,20261210,보도,,"KB금융, 계열사 대표이사 후보 추천…세대교체와 안정성 균형 초점",fntoday.co.kr,,https://www.fntoday.co.kr/news/articleView.html?idxno=405563
+2026-12-11,20261210,보도,,더 젊어진 KB금융…국민은행 이어 KB손보서도 70년대생 CEO 발탁,edaily.co.kr,,https://n.news.naver.com/mnews/article/018/0006423411?sid=101
+2026-12-11,20261210,보도,,"KB금융, 계열 CEO 인사...3명 교체·4명 유임",straightnews.co.kr,,https://www.straightnews.co.kr/news/articleView.html?idxno=317410
+2026-12-11,20261210,보도,,"KB금융 7개 계열사 CEO 발표...손보-오병주, 증권-강진두, 카드-라이프-...",dailybrief.co.kr,,https://www.dailybrief.co.kr/news/articleView.html?idxno=7554
+2026-12-11,20261210,보도,,"KB금융, 계열사 CEO 3곳 교체…KB증권 단독대표 체제로",newspim.com,,https://www.newspim.com/news/view/20261210000837
+2026-12-11,20261210,보도,,"KB금융, 계열사 CEO 3명 교체·4명 연임…KB증권은 단독대표 체제로",daily.hankooki.com,,https://daily.hankooki.com/news/articleView.html?idxno=1434255
+2026-12-11,20261210,보도,,"KB금융, 계열사 7곳 대표이사 추천…“세대교체와 안정의 균형”",donga.com,,https://n.news.naver.com/mnews/article/020/0003768790?sid=101
+2026-12-11,20261210,보도,,"1970년생 CEO 3명 배출한 KB금융, 세대교체 드라이브 강화",dnews.co.kr,,https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612101406313570809
+2026-12-11,20261210,보도,,"KB금융, 비은행 계열사도 세대교체…이재근표 인적 쇄신 본격화",pinpointnews.co.kr,,https://www.pinpointnews.co.kr/news/articleView.html?idxno=512949
+2026-12-11,20261210,보도,,[이슈체크] 젊어지는 KB금융…은행장 8살·손보사 대표 6살 낮췄다,tfmedia.co.kr,,https://www.tfmedia.co.kr/news/article.html?no=209641
+2026-12-11,20261210,보도,,"KB손해보험에 오병주 신임 대표...KB금융, 계열사 CEO 3곳 교체·4곳 연임",goodkyung.com,,https://www.goodkyung.com/news/articleView.html?idxno=294382
+2026-12-11,20261210,보도,,"'70년대생에 기회, 기존 CEO엔 신뢰'…KB금융 세대교체와 안정 균형 인사",news.tf.co.kr,,https://n.news.naver.com/mnews/article/629/0000560462?sid=101
+2026-12-11,20261210,보도,,"이재근號 KB금융, 첫 비은행 CEO 인사…'쇄신보다 안정' 택했다",smarttimes.co.kr,,http://www.smarttimes.co.kr/news/articleView.html?idxno=51371
+2026-12-11,20261210,보도,,"KB금융, 계열사 CEO 7명 중 3명 교체…4곳은 유임",newspost.kr,,https://www.newspost.kr/news/articleView.html?idxno=228335
+2026-12-11,20261210,보도,,KB금융 세대교체 가속…KB손보 새 대표에 1973년생 오병주 부사장 내정,newsway.co.kr,,https://www.newsway.co.kr/news/view?ud=2026121014010144089
+2026-12-11,20261210,보도,,"KB금융, 계열사 CEO 7명 인선… '세대교체·안정' 균형 맞췄다",s-journal.co.kr,,https://www.s-journal.co.kr/news/articleView.html?idxno=46199
+2026-12-11,20261210,보도,,"KB금융, 비은행 계열사 수장 인선⋯증권·손보 리더십 변화 [종합]",etoday.co.kr,,https://www.etoday.co.kr/news/view/2659389
+2026-12-11,20261210,보도,,"KB금융, 계열사 CEO 인사...3곳 교체, 4곳 선임",issuenbiz.com,,http://www.issuenbiz.com/news/articleView.html?idxno=82516
+2026-12-11,20261210,보도,,"KB금융, 계열사 CEO 3명 교체·4명 연임...""안정 속 쇄신""",hansbiz.co.kr,,http://www.hansbiz.co.kr/news/articleView.html?idxno=892712
+2026-12-11,20261210,보도,,"KB금융, 손보·부동산신탁·데이타시스템 CEO 교체…증권 단독대표 체제...",sisaon.co.kr,,https://www.sisaon.co.kr/news/articleView.html?idxno=206852
+2026-12-11,20261210,보도,,"KB금융, 계열사 CEO 3명 교체…KB증권 단독대표 체제로",viva100.com,,https://www.viva100.com/article/20261210500823
+2026-12-11,20261210,보도,,"KB금융, 은행 이어 손보도 '70년대생' 발탁…세대교체 속 안정형 인선도",news.mtn.co.kr,,https://news.mtn.co.kr/article/2026121014305521729
+2026-12-11,20261210,보도,,"KB금융, 계열사 CEO 3명 교체…KB손보 대표이사 후보에 오병주",view.asiae.co.kr,,https://n.news.naver.com/mnews/article/277/0005854757?sid=101
+2026-12-11,20261210,보도,,"KB금융, 계열사 CEO 3곳 교체…KB증권은 강진두 단독대표 체제로",newsinside.kr,,https://www.newsinside.kr/news/articleView.html?idxno=5068553
+2026-12-11,20261210,보도,,"KB금융 인사, 손보 세대교체·생보 경영 연속성…수익성 회복 과제",fins.co.kr,,http://www.fins.co.kr/news/articleView.html?idxno=110901
+2026-12-11,20261210,보도,,KB금융 계열사 CEO 인사…손보 등 3곳 교체·4곳 연임 추천,seouleconews.com,,http://www.seouleconews.com/news/articleView.html?idxno=95584
+2026-12-11,20261210,보도,,"[더밸류 브리핑] 오늘의 KB금융소식…계열사 대표 후보 추천, 혁신·안정...",thevaluenews.co.kr,,http://www.thevaluenews.co.kr/news/view.php?idx=204235
+2026-12-11,20261210,보도,,"“실무형 CEO 전진 배치”…이재근號 KB금융, 계열사 새 진용 구축",ddaily.co.kr,,https://n.news.naver.com/mnews/article/138/0002251679?sid=101
+2026-12-11,20261210,보도,,은행은 72년생·손보는 73년생 CEO…KB금융 계열사 ‘쇄신 속 안정’,seoul.co.kr,,https://n.news.naver.com/mnews/article/081/0003707760?sid=101
+2026-12-11,20261210,보도,,"KB금융, 이재근 체제 계열사 7곳 CEO 인사⋯세대교체·경영 안정에 방점",autodaily.co.kr,,https://www.autodaily.co.kr/news/articleView.html?idxno=602940
+2026-12-11,20261210,보도,,"KB금융, 계열사 CEO 후보 추천…KB손보 오병주·KB부동산신탁 이수진 등",segyebiz.com,,http://www.segyebiz.com/newsView/20261210512194?OutUrl=naver
+2026-12-11,20261210,보도,,"KB금융, 계열사 CEO 3명 신규 추천·4명 연임…KB증권 단독대표 전환",thepowernews.co.kr,,https://www.thepowernews.co.kr/view.php?ud=202612101439509775de3f0aa1be_7
+2026-12-11,20261210,보도,,"KB금융, 증권 강진두 단독대표 체제로…손보 오병주 등 3곳 CEO 교체",socialvalue.kr,,https://www.socialvalue.kr/news/view/1065591938750661
+2026-12-11,20261210,보도,,"""손보는 교체, 생명은 유임""..KB금융지주, 계열사 CEO 절반 교체 ""안정 속...",youthdaily.co.kr,,https://www.youthdaily.co.kr/news/article.html?no=231055
+2026-12-11,20261210,보도,,"'이재근號' KB금융, 비은행 계열사 새 진용 짰다",ebn.co.kr,,https://www.ebn.co.kr/news/articleView.html?idxno=1734354
+2026-12-11,20261210,보도,,"KB금융, 7개 계열사 대표 인사…3곳 교체·4곳 유임",mediapen.com,,https://www.mediapen.com/news/view/1143847
+2026-12-11,20261210,보도,,KB금융 계열사 CEO '세대교체'…KB손보도 70년대생,mbnmoney.mbn.co.kr,,http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005981149
+2026-12-11,20261210,보도,,"KB금융, 새 얼굴 3명 발탁...4개 계열사는 현 대표 연임 추진",newslock.co.kr,,http://www.newslock.co.kr/news/articleView.html?idxno=142277
+2026-12-11,20261210,보도,,"KB금융, 세대교체 속 안정 택했다…KB증권은 10년 만에 단독대표",joongang.co.kr,,https://n.news.naver.com/mnews/article/025/0003571589?sid=101
+2026-12-11,20261210,보도,,"회장·행장 바꾼 KB금융, 계열사 3곳 CEO도 '세대교체'…카드·생명 등 4...",getnews.co.kr,,https://www.getnews.co.kr/news/articleView.html?idxno=890227
+2026-12-11,20261210,보도,,"[증시 레이다] 고금리에도 시대 은행株 '맑음'…메리츠證 ""KB금융 최선호...",s-journal.co.kr,,https://www.s-journal.co.kr/news/articleView.html?idxno=46198
+2026-12-11,20261210,보도,,"KB금융, 계열사 대표 후보 추천…70년대생·여성 CEO 확대",newscape.co.kr,,http://www.newscape.co.kr/news/articleView.html?idxno=126456
+2026-12-11,20261210,보도,,"KB금융, 손보·부동산신탁 등 3곳 CEO 교체",smedaily.co.kr,,http://www.smedaily.co.kr/news/articleView.html?idxno=367358
+2026-12-11,20261210,보도,,"KB금융, 계열사 7곳 대표이사 후보 추천…손보·부동산신탁·데이타시스...",pointe.co.kr,,https://www.pointe.co.kr/news/articleView.html?idxno=89159
+2026-12-11,20261210,보도,,"KB금융, 카드·캐피탈 68년생 대표 나란히 연임",it.chosun.com,,https://it.chosun.com/news/articleView.html?idxno=3000000003068
+2026-12-11,20261210,보도,,KB금융 계열사 CEO 인사...KB손보·부동산신탁·데이타시스템 대표 교체,livebiz.today,,https://www.livebiz.today/news/articleView.html?idxno=207469
+2026-12-11,20261210,보도,,[금융지주 계열 CEO 인사] [KB금융] 증권 단독대표 전환…손보 등 3곳 교...,dealsite.co.kr,,https://dealsite.co.kr/articles/174447
+2026-12-11,20261210,보도,,"KB금융지주, 계열사 대표 3명 교체 추진…KB증권 단독대표 체제로",businessplus.kr,,https://www.businessplus.kr/news/articleView.html?idxno=121275
+2026-12-11,20261210,보도,,"KB금융지주, 7개 계열사 대표이사 후보 추천…3곳 교체·4곳 연임",discoverynews.kr,,https://www.discoverynews.kr/news/articleView.html?idxno=1109343
+2026-12-11,20261210,보도,,"KB금융, 7개 계열사 대표 인사…KB손보·부동산신탁·데이타시스템 새 수...",eroun.net,,https://www.eroun.net/news/articleView.html?idxno=98552
+2026-12-11,20261210,보도,,"KB금융, KB증권 단독대표 체제 전환...KB손보 등 7개 계열사 대표 후보 ...",womentimes.co.kr,,https://www.womentimes.co.kr/news/articleView.html?idxno=108715
+2026-12-11,20261210,보도,,"KB금융, 손보 등 계열사 3곳 수장 교체…KB증권 단독대표 체제로",m-i.kr,,https://www.m-i.kr/news/articleView.html?idxno=2029602
+2026-12-11,20261210,보도,,"KB금융, 계열사 CEO 3명 교체·4명 연임 추진…KB증권 단독대표 체제로",seoultimes.news,,https://www.seoultimes.news/news/article.html?no=2000103353
+2026-12-11,20261210,보도,,"KB금융지주, 7개 계열사 대표이사 후보 추천···""글로벌 리딩 플랫폼 ...",ngonews.kr,,https://www.ngonews.kr/news/articleView.html?idxno=245694
+2026-12-11,20261210,보도,,"‘3곳 교체·4곳 연임’...KB금융지주, 계열사 7곳 대표 인선",ekn.kr,,https://www.ekn.kr/web/view.php?key=20261210021021526
+2026-12-11,20261210,보도,,"KB금융, 손보 오병주·부동산신탁 이수진·데이터시스템 배주식 낙점",insightkorea.co.kr,,https://www.insightkorea.co.kr/news/articleView.html?idxno=261064
+2026-12-11,20261210,보도,,"KB금융그룹 계열사 대표 인사...손보 등 3곳 교체, 카드 등 4곳은 연임",delighti.co.kr,,https://www.delighti.co.kr/news/articleView.html?idxno=126588
+2026-12-11,20261210,보도,,"KB금융, 계열사 사장단 '안정 속 쇄신'... 손보 73년생 사장·증권 원톱...",meconomynews.com,,https://www.meconomynews.com/news/articleView.html?idxno=204755
+2026-12-11,20261210,보도,,"""세대교체와 연임의 조화""… KB금융지주, 7개 계열사 수장 후보 압축·K...",dailysmart.co.kr,,http://www.dailysmart.co.kr/news/articleView.html?idxno=133972
+2026-12-11,20261210,보도,,'70년대생·여성·AI' 키워드 꺼낸 KB금융…이재근 체제 새 판 짰다,sisajournal.com,,https://n.news.naver.com/mnews/article/586/0000144054?sid=101
+2026-12-11,20261210,보도,,"이재근號 KB금융, 선택적 세대교체…'리딩 플랫폼' 발돋움 [인사돋보기...",sisaon.co.kr,,https://www.sisaon.co.kr/news/articleView.html?idxno=206855
+2026-12-11,20261210,보도,,"KB금융, 손보·카드 등 계열사 대표 후보 추천···증권은 단독 체제 전...",cnbnews.com,,https://www.cnbnews.com/news/articleView.html?idxno=1027602
+2026-12-11,20261210,보도,,KB금융 계열사 7곳 중 3곳 CEO 교체…세대교체 속 안정 택했다,news.bizwatch.co.kr,,https://n.news.naver.com/mnews/article/648/0000053435?sid=101
+2026-12-11,20261210,보도,,"KB금융, '리딩 플랫폼' 도약 혁신 위한 계열사 대표 후보 추천",globale.co.kr,,https://www.globale.co.kr/news/articleView.html?idxno=42172
+2026-12-11,20261210,보도,,"KB금융, 非은행 계열사 대표 7명 중 3명 교체···손보 73년생 오병주 ...",seoulfn.com,,https://www.seoulfn.com/news/articleView.html?idxno=645485
+2026-12-11,20261210,보도,,"KB금융, 계열사 7곳 대표 후보 추천…손보 등 3곳 교체",whitepaper.co.kr,,http://www.whitepaper.co.kr/news/articleView.html?idxno=269644
+2026-12-11,20261210,보도,,KB금융 계열사 경영진 '세대교체'…'70년대생' CEO 3명,asiatime.co.kr,,https://www.asiatime.co.kr/article/20261210500329
+2026-12-11,20261210,보도,,"KB금융, 7개 계열사 CEO 인사… 손보 등 3곳 교체·4곳 연임 추천",biztribune.co.kr,,http://www.biztribune.co.kr/news/articleView.html?idxno=364125
+2026-12-11,20261210,보도,,"KB금융 계열사 대표 인사 '안정 속 변화', 손보 '73년생' 전진배치 카드...",businesspost.co.kr,,https://www.businesspost.co.kr/BP?command=article_view&num=454192
+2026-12-11,20261210,보도,,"KB금융, 계열사 CEO 3명 교체…KB손보 오병주·KB증권 강진두 단독대표 ...",beyondpost.co.kr,,http://www.beyondpost.co.kr/view.php?ud=202612101538382335be44c0aacd_30
+2026-12-11,20261210,보도,,"KB금융그룹, 7개 계열사 대표 인선…KB손보·부동산신탁·데이타시스템...",ezyeconomy.com,,https://www.ezyeconomy.com/news/articleView.html?idxno=242738
+2026-12-11,20261210,보도,,"KB금융, 7개 계열사 대표 인선···3명 신규 발탁·4명 재추천",thereport.co.kr,,https://www.thereport.co.kr/news/articleView.html?idxno=94256
+2026-12-11,20261210,보도,,"KB금융, 계열사 7곳 CEO 인사…'세대교체·안정' 균형",pointdaily.co.kr,,https://www.pointdaily.co.kr/news/articleView.html?idxno=329531
+2026-12-11,20261210,보도,,"[심층분석] KB금융 이재근號, 금융권 세대교체 신호탄 쐈다… ‘젊은 리...",mediawatch.kr,,https://www.mediawatch.kr/news/article.html?no=262097
+2026-12-11,20261210,보도,,"KB금융, 70년대생 CEO 3명으로 늘렸다…세대교체 속 '위기 방어'",ftoday.co.kr,,http://www.ftoday.co.kr/news/articleView.html?idxno=371746
+2026-12-11,20261210,보도,,KB손해보험 오병주 대표 내정… KB금융 CEO 세대교체 가속,insnews.co.kr,,https://www.insnews.co.kr/news/articleView.html?idxno=94351
+2026-12-11,20261210,보도,,"KB금융, 계열사 CEO 3명 교체·4명 연임 추천",cstimes.com,,https://www.cstimes.com/news/articleView.html?idxno=731494
+2026-12-11,20261210,보도,,"KB금융, 계열사 CEO 3명 교체·4명 연임…'리딩 플랫폼' 도약 정조준",newswatch.kr,,http://www.newswatch.kr/news/articleView.html?idxno=82308
+2026-12-11,20261210,보도,,"KB금융, 계열사 CEO 3명 교체·4명 연임 추천…증권은 단독대표 체제로",econovill.com,,https://www.econovill.com/news/articleView.html?idxno=760350
+2026-12-11,20261210,보도,,"KB금융, 계열사 CEO 인사…증권 강진두 단독대표·손보에 오병주",inthenews.co.kr,,https://www.inthenews.co.kr/news/article.html?no=95774
+2026-12-11,20261210,보도,,KB금융 계열사 CEO 면면보니...'전문성·내부통제·추진력' 키워드,nongaek.com,,http://www.nongaek.com/news/articleView.html?idxno=97803
+2026-12-11,20261210,보도,,"KB금융, 계열사 대표 후보 추천…'세대교체와 안정'",businesskorea.co.kr,,https://www.businesskorea.co.kr/news/articleView.html?idxno=283436
+2026-12-11,20261210,보도,,"KB금융, 계열사 CEO 3명 교체·4명 연임 추천…KB증권 단독대표 체제 전...",betanews.net,,https://www.betanews.net/article/view/beta202612100137
+2026-12-11,20261210,보도,,"KB금융, 7개 계열사 CEO 인사-3곳 교체·4곳 연임",mediafine.co.kr,,https://www.mediafine.co.kr/news/articleView.html?idxno=96713
+2026-12-11,20261210,보도,,"성과 낸 CEO는 ‘한 번 더’…이재근, KB금융 비은행 인사에 ‘안정’",ekn.kr,,https://www.ekn.kr/web/view.php?key=20261210026141504
+2026-12-11,20261210,보도,,"KB금융, 손보 등 계열사 CEO 3명 교체…KB증권 단독대표 전환",newsprime.co.kr,,http://www.newsprime.co.kr/news/article.html?no=758721
+2026-12-11,20261210,보도,,"[인사] KB금융, 세대교체·안정 ‘투트랙’ 인사…손보 오병주 발탁·라...",topdaily.kr,,https://www.topdaily.kr/articles/113422
+2026-12-11,20261210,보도,,"KB금융, 계열사 3곳 수장 교체·4곳 연임 추진…세대교체와 안정에 방점",thefirstmedia.net,,http://www.thefirstmedia.net/news/articleView.html?idxno=216111
+2026-12-11,20261210,보도,,"KB금융, 계열사 3곳 대표 교체…4곳은 연임 추천",newskr.kr,,http://www.newskr.kr/news/articleView.html?idxno=108763
+2026-12-11,20261210,보도,,"KB금융, 계열사 7곳 CEO 인사…손보·부동산신탁 등 3곳 교체·4곳 연임",globalepic.co.kr,,https://www.globalepic.co.kr/view.php?ud=2026121016222762697cc35ccc5c_29
+2026-12-11,20261210,보도,,"""비은행 경쟁력 강화"" KB금융, 영업·내부통제·디지털 전문가 전진 배치",catchnews.kr,,https://www.catchnews.kr/news/articleView.html?idxno=131531
+2026-12-11,20261210,보도,,"KB금융, 비은행 계열사도 세대교체…이재근표 인적 쇄신 본격화",newsfc.co.kr,,http://www.newsfc.co.kr/news/articleView.html?idxno=83111
+2026-12-11,20261210,보도,,[더밸류 브리핑] 오늘의 KB금융 소식...KB국민은행·KB증권·KB국민카드,thevaluenews.co.kr,,http://www.thevaluenews.co.kr/news/view.php?idx=204258
+2026-12-11,20261210,보도,,"KB금융, 계열사 대표 인사 단행…KB손보·부동산신탁·데이타시스템 수...",shinailbo.co.kr,,https://www.shinailbo.co.kr/news/articleView.html?idxno=5093698
+2026-12-11,20261210,보도,,KB금융 계열사 대표 3곳 교체·4곳 연임…손보에 오병주 추천,jasm.co.kr,,https://www.jasm.co.kr/news/view/327953/?sc=Naver
+2026-12-11,20261210,보도,,"KB금융, 계열사 CEO 3명 교체…KB증권은 단독대표 체제로",mdtoday.co.kr,,https://www.mdtoday.co.kr/news/articleView.html?idxno=630843
+2026-12-11,20261210,보도,,[2027 인사] 이재근號 KB금융 첫 계열사 인사…KB증권 '투톱' 끝내고 손...,dailypop.kr,,http://www.dailypop.kr/news/articleView.html?idxno=105655
+2026-12-11,20261210,보도,,이재근號 KB금융 계열사 인선… '리딩 플랫폼' 전환 시동,biztribune.co.kr,,http://www.biztribune.co.kr/news/articleView.html?idxno=364130
+2026-12-11,20261210,보도,,"KB금융, 손보·부동산신탁·데이타시스템 CEO 교체…KB증권은 단독대표...",news.ifm.kr,,https://news.ifm.kr/news/articleView.html?idxno=486950
+2026-12-11,20261210,보도,,"[금융 게시판] KB금융, 계열사 대표 인선…우리금융, 스포츠 유망주 지...",lcnews.co.kr,,https://www.lcnews.co.kr/news/articleView.html?idxno=212901
+2026-12-11,20261210,보도,,"KB금융,은행 이어 손보도 70년대생 발탁…KB증권 단독대표 전환",hankookilbo.com,,https://n.news.naver.com/mnews/article/469/0000970677?sid=101
+2026-12-11,20261210,보도,,"KB금융, 계열사 CEO 물갈이···보험·신탁·IT에 변화 택했다",smartbizn.com,,https://www.smartbizn.com/news/articleView.html?idxno=162167
+2026-12-11,20261210,보도,,"KB금융, 계열사 CEO 3명 교체·4명 연임…KB증권 단독대표 체제로",wikileaks-kr.org,,https://www.wikileaks-kr.org/news/articleView.html?idxno=196124
+2026-12-11,20261210,보도,,"KB금융, 세대교체 폭 넓혔다…70년대생 CEO 전진 배치",kukinews.com,,https://www.kukinews.com/article/view/kuk202612100135?mtm_campaign=naver
+2026-12-11,20261210,보도,,"KB금융, 7개 계열사 대표이사 후보 추천…신임 3명·현 대표 4명 재추천",ttlnews.com,,http://www.ttlnews.com/news/articleView.html?idxno=3171308
+2026-12-11,20261210,보도,,"KB금융, 7개 계열사 중 3곳 교체·4곳 연임… KB증권은 강진두 단독 체제...",nbntv.co.kr,,https://www.nbntv.co.kr/news/articleView.html?idxno=4028767
+2026-12-11,20261210,보도,,계열사 수장 평균 5.5세 젊어져…'이재근호' KB금융 세대교체 속도,newsfreezone.co.kr,,https://www.newsfreezone.co.kr/news/articleView.html?idxno=723988
+2026-12-11,20261210,보도,,"[금융 HOT 뉴스] KB금융, 계열사 대표 후보 추천…세대교체·안정 균형 ...",bizwnews.com,,http://www.bizwnews.com/news/articleView.html?idxno=154841
+2026-12-11,20261210,보도,,"KB금융, 계열사 CEO 후보 7명 추천…3곳 새 인물 발탁",srtimes.kr,,http://www.srtimes.kr/news/articleView.html?idxno=220025
+2026-12-11,20261210,보도,,"KB금융, 손보·신탁·데이타시스템 CEO 교체 … 증권은 강진두 단독대표...",biz.newdaily.co.kr,,https://biz.newdaily.co.kr/site/data/html/2026/12/10/2026121050324.html
+2026-12-11,20261210,보도,,"KB금융, 7개 계열사 CEO 후보 추천…KB증권 강진두 단독대표 체제로",fortunekorea.co.kr,,https://www.fortunekorea.co.kr/news/articleView.html?idxno=55077
+2026-12-11,20261210,보도,,"KB금융, 계열사 대표 7명 추천···3곳 새 인물로 교체",datasom.co.kr,,https://www.datasom.co.kr/news/articleView.html?idxno=211237
+2026-12-11,20261210,보도,,"은행장 이어 손보 CEO도 70년대생…KB금융, 가장 젊어졌다",hankyung.com,,https://n.news.naver.com/mnews/article/015/0005364382?sid=101
+2026-12-11,20261210,보도,,KB금융 세대교체 내세웠지만…계열사 인사는 '안정'에 무게,dongponews.net,,https://www.dongponews.net/news/articleView.html?idxno=62215
+2026-12-11,20261210,보도,,"내부 인재 중용·성과 중심 유임… KB금융, 변화 속 안정 꾀했다",asiatoday.co.kr,,https://www.asiatoday.co.kr/kn/view.php?key=20261211010004521
+2026-12-11,20261210,보도,,KB금융 인사 '변화·안정' 두토끼 잡는다,fnnews.com,,https://n.news.naver.com/mnews/article/014/0005617556?sid=101
+2026-12-11,20261210,보도,,"KB금융지주, 7개 계열사 대표이사 후보 추천…""세대교체와 경영 안정""",webeconomy.co.kr,,https://www.webeconomy.co.kr/news/articleView.html?idxno=2411546
+2026-12-11,20261210,보도,,"이재근 KB금융회장, 첫 계열사 사장단 인사 살펴보니…세대교체·안정 ...",hanyangeconomy.com,,https://www.hanyangeconomy.com/news/articleView.html?idxno=80172
+2026-12-11,20261210,보도,,"KB금융, 계열사 대표이사 후보 추천...혁신·안정의 균형 인선",sisacast.kr,,http://www.sisacast.kr/news/articleView.html?idxno=103041
+2026-12-11,20261210,보도,,[금융권 소식] KB금융ㆍ하나은행ㆍ우리자산신탁(12.10),weeklytoday.com,,http://www.weeklytoday.com/news/articleView.html?idxno=805253
+2026-12-11,20261210,보도,,"KB금융, 7개 계열사 대표이사 후보 추천...KB증권은 강진두 단독대표 체...",thebigdata.co.kr,,https://www.thebigdata.co.kr/view.php?ud=20261210162403239d0a8833aad_23
+2026-12-11,20261210,보도,,"KB금융, 비은행 CEO 인선…이재근 '글로벌 리딩 플랫폼' 선명했다",apnews.kr,,https://www.apnews.kr/news/articleView.html?idxno=3054010
+2026-12-11,20261210,보도,,"KB금융, 계열사 3곳 CEO 교체 ... 손보 오병주 추천",efnews.co.kr,,http://www.efnews.co.kr/news/articleView.html?idxno=134691
+2026-12-11,20261210,보도,,"KB금융, 7개 계열사 대표 인사 … 손보·부동산신탁·데이타시스템 수장...",worktoday.co.kr,,http://www.worktoday.co.kr/news/articleView.html?idxno=93600
+2026-12-11,20261210,보도,,"KB금융, '세대교체·안정' 두 토끼 잡았다…손해보험 등 CEO 대거 교체",ppss.kr,,https://www.ppss.kr/news/articleView.html?idxno=325934
+2026-12-11,20261211,보도,,"KB금융 계열사 인사, 쇄신·안정 동시에",joongang.co.kr,,https://n.news.naver.com/mnews/article/025/0003571742?sid=101
+2026-12-11,20261211,보도,,"KB금융, 7개 계열사 대표이사 후보 추천",livesnews.com,,https://www.livesnews.com/news/article.html?no=66919
+2026-12-11,20261211,보도,,70년대생 전진 배치한 KB금융… 여성 CEO도 늘린다,kmib.co.kr,,https://n.news.naver.com/mnews/article/005/0001890580?sid=101
+2026-12-11,20261211,보도,,"KB금융, 계열사 CEO 7명 중 3명 교체…‘세대교체·안정’ 함께 잡았다",economist.co.kr,,https://n.news.naver.com/mnews/article/243/0000107029?sid=101
+2026-12-11,20261211,보도,,미국 고용시장 버티기에 금리 인하 멀어지나…KB금융·통신주 주목,pinpointnews.co.kr,,https://www.pinpointnews.co.kr/news/articleView.html?idxno=513167
+2026-12-11,20261211,보도,,"KB금융, 계열사도 ‘세대교체’ 속도",segye.com,,https://n.news.naver.com/mnews/article/022/0004182274?sid=101
+2026-12-11,20261211,보도,,[금융지주 계열 CEO 인사] [KB금융] 손보도 70년대생 '세대교체'…재무·...,dealsite.co.kr,,https://dealsite.co.kr/articles/174446
+2026-12-11,20261211,보도,,[금융지주 계열 CEO 인사] [KB금융] 세대교체 바람 비껴간 정문철...2기 ...,dealsite.co.kr,,https://dealsite.co.kr/articles/174456
+2026-12-11,20261211,보도,,[금융지주 계열 CEO 인사] [KB금융] 이재근號 첫 인사 '혁신 속 안정'…...,dealsite.co.kr,,https://dealsite.co.kr/articles/174457
+2026-12-11,20261211,보도,,미국 은행 자본규제 109조원 낮춘다…KB금융·신한지주도 웃을까,pinpointnews.co.kr,,https://www.pinpointnews.co.kr/news/articleView.html?idxno=513213
+2026-12-11,20261211,보도,,"KB금융, 3개 계열사 CEO 교체…세대교체·경영 안정 균형",kfenews.co.kr,,https://www.kfenews.co.kr/news/articleView.html?idxno=669827
+2026-12-11,20261211,보도,,"KB금융, 계열사 CEO 3명 교체…KB증권 강진두 단독대표 체제로",newsquest.co.kr,,https://www.newsquest.co.kr/news/articleView.html?idxno=306918
+2026-12-11,20261211,보도,,"KB금융, 계열사 대표이사 윤곽... 세대교체와 안정의 균형",lkp.news,,http://www.lkp.news/news/articleView.html?idxno=87029
+2026-12-11,20261211,보도,,"이재근號 KB금융, 은행·손보는 세대교체…증권은 ‘원톱’",ddaily.co.kr,,https://n.news.naver.com/mnews/article/138/0002251754?sid=101
+2026-12-11,20261211,보도,,KB금융 계열사 CEO 인사···'세대교체와 안정',enewstoday.co.kr,,http://www.enewstoday.co.kr/news/articleView.html?idxno=2503251
+2026-12-11,20261211,보도,,[데스크 칼럼] 학연 논란에 시험대 오른 KB금융 '파격인사',seoulfn.com,,https://www.seoulfn.com/news/articleView.html?idxno=645470
+2026-12-11,20261211,보도,,"[교육 트렌드] 에코나우-KB금융공익재단, 초등학생 대상 순환경제교육 ...",ibabynews.com,,https://www.ibabynews.com/news/articleView.html?idxno=158119
+2026-12-11,20261211,보도,,"KB금융, 회장·은행장 이어 계열사도 젊어졌다…이재근號 ‘안정 속 쇄...",biz.heraldcorp.com,,https://n.news.naver.com/mnews/article/016/0002735652?sid=101
+2026-12-11,20261211,보도,,"KB금융, 소비자 생협 AX 전환에 10억원 지원",gukjenews.com,,https://www.gukjenews.com/news/articleView.html?idxno=3779085
+2026-12-11,20261211,보도,,"KB금융, 소비자생활협동조합 AI 전환에 10억 지원",fetv.co.kr,,https://www.fetv.co.kr/news/articleView.html?idxno=315196
+2026-12-11,20261211,보도,,"KB금융, 소비자 생협 AX 전환에 10억원 투입…최대 3곳 선정 지원",pointe.co.kr,,https://www.pointe.co.kr/news/articleView.html?idxno=89194
+2026-12-11,20261211,보도,,"KB금융, 소비자 생협 AX 전환에 10억원 지원",view.asiae.co.kr,,https://n.news.naver.com/mnews/article/277/0005855092?sid=101
+2026-12-11,20261211,보도,,"KB금융, 소비자생활협동조합 AI 전환 지원",fnnews.com,,https://n.news.naver.com/mnews/article/014/0005617773?sid=101
+2026-12-11,20261211,보도,,"KB금융, 소비자생협 AX 전환에 10억원 지원 … 지역사회 디지털 혁신 돕...",worktoday.co.kr,,http://www.worktoday.co.kr/news/articleView.html?idxno=93631
+2026-12-11,20261211,보도,,"디지털 전환으로 지역사회 상생 가치 높인다…KB금융그룹, 소비자생활협...",thefairnews.co.kr,,https://www.thefairnews.co.kr/news/articleView.html?idxno=97324
+2026-12-11,20261211,보도,,"KB금융, 소비자생협 AI 전환에 10억원 투입…최대 3곳 지원",thepowernews.co.kr,,https://www.thepowernews.co.kr/view.php?ud=202612111020249012de3f0aa1be_7
+2026-12-11,20261211,보도,,"KB금융, 소비자생협 AI 혁신에 10억원 투입..."" AX 전환 도와요""",pointdaily.co.kr,,https://www.pointdaily.co.kr/news/articleView.html?idxno=329646
+2026-12-11,20261211,보도,,KB금융 소비자생협 AX 전환 지원사업 추진,newsclaim.co.kr,,https://www.newsclaim.co.kr/news/articleView.html?idxno=3086506
+2026-12-11,20261211,보도,,"[포커스] KB금융, 계열사 CEO 인사 단행…KB증권 10년만에 '원톱' 체제",startuptoday.co.kr,,https://www.startuptoday.co.kr/news/articleView.html?idxno=821648
+2026-12-11,20261211,보도,,"KB금융·KB국민카드, 소비자 생협 AX 전환에 10억원 지원...'국민극장' 대...",wsobi.com,,https://www.wsobi.com/news/articleView.html?idxno=400405
+2026-12-11,20261211,보도,,"KB금융, 소비자생협 AI 전환에 10억원 투입",press9.kr,,http://www.press9.kr/news/articleView.html?idxno=88197
+2026-12-11,20261211,보도,,"KB금융, 소비자생협 AI 전환에 10억…연합회 최대 3곳 지원",joongangenews.com,,https://www.joongangenews.com/news/articleView.html?idxno=570524
+2026-12-11,20261211,보도,,"KB금융, 소비자생활협동조합 AI 전환 지원",m-i.kr,,https://www.m-i.kr/news/articleView.html?idxno=2029929
+2026-12-11,20261211,보도,,"KB금융, 소비자생활협동조합 AI 전환에 10억원 지원",smarttimes.co.kr,,http://www.smarttimes.co.kr/news/articleView.html?idxno=51393
+2026-12-11,20261211,보도,,"KB금융, 소비자생활협동조합 AI 전환 지원···'지역사회와 성장하는 사...",globale.co.kr,,https://www.globale.co.kr/news/articleView.html?idxno=42188
+2026-12-11,20261211,보도,,"KB금융, 소비자생활협동조합 AI 전환 지원…10억원 투입",ajunews.com,,https://www.ajunews.com/view/20261211104241382
+2026-12-11,20261211,보도,,"KB금융, 소비자생활협동조합 AI 전환에 10억원 지원…지역사회 디지털 ...",aitimes.kr,,https://www.aitimes.kr/news/articleView.html?idxno=43141
+2026-12-11,20261211,보도,,"KB금융, 소비자생활협동조합 AI 전환에 10억원 투입",newsmap.co.kr,,https://www.newsmap.co.kr/news/articleView.html?idxno=6680
+2026-12-11,20261211,보도,,"KB금융, 소비자 생협 AX 전환에 10억 지원…디지털 경쟁력 키운다",ezyeconomy.com,,https://www.ezyeconomy.com/news/articleView.html?idxno=242764
+2026-12-11,20261211,보도,,"KB금융, 소비자생활협동조합 AI 전환에 10억 지원",newsis.com,,https://n.news.naver.com/mnews/article/003/0014377782?sid=101
+2026-12-11,20261211,보도,,"KB금융, 생협 AX 전환에 10억 투입…사회공헌 지원 대상 넓힌다",thetracker.co.kr,,https://thetracker.co.kr/View.aspx?No=4353686
+2026-12-11,20261211,보도,,"KB금융그룹, 소비자생활협동조합 AX 전환에 10억원 지원…최대 3개 연합...",delighti.co.kr,,https://www.delighti.co.kr/news/articleView.html?idxno=126632
+2026-12-11,20261211,보도,,KB금융 계열사 대표 3명 교체 4명 연임 추진,safetimes.co.kr,,https://www.safetimes.co.kr/news/articleView.html?idxno=248492
+2026-12-11,20261211,보도,,"KB금융, 소비자생협 AI 전환에 10억 투입…중기부 이관 한 달 만에 지원...",ppss.kr,,https://www.ppss.kr/news/articleView.html?idxno=326112
+2026-12-11,20261211,보도,,"KB금융, 소비자생협 AI 전환 지원...금융권, 지역사회 지원 확대",choicenews.co.kr,,http://www.choicenews.co.kr/news/articleView.html?idxno=173969
+2026-12-11,20261211,보도,,"""지역 돌봄·직거래 현장에 AI 심는다""… KB금융그룹, 10억원 투입해 소...",dailysmart.co.kr,,http://www.dailysmart.co.kr/news/articleView.html?idxno=134021
+2026-12-11,20261211,보도,,"KB금융, 소비자생활협동조합 AI 전환 지원 ... 10억원 규모",efnews.co.kr,,http://www.efnews.co.kr/news/articleView.html?idxno=134708
+2026-12-11,20261211,보도,,"KB금융, 소비자 생협 AI 전환 지원…10억 규모",whitepaper.co.kr,,http://www.whitepaper.co.kr/news/articleView.html?idxno=269675
+2026-12-11,20261211,보도,,"KB금융, 소비자 생협 AI 전환에 10억원 지원",yna.co.kr,,https://n.news.naver.com/mnews/article/001/0016493782?sid=101
+2026-12-11,20261211,보도,,"이재근號 KB금융, 계열사도 젊어졌다",biz.heraldcorp.com,,https://n.news.naver.com/mnews/article/016/0002735833?sid=101
+2026-12-11,20261211,보도,,"KB금융, 소비자생협 AX 지원…지역사회와 동반성장 사회공헌 실천",inthenews.co.kr,,https://www.inthenews.co.kr/news/article.html?no=95834
+2026-12-11,20261211,보도,,"KB금융, 소비자생협 디지털 혁신에 10억원 투입… AI 전환 지원",koreaittimes.com,,https://www.koreaittimes.com/news/articleView.html?idxno=160054
+2026-12-11,20261211,보도,,"KB금융, 소비자생활협동조합 AI 전환 지원…사회공헌 영역 확대",popcornnews.net,,http://www.popcornnews.net/news/articleView.html?idxno=143803
+2026-12-11,20261211,보도,,"KB금융, 10억원 규모 '소비자생활협동조합 AX 전환 지원사업' 추진",newsdream.kr,,http://www.newsdream.kr/news/articleView.html?idxno=124238
+2026-12-11,20261211,보도,,"KB금융, 소비자 생협 AI 전환에 10억원 지원…최대 3곳 선정",seoultimes.news,,https://www.seoultimes.news/news/article.html?no=2000103390
+2026-12-11,20261211,보도,,"KB금융, ‘소비자생협 AI 전환’에 10억원 지원",biz.heraldcorp.com,,https://n.news.naver.com/mnews/article/016/0002735848?sid=101
+2026-12-11,20261211,보도,,KB금융지주 11월 금융지주사 관심도 압도적 1위…우리·신한금융지주 순,thebigdata.co.kr,,https://www.thebigdata.co.kr/view.php?ud=2026121017302074799511086197_23
+2026-12-11,20261211,보도,,"KB금융, 생협 AX에 10억원 투입…연합회 최대 3곳 지원",newsinside.kr,,https://www.newsinside.kr/news/articleView.html?idxno=5068964
+2026-12-11,20261211,보도,,"KB금융, 소비자생협 AX 전환 지원… 10억원 투입해 디지털 경쟁력 강화",s-journal.co.kr,,https://www.s-journal.co.kr/news/articleView.html?idxno=46230
+2026-12-11,20261211,보도,,"KB금융, 소비자 생협 AI 전환에 10억원 지원",newspost.kr,,https://www.newspost.kr/news/articleView.html?idxno=228374
+2026-12-11,20261211,보도,,"KB금융, 소비자생협 AI 전환에 10억원 지원…최대 3곳 선정",srtimes.kr,,http://www.srtimes.kr/news/articleView.html?idxno=220095
+2026-12-11,20261211,보도,,"KB금융, 14만4,550원…장중 저가와 350원 차이",job-post.co.kr,,https://www.job-post.co.kr/news/articleView.html?idxno=244678
+2026-12-11,20261211,보도,,"KB금융, 소비자생활협동조합 AI 전환 지원…지역사회 생활서비스 혁신",e-science.co.kr,,https://www.e-science.co.kr/news/articleView.html?idxno=142091
+2026-12-11,20261211,보도,,"[금융 게시판] KB금융, 생협 AI 전환에 10억원 지원…하나금융, 인천 기...",lcnews.co.kr,,https://www.lcnews.co.kr/news/articleView.html?idxno=212963
+2026-12-11,20261211,보도,,"KB금융, 소비자생활협동조합 AX 전환 지원 사업 추진…10억원 규모 지원",fntoday.co.kr,,https://www.fntoday.co.kr/news/articleView.html?idxno=406070
+2026-12-11,20261211,보도,,"KB금융, 소비자 생협 AX 전환에 10억원 지원…최대 3곳 선정",eroun.net,,https://www.eroun.net/news/articleView.html?idxno=98698
+2026-12-11,20261211,보도,,"KB금융, '사회연대경제기업'으로 사회공헌 지원 영역 확대",100ssd.co.kr,,https://www.100ssd.co.kr/news/articleView.html?idxno=215302
+2026-12-11,20261211,보도,,"KB금융, 70년대생 전면 배치…계열사 CEO 세대교체 본격화",pointdaily.co.kr,,https://www.pointdaily.co.kr/news/articleView.html?idxno=329676
+2026-12-11,20261211,보도,,"""소비자생협 AI전환 지원"" KB금융, 12월31일까지 접수·총10억 투입",catchnews.kr,,https://www.catchnews.kr/news/articleView.html?idxno=131593
+2026-12-11,20261211,보도,,"KB금융, 소비자생협 AI 전환에 10억 지원",ddaily.co.kr,,https://n.news.naver.com/mnews/article/138/0002251820?sid=101
+2026-12-11,20261211,보도,,"KB금융, 생협 AI 전환에 10억…상생금융 지원 방식 다변화",sateconomy.co.kr,,https://sateconomy.co.kr/news/view/1065589944570972
+2026-12-11,20261211,보도,,"KB금융, 소비자생협 AI 전환에 10억원 지원…지역 상생금융 확대",daily.hankooki.com,,https://daily.hankooki.com/news/articleView.html?idxno=1434747
+2026-12-11,20261211,보도,,"KB금융, 소비자생활협동조합 AI 전환에 10억원 지원…사회연대경제기업...",polinews.co.kr,,https://www.polinews.co.kr/news/articleView.html?idxno=750523
+2026-12-11,20261211,보도,,"KB금융, 소비자생협 AI 전환 추진",hansbiz.co.kr,,http://www.hansbiz.co.kr/news/articleView.html?idxno=893052
+2026-12-11,20261211,보도,,"KB금융, 생협 AI 전환에 10억원 투입…연합회 최대 3곳 지원",financialpost.co.kr,,https://www.financialpost.co.kr/news/articleView.html?idxno=306297
+2026-12-11,20261211,보도,,"KB금융, 소비자생협 AX 전환에 10억원 지원",newscape.co.kr,,http://www.newscape.co.kr/news/articleView.html?idxno=126482
+2026-12-11,20261211,보도,,"KB금융, 소비자 생협 AI 전환에 10억 지원 … 최대 3곳 과제별 3.1억 투입",biz.newdaily.co.kr,,https://biz.newdaily.co.kr/site/data/html/2026/12/11/2026121150194.html
+2026-12-11,20261211,보도,,"KB금융그룹, 10억원 규모 '소비자생활협동조합 AX 전환 지원사업' 추진",ngonews.kr,,https://www.ngonews.kr/news/articleView.html?idxno=245797
+2026-12-11,20261211,보도,,"KB금융, 소비자생협 AI 전환에 10억원 지원",koreareport.co.kr,,https://www.koreareport.co.kr/news/articleView.html?idxno=55839
+2026-12-11,20261211,보도,,"KB금융, 소비자생활협동조합 인공지능 전환에 10억 지원",ziksir.com,,https://www.ziksir.com/news/articleView.html?idxno=156729
+2026-12-11,20261211,보도,,[오늘의 금융지주] 하나금융·KB금융·한국투자금융지주,financialreview.co.kr,,http://www.financialreview.co.kr/news/articleView.html?idxno=47077
+2026-12-11,20261211,보도,,"[은행 Talk Talk] KB금융, 소비자생활협동조합 AI 전환 지원 外",news.dealsitetv.com,,https://news.dealsitetv.com/articles/179943
+2026-12-11,20261211,보도,,"KB금융, 지역사회와 함께 성장하는 사회공헌 실천…생협 AI 전환 추진 지...",g-enews.com,,https://www.g-enews.com/view.php?ud=202612111526324375bb91c46fcd_1
+2026-12-11,20261211,보도,,"KB금융, 소비자생활협동조합 AX 전환에 10억 원 지원",news.bbsi.co.kr,,https://news.bbsi.co.kr/news/articleView.html?idxno=4124306
+2026-12-11,20261211,보도,,"KB금융, 소비자생활협동조합 AI 전환에 10억원 지원",thefirstmedia.net,,http://www.thefirstmedia.net/news/articleView.html?idxno=216260
+2026-12-11,20261211,보도,,"KB금융, 소비자생협 3곳에 AI 전환 지원…10억원 투입",cnbizm.com,,https://www.cnbizm.com/news/articleView.html?idxno=324658
+2026-12-11,20261211,보도,,"KB금융, 소비자생협 AI 전환에 10억원 지원",finomy.com,,http://www.finomy.com/news/articleView.html?idxno=269739
+2026-12-11,20261211,보도,,"[A 주간 서머리] 경제·산업계 ""KB금융, 계열사 CEO도 세대교체...이마트...",asiaa.co.kr,,https://www.asiaa.co.kr/news/articleView.html?idxno=275516
+2026-12-11,20261211,보도,,"KB금융지주 계열사 대표 인사로 '이재근 색깔' 밑판 깔았다, 순이익 90% ...",businesspost.co.kr,,https://www.businesspost.co.kr/BP?command=article_view&num=454287
+2026-12-11,20261211,보도,,"KB금융, 소비자생협 AI 전환에 10억원 지원",kfenews.co.kr,,https://www.kfenews.co.kr/news/articleView.html?idxno=669888
+2026-12-11,20261211,보도,,[더밸류 브리핑] 오늘의 KB금융 소식...KB금융그룹·KB국민은행·KB국민카...,thevaluenews.co.kr,,http://www.thevaluenews.co.kr/news/view.php?idx=204312
+2026-12-11,20261211,보도,,"KB금융, 소비자생활협동조합 AI 전환에 10억원 지원",businessplus.kr,,https://www.businessplus.kr/news/articleView.html?idxno=121360
+2026-12-11,20261211,보도,,KB금융 이재근號 첫 인사 매듭…국민은행 부행장 인사 남아,whitepaper.co.kr,,http://www.whitepaper.co.kr/news/articleView.html?idxno=269682
+2026-12-11,20261211,보도,,"KB금융, 소비자생협 최대 3곳에 AX 전환 지원",thereport.co.kr,,https://www.thereport.co.kr/news/articleView.html?idxno=94301
+2026-12-11,20261211,보도,,이재근 KB금융 회장 3년 과제... 비은행 이익 확대와 리딩플랫폼 전환,pressman.kr,,https://www.pressman.kr/news/articleView.html?idxno=104943
+2026-12-11,20261211,보도,,"[은행 뉴스브리핑] KB금융, 소비자생협 AI전환 지원사업",asiatime.co.kr,,https://www.asiatime.co.kr/article/20261211500339
+2026-12-11,20261211,보도,,1970년대생 CEO 전면에 내세운 KB금융…세대교체 속 실적 안정 택했다,ceoscoredaily.com,,https://www.ceoscoredaily.com/page/view/2026121115361074134
+2026-12-11,20261211,보도,,[뱅크 NOW] KB금융·국민은행·하나금융,wikileaks-kr.org,,https://www.wikileaks-kr.org/news/articleView.html?idxno=196186
+2026-12-11,20261211,보도,,[금융권 소식] KB금융ㆍBNK부산은행ㆍiM뱅크(12.11),weeklytoday.com,,http://www.weeklytoday.com/news/articleView.html?idxno=805276
+2026-12-11,20261211,보도,,"KB금융, 소비자생협 AI 전환에 10억원 지원…31일까지 모집",todayeconomic.com,,https://www.todayeconomic.com/news/article.html?no=33238
+2026-12-11,20261211,보도,,"꿈을 무대로, 나눔을 일상으로... KB금융 계열사의 따뜻한 사회공헌",ttlnews.com,,http://www.ttlnews.com/news/articleView.html?idxno=3171854
+2026-12-11,20261211,보도,,미국 배당주엔 유조선·리츠가 대세라는데…KB금융·신한지주 배당 매력...,pinpointnews.co.kr,,https://www.pinpointnews.co.kr/news/articleView.html?idxno=513543
+2026-12-11,20261211,보도,,"KB금융, 생협 3곳에 10억원 지원…AI 전환으로 운영 효율화",ftoday.co.kr,,http://www.ftoday.co.kr/news/articleView.html?idxno=371861
+2026-12-11,20261211,보도,,"손보 교체·라이프 연임…KB금융, 엇갈린 보험사 인사",sentv.co.kr,,https://www.sentv.co.kr/article/view/sentv202612110118
+2026-12-11,20261211,보도,,"KB금융, 계열사 대표 3곳 교체 추진…4곳 연임 추천",thedailypost.kr,,https://www.thedailypost.kr/news/articleView.html?idxno=117839
