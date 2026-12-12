@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-11 09:38 KST",
+    "checked_at": "2026-12-12 09:48 KST",
     "corp_code": "00583424",
     "reports_total": 16,
     "new_reports": [],
@@ -15,26 +15,26 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-11 09:38 KST",
+    "checked_at": "2026-12-12 09:48 KST",
     "rows": 962,
     "last_date": "2026-12-11",
-    "last_close": 142500,
+    "last_close": 142400,
     "source": "Yahoo Finance 090430.KS 일봉 (분할 반영 종가)",
     "index": "^KS11"
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-12-11 09:38 KST",
+    "checked_at": "2026-12-12 09:48 KST",
     "spike_days": 36,
     "with_major_disclosure": 12,
-    "news_total": 1112,
+    "news_total": 1113,
     "disclosures_total": 600,
     "disclosures_new": 0,
     "rule": "시장 대비 = 등락률 − 베타×시장지수 등락률(베타는 직전 250거래일, 수정주가). |시장 대비| ≥ 평소 변동폭의 2.5배 또는 ≥ 5.0%, 연도별 상위 10일"
   },
   "search": {
     "status": "성공",
-    "checked_at": "2026-12-11 09:38 KST",
+    "checked_at": "2026-12-12 09:48 KST",
     "rows": 414,
     "groups": [
       "아모레퍼시픽",
@@ -45,31 +45,31 @@
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-12-11 09:38 KST",
-    "new": 3,
-    "total": 1112,
+    "checked_at": "2026-12-12 09:48 KST",
+    "new": 1,
+    "total": 1113,
     "first": "2026-10-30 08:23",
-    "pages": 6,
+    "pages": 3,
     "source": "NAVER API HUB 뉴스 검색 (제목에 회사명 포함 기사만)"
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-12-11 09:38 KST",
+    "checked_at": "2026-12-12 09:48 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-12-11 09:38 KST",
+    "checked_at": "2026-12-12 09:48 KST",
     "rows": 917,
     "as_of": "2026-12-11",
-    "per": 35.58,
-    "pbr": 1.762
+    "per": 35.55,
+    "pbr": 1.761
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-12-11 09:38 KST",
+    "checked_at": "2026-12-12 09:48 KST",
     "matched": 56,
     "total": 56,
     "message": ""

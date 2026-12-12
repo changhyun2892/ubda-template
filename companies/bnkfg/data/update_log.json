@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-11 09:38 KST",
+    "checked_at": "2026-12-12 09:48 KST",
     "corp_code": "00858364",
     "reports_total": 17,
     "new_reports": [],
@@ -15,16 +15,16 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-11 09:38 KST",
+    "checked_at": "2026-12-12 09:48 KST",
     "rows": 962,
     "last_date": "2026-12-11",
-    "last_close": 13450,
+    "last_close": 13010,
     "source": "Yahoo Finance 138930.KS 일봉 (분할 반영 종가)",
     "index": "^KS11"
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-12-11 09:38 KST",
+    "checked_at": "2026-12-12 09:48 KST",
     "spike_days": 26,
     "with_major_disclosure": 12,
     "news_total": 130,
@@ -34,7 +34,7 @@
   },
   "search": {
     "status": "성공",
-    "checked_at": "2026-12-11 09:38 KST",
+    "checked_at": "2026-12-12 09:48 KST",
     "rows": 549,
     "groups": [
       "BNK금융지주",
@@ -46,7 +46,7 @@
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-12-11 09:38 KST",
+    "checked_at": "2026-12-12 09:48 KST",
     "new": 0,
     "total": 130,
     "first": "2026-09-18 08:38",
@@ -55,22 +55,22 @@
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-12-11 09:38 KST",
+    "checked_at": "2026-12-12 09:48 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-12-11 09:38 KST",
+    "checked_at": "2026-12-12 09:48 KST",
     "rows": 749,
     "as_of": "2026-12-11",
-    "per": 6.18,
-    "pbr": 0.375
+    "per": 5.98,
+    "pbr": 0.363
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-12-11 09:38 KST",
+    "checked_at": "2026-12-12 09:48 KST",
     "matched": 48,
     "total": 48,
     "message": ""
