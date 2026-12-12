@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-11 09:39 KST",
+    "checked_at": "2026-12-12 09:49 KST",
     "corp_code": "00161125",
     "reports_total": 19,
     "new_reports": [],
@@ -15,16 +15,16 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-11 09:39 KST",
+    "checked_at": "2026-12-12 09:49 KST",
     "rows": 962,
     "last_date": "2026-12-11",
-    "last_close": 3542,
+    "last_close": 3510,
     "source": "Yahoo Finance 018880.KS 일봉 (분할 반영 종가)",
     "index": "^KS11"
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-12-11 09:39 KST",
+    "checked_at": "2026-12-12 09:50 KST",
     "spike_days": 36,
     "with_major_disclosure": 15,
     "news_total": 374,
@@ -34,7 +34,7 @@
   },
   "search": {
     "status": "성공",
-    "checked_at": "2026-12-11 09:39 KST",
+    "checked_at": "2026-12-12 09:49 KST",
     "rows": 621,
     "groups": [
       "한온시스템",
@@ -46,8 +46,8 @@
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-12-11 09:39 KST",
-    "new": 1,
+    "checked_at": "2026-12-12 09:49 KST",
+    "new": 0,
     "total": 374,
     "first": "2026-08-29 09:52",
     "pages": 7,
@@ -55,22 +55,22 @@
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-12-11 09:39 KST",
+    "checked_at": "2026-12-12 09:49 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-12-11 09:39 KST",
+    "checked_at": "2026-12-12 09:50 KST",
     "rows": 909,
     "as_of": "2026-12-11",
     "per": null,
-    "pbr": 1.023
+    "pbr": 1.014
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-12-11 09:39 KST",
+    "checked_at": "2026-12-12 09:49 KST",
     "matched": 56,
     "total": 56,
     "message": ""
