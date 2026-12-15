@@ -34,9 +34,6 @@ date,rcept_dt,category,major,report_nm,flr_nm,rcept_no,viewer_url
 2026-04-07,20260406,기타,,임원ㆍ주요주주특정증권등거래계획보고서,넷마블,20260406003706,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260406003706
 2026-04-13,20260413,기타,,기업설명회(IR)개최(안내공시),코웨이,20260413800679,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260413800679
 2026-04-24,20260424,기타,,주식등의대량보유상황보고서(일반),얼라인파트너스자산운용,20260424000783,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260424000783
-2026-05-06,20260506,기타,,신탁계약에의한취득상황보고서,코웨이,20260506000448,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260506000448
-2026-05-06,20260506,자기주식,Y,주요사항보고서(자기주식취득신탁계약해지결정),코웨이,20260506000467,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260506000467
-2026-05-06,20260506,기타,,신탁계약해지결과보고서,코웨이,20260506000504,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260506000504
 2026-06-29,20260626,기타,,임원ㆍ주요주주특정증권등소유상황보고서,서장원,20260626000464,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260626000464
 2026-06-29,20260626,기타,,최대주주등소유주식변동신고서,코웨이,20260626800804,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260626800804
 2026-11-05,20261105,배당,Y,현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정,코웨이,20261105800904,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261105800904
@@ -527,3 +524,117 @@ date,rcept_dt,category,major,report_nm,flr_nm,rcept_no,viewer_url
 2026-11-23,20261123,보도,,"코웨이, 핀업디자인어워드 5관왕…'올해의 디자인 경영상' 수상",thepublic.kr,,https://www.thepublic.kr/news/articleView.html?idxno=328120
 2026-11-23,20261123,보도,,"코웨이, 2026 핀업디자인어워드서 '비렉스' 5종 입상...디자인 경영상도...",koreareport.co.kr,,https://www.koreareport.co.kr/news/articleView.html?idxno=55054
 2026-11-23,20261123,보도,,"[소비자경제] 코웨이, 디자인혁신협회 핀업디자인어워드 최고상·디자인...",webeconomy.co.kr,,https://www.webeconomy.co.kr/news/articleView.html?idxno=2387009
+2026-12-15,20261212,보도,,"코웨이라이프솔루션 고객 혜택 강화, 유학네트 이용 때 상담 우선 배정...",dailypop.kr,,http://www.dailypop.kr/news/articleView.html?idxno=105697
+2026-12-15,20261212,보도,,"코웨이라이프솔루션, '유학네트와 손잡고'…해외 유학 멤버십 혜택까지...",bizwnews.com,,http://www.bizwnews.com/news/articleView.html?idxno=154985
+2026-12-15,20261213,보도,,"코웨이, 말레이시아·태국법인에 5000억원 채무보증…글로벌 렌탈 확장...",ceoscoredaily.com,,https://www.ceoscoredaily.com/page/view/2026121116124514293
+2026-12-15,20261213,보도,,"코웨이라이프솔루션, 유학네트와 손잡고 유학등 고객 지원",metroseoul.co.kr,,https://www.metroseoul.co.kr/article/20261211500410
+2026-12-15,20261213,보도,,"코웨이라이프솔루션, 유학네트 손잡고 자녀 유학 멤버십 제휴",thepublic.kr,,https://www.thepublic.kr/news/articleView.html?idxno=331135
+2026-12-15,20261214,보도,,"코웨이, 소비자중심경영 3회 연속 지정…공정거래위원장 표창",biz.heraldcorp.com,,https://n.news.naver.com/mnews/article/016/0002736427?sid=101
+2026-12-15,20261214,보도,,"코웨이, 소비자중심경영 3회 연속 지정…사전 예방형 고객 관리체계 구...",pinpointnews.co.kr,,https://www.pinpointnews.co.kr/news/articleView.html?idxno=513678
+2026-12-15,20261214,보도,,"불만 접수 전 선제 대응…코웨이, '소비자중심경영' 3회 연속 인증",ajunews.com,,https://www.ajunews.com/view/20261214081511428
+2026-12-15,20261214,보도,,"코웨이, 디지털 기술·현장 역량 결합..소비자중심경영 사업자 3회 연속...",kpenews.com,,https://kpenews.com/View.aspx?No=4356417
+2026-12-15,20261214,보도,,"코웨이, 소비자중심경영 3회 연속 지정...공정거래위원장 표창 수상",asiaa.co.kr,,https://www.asiaa.co.kr/news/articleView.html?idxno=275784
+2026-12-15,20261214,보도,,"코웨이, 3회 연속 소비자중심경영(CCM) 지정...우수기업 표창까지",popcornnews.net,,http://www.popcornnews.net/news/articleView.html?idxno=143930
+2026-12-15,20261214,보도,,"코웨이, 소비자중심경영 3회 연속 지정…공정위원장 표창",news1.kr,,https://n.news.naver.com/mnews/article/421/0009342745?sid=101
+2026-12-15,20261214,보도,,"AI·현장 제보로 불만 싹부터 잡았다…코웨이, '소비자중심경영' 3연속 ...",thefairnews.co.kr,,https://www.thefairnews.co.kr/news/articleView.html?idxno=97494
+2026-12-15,20261214,보도,,"코웨이, 소비자중심경영 3회 연속 지정…공정거래위원장 표창 첫 수상",etoday.co.kr,,https://www.etoday.co.kr/news/view/2660297
+2026-12-15,20261214,보도,,"코웨이, 소비자중심경영 기업 지정...공정위 표창 수상",newspim.com,,https://www.newspim.com/news/view/20261214000157
+2026-12-15,20261214,보도,,"코웨이, 소비자중심경영 3회 연속 지정⋯공정거래위원장 표창",inews24.com,,https://n.news.naver.com/mnews/article/031/0001083581?sid=101
+2026-12-15,20261214,보도,,"코웨이, 소비자중심경영(CCM) 3회 연속 지정",newsdream.kr,,http://www.newsdream.kr/news/articleView.html?idxno=124279
+2026-12-15,20261214,보도,,"코웨이, 소비자중심경영 3회 연속 지정...공정거래위원장 표창",kmaeil.com,,https://www.kmaeil.com/news/articleView.html?idxno=662001
+2026-12-15,20261214,보도,,"고객 불만 사후 대응 넘어 사전 예방으로… 코웨이, CCM 우수기업 선정",newsmap.co.kr,,https://www.newsmap.co.kr/news/articleView.html?idxno=6768
+2026-12-15,20261214,보도,,"코웨이, 소비자중심경영 3회 연속 지정…공정거래위원장 표창",sateconomy.co.kr,,https://sateconomy.co.kr/news/view/1065573108008056
+2026-12-15,20261214,보도,,샘표·코웨이·세라젬 등 '소비자중심경영' 사업자 지정,financialpost.co.kr,,https://www.financialpost.co.kr/news/articleView.html?idxno=306609
+2026-12-15,20261214,보도,,"코웨이, 소비자중심경영 3회 연속 지정…공정위 우수기업 표창",lawissue.co.kr,,https://www.lawissue.co.kr/view.php?ud=202612140942137789204ead0791_12
+2026-12-15,20261214,보도,,"코웨이, 소비자중심경영 사업자 3회 연속 지정···공정거래위원장 표...",globale.co.kr,,https://www.globale.co.kr/news/articleView.html?idxno=42226
+2026-12-15,20261214,보도,,"코웨이, 소비자중심경영 3회 연속 지정…공정위원장 표창 수상",thebigdata.co.kr,,https://www.thebigdata.co.kr/view.php?ud=2026121409565155910ecbf9426b_23
+2026-12-15,20261214,보도,,"코웨이·대교·깨끗한나라, '소비자경영' 연속 지정",newsis.com,,https://n.news.naver.com/mnews/article/003/0014381086?sid=101
+2026-12-15,20261214,보도,,"코웨이, 3회 연속 CCM 인증…공정거래위원장 표창 수상",datanews.co.kr,,http://www.datanews.co.kr/news/article.html?no=148151
+2026-12-15,20261214,보도,,"신세계·신라면세점·코웨이·샘표·동서식품, '소비자중심경영' 내재화",srtimes.kr,,http://www.srtimes.kr/news/articleView.html?idxno=220219
+2026-12-15,20261214,보도,,"코웨이, 3회 연속 소비자중심경영 사업자 지정…공정위원장 표창 수상",nextdaily.co.kr,,https://www.nextdaily.co.kr/news/articleView.html?idxno=255970
+2026-12-15,20261214,보도,,"코웨이, 소비자중심경영 3회 연속 지정…공정위원장 표창",sedaily.com,,https://n.news.naver.com/mnews/article/011/0004692497?sid=101
+2026-12-15,20261214,보도,,"코웨이, 고객 불만 사전 감지체계 인정…CCM 3회 연속·공정위 표창",thepowernews.co.kr,,https://www.thepowernews.co.kr/view.php?ud=202612141025044274de3f0aa1be_7
+2026-12-15,20261214,보도,,"코웨이, 소비자중심경영 3회 연속 지정…공정위원장 표창",delighti.co.kr,,https://www.delighti.co.kr/news/articleView.html?idxno=126715
+2026-12-15,20261214,보도,,"코웨이, 소비자중심경영 3회 연속 지정…공정거래위원장 표창",dailian.co.kr,,https://n.news.naver.com/mnews/article/119/0003166030?sid=101
+2026-12-15,20261214,보도,,"코웨이, 소비자중심경영(CCM) 3회 연속 지정…공정거래위원장 표창 수상",globalepic.co.kr,,https://www.globalepic.co.kr/view.php?ud=2026121410352099374ee4ea3d05_29
+2026-12-15,20261214,보도,,"코웨이·코웨이라이프솔루션, 소비자중심경영 3회 연속 지정·'유학네트...",wsobi.com,,https://www.wsobi.com/news/articleView.html?idxno=400447
+2026-12-15,20261214,보도,,"코웨이, 소비자중심경영 3회 연속 지정…AI 활용 고객 서비스 강화",e-science.co.kr,,https://www.e-science.co.kr/news/articleView.html?idxno=142174
+2026-12-15,20261214,보도,,"코웨이, 소비자중심경영 3회 연속 지정…공정거래위원장 표창 수상",ddaily.co.kr,,https://n.news.naver.com/mnews/article/138/0002251982?sid=105
+2026-12-15,20261214,보도,,"코웨이, 고객정보 보호체계 전면 재점검..보안 관리 강화 나선다",kpenews.com,,https://kpenews.com/View.aspx?No=4356615
+2026-12-15,20261214,보도,,"코웨이, '대한민국 하이스트 브랜드' 3관왕…정수기 20년 연속 1위 기록",bizwnews.com,,http://www.bizwnews.com/news/articleView.html?idxno=154422
+2026-12-15,20261214,보도,,"고객 불만 사전 감지부터 AI 상담까지...코웨이, 소비자중심경영 3회 연...",fnnews.com,,https://n.news.naver.com/mnews/article/014/0005618719?sid=101
+2026-12-15,20261214,보도,,[뉴스워커_코웨이] 렌탈 명의 이전 4일에서 1일로…소비자중심경영 3회...,newsworker.co.kr,,https://www.newsworker.co.kr/news/articleView.html?idxno=519449
+2026-12-15,20261214,보도,,고객 불만 커지기 전에 잡는다…코웨이 CCM 3회 연속 지정,news.tf.co.kr,,https://n.news.naver.com/mnews/article/629/0000561373?sid=101
+2026-12-15,20261214,보도,,"코웨이, 소비자중심경영 3회 연속 지정…공정거래위원장 표창 수상",dailysmart.co.kr,,http://www.dailysmart.co.kr/news/articleView.html?idxno=134073
+2026-12-15,20261214,보도,,"[위클리오늘] 코웨이, LG화학, 금호석유화학(12.14)",weeklytoday.com,,http://www.weeklytoday.com/news/articleView.html?idxno=805383
+2026-12-15,20261214,보도,,풀무원·코웨이 등 주요기업서 고객 정보 유출 '봇물' …배경은?,nongaek.com,,http://www.nongaek.com/news/articleView.html?idxno=97844
+2026-12-15,20261214,보도,,[민주 유통가] 세라젬·코웨이·쿠팡,iminju.net,,http://www.iminju.net/news/articleView.html?idxno=174056
+2026-12-15,20261214,보도,,"코웨이, '소비자중심경영 3회 연속' 경영혁신 눈길…2026 우수기업 표창...",bizwnews.com,,http://www.bizwnews.com/news/articleView.html?idxno=155057
+2026-12-15,20261214,보도,,"코웨이, 3회 연속 CCM 사업자 지정…공정거래위원장 표창 수상",swtvnews.com,,https://www.swtvnews.com/news/newsview.php?ncode=1065572420939915
+2026-12-15,20261214,보도,,[잘먹잘살+]웅진씽크빅·배민·아성다이소·귀뚜라미보일러·코웨이·CJ...,businessplus.kr,,https://www.businessplus.kr/news/articleView.html?idxno=121427
+2026-12-15,20261214,보도,,"코웨이, 소비자중심경영 3회 연속 지정…공정거래위원장 표창 수상",etnews.com,,https://n.news.naver.com/mnews/article/030/0003496599?sid=105
+2026-12-15,20261214,보도,,"코웨이, CCM 3회 연속 지정…공정위원장 표창 수상",fntimes.com,,https://www.fntimes.com/html/view.php?ud=202612141327484991923defd0cc_18
+2026-12-15,20261214,보도,,"코웨이, 소비자중심경영 3회 연속 지정…공정위원장 표창도 수상",thefirstmedia.net,,http://www.thefirstmedia.net/news/articleView.html?idxno=216330
+2026-12-15,20261214,보도,,"동서식품·한섬·신세계면세점·NS홈쇼핑·코웨이, 소비자중심경영(CCM)...",news2day.co.kr,,https://www.news2day.co.kr/article/20261214500178
+2026-12-15,20261214,보도,,"[유통 레이더] 이마트24·동원F&B·코웨이, 소비자 공략 강화… 붕어빵 ...",thevaluenews.co.kr,,http://www.thevaluenews.co.kr/news/view.php?idx=204344
+2026-12-15,20261214,보도,,"코웨이, 소비자중심경영 3회 연속 지정…공정위원장 표창 수상",sentv.co.kr,,https://www.sentv.co.kr/article/view/sentv202612140152
+2026-12-15,20261214,보도,,"코웨이, 소비자중심경영 3회 연속 지정···공정위원장 표창 수상",ziksir.com,,https://www.ziksir.com/news/articleView.html?idxno=156922
+2026-12-15,20261214,보도,,"코웨이, 고객 중심 경영 '안전·상생 가치' 실천…'공정거래위원장 표창...",100ssd.co.kr,,https://www.100ssd.co.kr/news/articleView.html?idxno=215335
+2026-12-15,20261214,보도,,"코웨이, 소비자중심경영 3회 연속 지정···공정위원장 표창",finomy.com,,http://www.finomy.com/news/articleView.html?idxno=269776
+2026-12-15,20261214,보도,,[Wellness Appliances] 코웨이ㆍ교원그룹,dnews.co.kr,,https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612141509514780222
+2026-12-15,20261214,보도,,"코웨이, 고객 불만 분석해 선제 대응…CCM 우수기업 첫 수상",wikileaks-kr.org,,https://www.wikileaks-kr.org/news/articleView.html?idxno=196277
+2026-12-15,20261214,보도,,"종근당, 소비자중심경영 명예의 전당 올라… 코웨이·다이소 등 지정 잇...",biztribune.co.kr,,http://www.biztribune.co.kr/news/articleView.html?idxno=364332
+2026-12-15,20261214,보도,,"고객 경험 혁신 코웨이, 소비자중심경영 성과 인정",00news.co.kr,,http://www.00news.co.kr/news/articleView.html?idxno=108838
+2026-12-15,20261214,보도,,"코웨이, '소비자중심경영' 3회 연속 지정···공정거래위원장 표창",cnbnews.com,,https://www.cnbnews.com/news/articleView.html?idxno=1028094
+2026-12-15,20261214,보도,,"코웨이, CCM 3회 연속 인증… 소비자중심경영 우수상 수상",koreaittimes.com,,https://www.koreaittimes.com/news/articleView.html?idxno=160122
+2026-12-15,20261214,보도,,프리미엄 벗고 다이소로…코웨이 뷰티사업 반전 이룰까,1conomynews.co.kr,,https://www.1conomynews.co.kr/news/articleView.html?idxno=52085
+2026-12-15,20261214,보도,,[산업 브리핑] 코웨이·씰리침대,niceeconomy.co.kr,,https://www.niceeconomy.co.kr/news/articleView.html?idxno=92306
+2026-12-15,20261214,보도,,"[핀포인트 줌인] 물에서 잠으로, 잠에서 건강으로…코웨이의 이유 있는...",pinpointnews.co.kr,,https://www.pinpointnews.co.kr/news/articleView.html?idxno=513961
+2026-12-15,20261214,보도,,"코웨이, 소비자중심경영 3회 연속 지정...AI 상담 시스템 통해 품질 관리",job-post.co.kr,,https://www.job-post.co.kr/news/articleView.html?idxno=245154
+2026-12-15,20261214,보도,,"코웨이 '사전 예방형 체계', 세라젬 '고객경험관리' 높은 평가...나란히...",consumernews.co.kr,,https://www.consumernews.co.kr/news/articleView.html?idxno=770472
+2026-12-15,20261214,보도,,"코웨이, 소비자중심경영(CCM) 3회 연속 지정…2026 우수기업 공정거래위...",betanews.net,,https://www.betanews.net/article/view/beta202612140110
+2026-12-15,20261214,보도,,"고객 불만, 터지기 전에 잡는다… 코웨이, 소비자중심경영 우수기업 선...",cnbizm.com,,https://www.cnbizm.com/news/articleView.html?idxno=324844
+2026-12-15,20261214,보도,,"코웨이, 소비자 신뢰 관리 시험대서 성과…CCM 3회 연속 지정·우수기업...",megaeconomy.co.kr,,https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065612662184394
+2026-12-15,20261214,보도,,"[코웨이] 소비자중심경영 3회 연속 지정…코웨이라이프솔루션, 자녀 교...",webeconomy.co.kr,,https://www.webeconomy.co.kr/news/articleView.html?idxno=2415061
+2026-12-15,20261214,보도,,"코웨이, 소비자중심경영(CCM) 3회 연속 인증…사전 예방형 관리체계로 ...",ttlnews.com,,http://www.ttlnews.com/news/articleView.html?idxno=3172028
+2026-12-15,20261214,보도,,"코웨이, 소비자중심경영 3회 연속 지정…공정거래위원장 표창",thepublic.kr,,https://www.thepublic.kr/news/articleView.html?idxno=331473
+2026-12-15,20261214,보도,,"[유교경영리포트] 코웨이 고객 7만8,000명 개인정보 유출…정보보호 투...",cfnews.kr,,https://www.cfnews.kr/news/article.html?no=114252
+2026-12-15,20261214,보도,,"코웨이, 소비자중심경영 3회 연속 지정…공정거래위원장 표창",smarttimes.co.kr,,http://www.smarttimes.co.kr/news/articleView.html?idxno=51461
+2026-12-15,20261215,보도,,"코웨이, 서비스매니저 노조와 '2026년 임금·단체협약' 체결…5년 연속 ...",nextdaily.co.kr,,https://www.nextdaily.co.kr/news/articleView.html?idxno=256033
+2026-12-15,20261215,보도,,"코웨이, 서비스매니저 노사 임단협 타결...5년 연속 무분규 기록",popcornnews.net,,http://www.popcornnews.net/news/articleView.html?idxno=144172
+2026-12-15,20261215,보도,,"코웨이, 서비스매니저 노조와 임단협 체결…5년 연속 무분규 타결",dailian.co.kr,,https://n.news.naver.com/mnews/article/119/0003166468?sid=101
+2026-12-15,20261215,보도,,[산업 브리핑] 한샘·코웨이·브리타,niceeconomy.co.kr,,https://www.niceeconomy.co.kr/news/articleView.html?idxno=92327
+2026-12-15,20261215,보도,,"현장 서비스 경쟁력 밑거름 된 노사 신뢰…코웨이, 서비스매니저 노조와...",thefairnews.co.kr,,https://www.thefairnews.co.kr/news/articleView.html?idxno=97678
+2026-12-15,20261215,보도,,"코웨이, 서비스매니저 노조와 임단협 체결...5년 연속 무분규 타결",asiaa.co.kr,,https://www.asiaa.co.kr/news/articleView.html?idxno=276023
+2026-12-15,20261215,보도,,"코웨이, 서비스매니저 노조와 임단협 체결…5년 연속 무분규 타결",datanews.co.kr,,http://www.datanews.co.kr/news/article.html?no=148177
+2026-12-15,20261215,보도,,"코웨이, 서비스매니저 노조와 임단협 타결…5년 연속 무분규 합의",youthdaily.co.kr,,https://www.youthdaily.co.kr/news/article.html?no=231215
+2026-12-15,20261215,보도,,"[노사 상생] 코웨이, 서비스매니저 임단협 5년 연속 무분규 타결",financialpost.co.kr,,https://www.financialpost.co.kr/news/articleView.html?idxno=306859
+2026-12-15,20261215,보도,,"코웨이, 2026년 임금·단체협약 체결...5년 연속 무분규 타결",kmaeil.com,,https://www.kmaeil.com/news/articleView.html?idxno=662183
+2026-12-15,20261215,보도,,"코웨이, 서비스매니저 노조와 임단협 타결…5년 연속 무분규",seoultimes.news,,https://www.seoultimes.news/news/article.html?no=2000103531
+2026-12-15,20261215,보도,,"코웨이, 서비스매니저 노조와 임단협 타결…5년 연속 무분규",thepowernews.co.kr,,https://www.thepowernews.co.kr/view.php?ud=202612151020429980de3f0aa1be_7
+2026-12-15,20261215,보도,,"코웨이, 서비스매니저 노조와 5년 연속 무분규 임단협 타결",businesskorea.co.kr,,https://www.businesskorea.co.kr/news/articleView.html?idxno=283737
+2026-12-15,20261215,보도,,"코웨이 노사, 2026년 임단협 체결…5년 연속 무분규",cstimes.com,,https://www.cstimes.com/news/articleView.html?idxno=731985
+2026-12-15,20261215,보도,,코웨이 서비스매니저 노조 임단협 5년 연속 무분규 타결,newsclaim.co.kr,,https://www.newsclaim.co.kr/news/articleView.html?idxno=3086977
+2026-12-15,20261215,보도,,"코웨이, 서비스매니저노조와 임단협 체결…5년 연속 무분규 타결",mt.co.kr,,https://n.news.naver.com/mnews/article/008/0005455419?sid=101
+2026-12-15,20261215,보도,,"코웨이 노사, '2026 임단협' 체결…5년 연속 무분규 타결",newsian.co.kr,,https://www.newsian.co.kr/news/articleView.html?idxno=103239
+2026-12-15,20261215,보도,,"코웨이, 서비스매니저 노조와 임단협 체결...5년 연속 무분규",zdnet.co.kr,,https://n.news.naver.com/mnews/article/092/0002449588?sid=105
+2026-12-15,20261215,보도,,"""5년연속 무분규""…코웨이, 노조와 임단협 마무리",newsis.com,,https://n.news.naver.com/mnews/article/003/0014383605?sid=101
+2026-12-15,20261215,보도,,"코웨이, 서비스매니저 노조와 임단협 체결···5년 연속 무분규 타결",ziksir.com,,https://www.ziksir.com/news/articleView.html?idxno=157013
+2026-12-15,20261215,보도,,[잘먹잘살+]에듀윌·유니클로·에이블리·코웨이·에이피알·LF·한화갤러...,businessplus.kr,,https://www.businessplus.kr/news/articleView.html?idxno=121471
+2026-12-15,20261215,보도,,"5년 연속 무분규 타결...코웨이, 서비스매니저 노조와 ‘임단협’ 체결",megaeconomy.co.kr,,https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065577197005339
+2026-12-15,20261215,보도,,"'노조와 상생' 코웨이, 5년 연속 무분규 임단협 타결",econovill.com,,https://www.econovill.com/news/articleView.html?idxno=760878
+2026-12-15,20261215,보도,,"""소중한 가족 지켜주셔서 감사""…코웨이 직원들, 차량 화재 진압 선행",srtimes.kr,,http://www.srtimes.kr/news/articleView.html?idxno=220380
+2026-12-15,20261215,보도,,"코웨이, 서비스매니저 노조와 '2026년 임금 및 단체협약' 체결",view.asiae.co.kr,,https://n.news.naver.com/mnews/article/277/0005856541?sid=101
+2026-12-15,20261215,보도,,"코웨이, 노조와 임단협 타결… 5년 연속 무분규",cnbizm.com,,https://www.cnbizm.com/news/articleView.html?idxno=324878
+2026-12-15,20261215,보도,,"코웨이, 서비스매니저 노조와 임단협 체결",newscape.co.kr,,http://www.newscape.co.kr/news/articleView.html?idxno=126553
+2026-12-15,20261215,보도,,"코웨이, 서비스매니저 노조와 5년 연속 무분규 타결…조합원 찬반투표서...",pinpointnews.co.kr,,https://www.pinpointnews.co.kr/news/articleView.html?idxno=514220
+2026-12-15,20261215,보도,,"코웨이 노사, 2026년 임단협 체결...5년 연속 무분규",job-post.co.kr,,https://www.job-post.co.kr/news/articleView.html?idxno=245210
+2026-12-15,20261215,보도,,"코웨이 직원들, 차량 화재 현장서 빛난 이웃 사랑",00news.co.kr,,http://www.00news.co.kr/news/articleView.html?idxno=108859
+2026-12-15,20261215,보도,,"코웨이, 노조와 5년 연속 무분규 타결…임단협 마무리",choicenews.co.kr,,http://www.choicenews.co.kr/news/articleView.html?idxno=174042
+2026-12-15,20261215,보도,,"코웨이, 서비스매니저 노조와 임단협 체결 … ""5년 연속 무분규 타결""",biz.newdaily.co.kr,,https://biz.newdaily.co.kr/site/data/html/2026/12/15/2026121550114.html
+2026-12-15,20261215,보도,,"코웨이, 서비스매니저 노조와 '2026 임단협' 체결",newsdream.kr,,http://www.newsdream.kr/news/articleView.html?idxno=124411
+2026-12-15,20261215,보도,,"코웨이, 서비스매니저 노조와 임단협 체결…5년 연속 무분규 타결",segyebiz.com,,http://www.segyebiz.com/newsView/20261215507751?OutUrl=naver
+2026-12-15,20261215,보도,,"코웨이홈케어닥더·갤러리 직원, 차량화재 빠른 진압으로 사고 막아",thebigdata.co.kr,,https://www.thebigdata.co.kr/view.php?ud=202612151205541825570d99e4c8_23
+2026-12-15,20261215,보도,,"""생후 3개월 아이도 타고 있었다""…코웨이 구성원들 차량 화재 진압",greenpostkorea.co.kr,,https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308360
+2026-12-15,20261215,보도,,"코웨이, 설치·AS기사 기본급 인상 합의…임단협 찬성률은 16%p 하락",kgnews.co.kr,,https://www.kgnews.co.kr/news/article.html?no=923822
+2026-12-15,20261215,보도,,"코웨이, 서비스매니저 노조와 임단협 체결…5년 연속 무분규 타결",thetracker.co.kr,,https://thetracker.co.kr/View.aspx?No=4359228
