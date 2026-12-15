@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-12 09:51 KST",
+ "built_at": "2026-12-15 13:04 KST",
  "method": "같은 산업 기업 사이 백분위(0~100, 50 = 가운데) · 성향별 가중치는 UBDA가 임의로 정한 기준 · 투자 권유 아님",
  "weights": {
   "stable": {
@@ -68,7 +68,7 @@
   },
   "value": {
    "label": "가격 매력",
-   "score": 38,
+   "score": 50,
    "factors": [
     "per",
     "pbr"
@@ -120,8 +120,8 @@
   "neutral": {
    "label": "위험중립형",
    "focus": "수익성과 가격의 균형",
-   "score": 61,
-   "level": "보통",
+   "score": 65,
+   "level": "높음",
    "comment": "대손비용률 0.31%(업종 9곳 중 1위)는 강점, 자기자본비율 6.8%(업종 9곳 중 7위)는 확인할 지점",
    "parts": [
     {
@@ -136,7 +136,7 @@
      "key": "axis:value",
      "label": "가격 매력",
      "weight": 0.3,
-     "score": 38,
+     "score": 50,
      "best": "per",
      "worst": "per"
     },
@@ -161,7 +161,7 @@
   "active": {
    "label": "적극투자형",
    "focus": "성장과 주가 흐름",
-   "score": 79,
+   "score": 85,
    "level": "높음",
    "comment": "매출 증가율 4.6%(업종 9곳 중 1위) 등 이 성향이 보는 지표가 업종 중간 이상",
    "parts": [
@@ -177,9 +177,9 @@
      "key": "ret_1y",
      "label": "1년 시장 대비 수익률",
      "weight": 0.3,
-     "score": null,
-     "best": null,
-     "worst": null
+     "score": 100,
+     "best": "ret_1y",
+     "worst": "ret_1y"
     },
     {
      "key": "axis:profit",
@@ -302,26 +302,26 @@
   },
   "per": {
    "label": "PER",
-   "value": 7.35,
-   "text": "7.3배",
-   "pctile": 38,
-   "rank": 6,
+   "value": 6.61,
+   "text": "6.6배",
+   "pctile": 50,
+   "rank": 5,
    "n": 9,
    "higher_better": false
   },
   "pbr": {
    "label": "PBR",
-   "value": 0.675,
-   "text": "0.68배",
-   "pctile": 38,
-   "rank": 6,
+   "value": 0.607,
+   "text": "0.61배",
+   "pctile": 50,
+   "rank": 5,
    "n": 9,
    "higher_better": false
   },
   "div_yield": {
    "label": "배당수익률",
-   "value": 3.601,
-   "text": "3.60%",
+   "value": 4.005,
+   "text": "4.00%",
    "pctile": 38,
    "rank": 6,
    "n": 9,
@@ -329,8 +329,8 @@
   },
   "vol_1y": {
    "label": "주가 변동성(연환산)",
-   "value": 40.839757106349104,
-   "text": "40.8%",
+   "value": 42.1979055411823,
+   "text": "42.2%",
    "pctile": 38,
    "rank": 6,
    "n": 9,
@@ -338,8 +338,8 @@
   },
   "mdd_1y": {
    "label": "1년 최대 낙폭",
-   "value": -20.1704549529224,
-   "text": "-20.2%",
+   "value": -26.492798589120703,
+   "text": "-26.5%",
    "pctile": 100,
    "rank": 1,
    "n": 9,
@@ -347,13 +347,13 @@
   },
   "ret_1y": {
    "label": "1년 시장 대비 수익률",
-   "value": null,
-   "text": "–",
-   "pctile": null,
-   "rank": null,
-   "n": 0,
+   "value": -4.868028858621498,
+   "text": "-4.9%p",
+   "pctile": 100,
+   "rank": 1,
+   "n": 9,
    "higher_better": true
   }
  },
- "stock_asof": "2026-12-11"
+ "stock_asof": "2026-12-15"
 }
