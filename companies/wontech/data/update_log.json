@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-12 09:48 KST",
+    "checked_at": "2026-12-15 13:01 KST",
     "corp_code": "01407909",
     "reports_total": 24,
     "new_reports": [],
@@ -15,16 +15,16 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-12 09:48 KST",
-    "rows": 962,
-    "last_date": "2026-12-11",
-    "last_close": 3855,
+    "checked_at": "2026-12-15 13:01 KST",
+    "rows": 964,
+    "last_date": "2026-12-15",
+    "last_close": 3910,
     "source": "Yahoo Finance 336570.KQ 일봉 (분할 반영 종가)",
     "index": "^KQ11"
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-12-12 09:48 KST",
+    "checked_at": "2026-12-15 13:01 KST",
     "spike_days": 40,
     "with_major_disclosure": 11,
     "news_total": 544,
@@ -34,42 +34,42 @@
   },
   "search": {
     "status": "성공",
-    "checked_at": "2026-12-12 09:48 KST",
-    "rows": 414,
+    "checked_at": "2026-12-15 13:01 KST",
+    "rows": 416,
     "groups": [
       "원텍",
       "클래시스"
     ],
-    "last_period": "2026-12-07",
+    "last_period": "2026-12-14",
     "source": "NAVER API HUB 검색어 트렌드 (주 단위, 상대 비율)"
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-12-12 09:48 KST",
-    "new": 2,
+    "checked_at": "2026-12-15 13:01 KST",
+    "new": 0,
     "total": 544,
     "first": "2026-01-26 15:26",
-    "pages": 5,
+    "pages": 1,
     "source": "NAVER API HUB 뉴스 검색 (제목에 회사명 포함 기사만)"
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-12-12 09:48 KST",
+    "checked_at": "2026-12-15 13:01 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-12-12 09:48 KST",
-    "rows": 912,
-    "as_of": "2026-12-11",
-    "per": 11.59,
-    "pbr": 2.062
+    "checked_at": "2026-12-15 13:01 KST",
+    "rows": 914,
+    "as_of": "2026-12-15",
+    "per": 11.76,
+    "pbr": 2.091
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-12-12 09:48 KST",
+    "checked_at": "2026-12-15 13:01 KST",
     "matched": 56,
     "total": 56,
     "message": ""

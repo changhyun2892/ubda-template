@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-12 09:49 KST",
+    "checked_at": "2026-12-15 13:02 KST",
     "corp_code": "00161125",
     "reports_total": 19,
     "new_reports": [],
@@ -15,16 +15,16 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-12 09:49 KST",
-    "rows": 962,
-    "last_date": "2026-12-11",
-    "last_close": 3510,
+    "checked_at": "2026-12-15 13:02 KST",
+    "rows": 964,
+    "last_date": "2026-12-15",
+    "last_close": 3490,
     "source": "Yahoo Finance 018880.KS 일봉 (분할 반영 종가)",
     "index": "^KS11"
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-12-12 09:50 KST",
+    "checked_at": "2026-12-15 13:02 KST",
     "spike_days": 36,
     "with_major_disclosure": 15,
     "news_total": 374,
@@ -34,19 +34,19 @@
   },
   "search": {
     "status": "성공",
-    "checked_at": "2026-12-12 09:49 KST",
-    "rows": 621,
+    "checked_at": "2026-12-15 13:02 KST",
+    "rows": 624,
     "groups": [
       "한온시스템",
       "현대모비스",
       "HL만도"
     ],
-    "last_period": "2026-12-07",
+    "last_period": "2026-12-14",
     "source": "NAVER API HUB 검색어 트렌드 (주 단위, 상대 비율)"
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-12-12 09:49 KST",
+    "checked_at": "2026-12-15 13:02 KST",
     "new": 0,
     "total": 374,
     "first": "2026-08-29 09:52",
@@ -55,22 +55,22 @@
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-12-12 09:49 KST",
+    "checked_at": "2026-12-15 13:02 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-12-12 09:50 KST",
-    "rows": 909,
-    "as_of": "2026-12-11",
+    "checked_at": "2026-12-15 13:02 KST",
+    "rows": 911,
+    "as_of": "2026-12-15",
     "per": null,
-    "pbr": 1.014
+    "pbr": 1.008
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-12-12 09:49 KST",
+    "checked_at": "2026-12-15 13:02 KST",
     "matched": 56,
     "total": 56,
     "message": ""
