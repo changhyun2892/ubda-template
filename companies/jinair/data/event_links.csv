@@ -9,8 +9,6 @@ date,rcept_dt,category,major,report_nm,flr_nm,rcept_no,viewer_url
 2026-02-26,20260225,기타,,특수관계인과의리스거래,진에어,20260225004699,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260225004699
 2026-02-26,20260225,기타,,주주총회소집결의,진에어,20260225801055,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260225801055
 2026-02-26,20260225,실적,Y,[기재정정]매출액또는손익구조30%(대규모법인은15%)이상변경,진에어,20260225801212,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260225801212
-2026-06-01,20260529,기타,,대규모기업집단현황공시[연1회공시및1/4분기용(개별회사)],진에어,20260529001916,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260529001916
-2026-06-01,20260529,기타,,기업지배구조보고서공시,진에어,20260529801913,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260529801913
 2026-08-24,20260821,합병·분할,Y,주요사항보고서(회사합병결정),진에어,20260821000552,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260821000552
 2026-08-24,20260821,소송·제재,Y,매매거래정지및정지해제(중요내용공시),유가증권시장본부,20260821800671,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260821800671
 2026-08-24,20260821,기타,,주주총회소집결의,진에어,20260821800760,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260821800760
@@ -83,3 +81,20 @@ date,rcept_dt,category,major,report_nm,flr_nm,rcept_no,viewer_url
 2026-11-10,20261110,보도,,"[주식마감] 국제유가 급락에 '항공주' 급등세... 대한항공, 진에어, 예선...",ggilbo.com,,https://www.ggilbo.com/news/articleView.html?idxno=1192329
 2026-11-10,20261110,보도,,대한항공우·진에어 등 13개 상한가…상승 종목 속출,kjdaily.com,,http://www.kjdaily.com/article.php?aid=1794311477691869276
 2026-11-10,20261110,보도,,[상한가 종목] NHN-진에어 이어 삼익제약 등 마감,econonews.co.kr,,http://www.econonews.co.kr/news/articleView.html?idxno=446987
+2026-12-14,20261214,합병·분할,Y,[기재정정]증권신고서(합병),진에어,20261214000480,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000480
+2026-12-14,20261211,보도,,['흑'과'백'⑬] 진에어 vs 트리니티…LCC 재편 속 주도권 경쟁,shinailbo.co.kr,,https://www.shinailbo.co.kr/news/articleView.html?idxno=5093345
+2026-12-14,20261211,보도,,"통합앞둔 에어부산·진에어, 김해공항 합산 점유율 42%",newsis.com,,https://n.news.naver.com/mnews/article/003/0014377513?sid=102
+2026-12-14,20261211,보도,,"조원태, 진에어 '장거리'에 셀프 비판…소형기 중심 재편 불가피",bloter.net,,https://n.news.naver.com/mnews/article/293/0000094634?sid=101
+2026-12-14,20261211,보도,,[에어 라이브] 트리니티ㆍ에어프레미아ㆍ이스타항공ㆍ진에어ㆍ필리핀항...,dnews.co.kr,,https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612111638127250987
+2026-12-14,20261212,보도,,"[흑과백⑬-흑] 진에어, 3사 통합 '규모의 경제'…인천·부산 듀얼 허브 ...",shinailbo.co.kr,,https://www.shinailbo.co.kr/news/articleView.html?idxno=5093935
+2026-12-14,20261213,보도,,LCC 승객 역대 최대…내년 ‘통합 진에어·아시아나 공백’ 재편 앞두고...,biz.heraldcorp.com,,https://n.news.naver.com/mnews/article/016/0002736210?sid=101
+2026-12-14,20261214,보도,,"정치 휘둘린 조원태의 부산행, 진에어 직원들 '부글부글'",dealsite.co.kr,,https://dealsite.co.kr/articles/174428
+2026-12-14,20261214,보도,,항공·LCC 관련주 일제히 상승…제주항공 10%↑ 진에어·대한항공도 강...,cbci.co.kr,,https://www.cbci.co.kr/news/articleView.html?idxno=635939
+2026-12-14,20261214,보도,,고환율·고유가 족쇄 풀리나…대한항공·진에어 주가 들썩,pinpointnews.co.kr,,https://www.pinpointnews.co.kr/news/articleView.html?idxno=513708
+2026-12-14,20261214,보도,,국제유가 급락에 항공주 날았다…제주항공·진에어 10%대 급등[종목NOW],fnnews.com,,https://n.news.naver.com/mnews/article/014/0005618627?sid=101
+2026-12-14,20261214,보도,,"[글로벌 시선] 진에어 8000피트 충돌, 세계가 옮긴 '다툼 탓 항로 이탈'...",the-today.com,,https://www.the-today.com/news/articleView.html?idxno=95059
+2026-12-14,20261214,보도,,"[특징주] 진에어, 제주항공 등 LCC 매수세 확산에 강세...여객 비중 94% ...",widedaily.com,,https://www.widedaily.com/news/articleView.html?idxno=306301
+2026-12-14,20261214,보도,,[컨슈머리포트] 저가항공 만족도 에어부산 1위·진에어 2위…제주항공·...,cfnews.kr,,https://www.cfnews.kr/news/article.html?no=114255
+2026-12-14,20261214,보도,,"[더벨][비상하는 통합 대한항공] '부산 이전' 진에어, 김해 국제선 키운...",thebell.co.kr,,https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612101043025360102448
+2026-12-14,20261214,보도,,"여야, 지방공항 국제선 확충 논의…통합 진에어 김해 증편 검토",sateconomy.co.kr,,https://sateconomy.co.kr/news/view/1065588548609946
+2026-12-14,20261214,보도,,"진에어·에어부산, 유가 급락에 동반 강세…연료비 부담 완화 기대",cbci.co.kr,,https://www.cbci.co.kr/news/articleView.html?idxno=636082

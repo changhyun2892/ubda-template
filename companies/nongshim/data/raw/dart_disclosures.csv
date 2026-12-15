@@ -294,3 +294,5 @@ rcept_no,rcept_dt,report_nm,flr_nm,rm,category,viewer_url
 20261203000030,20261203,[기재정정]주요사항보고서(자기주식처분결정),농심,,자기주식,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000030
 20261203000075,20261203,[기재정정]자기주식처분결과보고서,농심,,자기주식,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000075
 20261210000156,20261210,임원ㆍ주요주주특정증권등소유상황보고서,김보규,,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000156
+20261215800106,20261215,주주명부폐쇄기간또는기준일설정,농심,유,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800106
+20261215800282,20261215,기타경영사항(자율공시) (배당기준일 변경 안내),농심,유,배당,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800282
