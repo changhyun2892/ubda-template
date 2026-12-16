@@ -361,3 +361,6 @@ rcept_no,rcept_dt,report_nm,flr_nm,rm,category,viewer_url
 20261211801214,20261211,금전대여결정,코스맥스,유,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211801214
 20261211801239,20261211,타법인주식및출자증권취득결정,코스맥스,유,지분·출자,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211801239
 20261211801366,20261211,유상증자결정(종속회사의주요경영사항),코스맥스,유,증자·사채,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211801366
+20261216801384,20261216,기타경영사항(자율공시),코스맥스,유,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801384
+20261216801395,20261216,주주명부폐쇄기간또는기준일설정,코스맥스,유,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801395
+20261216801400,20261216,기업가치제고계획예고(안내공시),코스맥스,유,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801400
