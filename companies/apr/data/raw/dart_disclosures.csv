@@ -216,3 +216,8 @@ rcept_no,rcept_dt,report_nm,flr_nm,rm,category,viewer_url
 20261126000734,20261126,주요사항보고서(타법인주식및출자증권양수결정),에이피알,,지분·출자,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000734
 20261126800541,20261126,타법인주식및출자증권취득결정,에이피알,유,지분·출자,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126800541
 20261203000458,20261203,주식등의대량보유상황보고서(약식),BlackRockFundAdvisors,,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000458
+20261215000234,20261215,[기재정정]주요사항보고서(회사합병결정),에이피알,,합병·분할,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000234
+20261215000266,20261215,[기재정정]주요사항보고서(타법인주식및출자증권양수결정),에이피알,,지분·출자,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000266
+20261215801076,20261215,[기재정정]회사합병결정(종속회사의주요경영사항),에이피알,유,합병·분할,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801076
+20261215801177,20261215,단기차입금증가결정,에이피알,유,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801177
+20261215801358,20261215,주주명부폐쇄기간또는기준일설정,에이피알,유,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801358
