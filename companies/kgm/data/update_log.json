@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-16 12:10 KST",
+    "checked_at": "2026-12-17 03:22 KST",
     "corp_code": "00138242",
     "reports_total": 16,
     "new_reports": [],
@@ -15,16 +15,16 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-16 12:10 KST",
-    "rows": 965,
-    "last_date": "2026-12-16",
-    "last_close": 2080,
+    "checked_at": "2026-12-17 03:22 KST",
+    "rows": 964,
+    "last_date": "2026-12-15",
+    "last_close": 2145,
     "source": "Yahoo Finance 003620.KS 일봉 (분할 반영 종가)",
     "index": "^KS11"
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-12-16 12:10 KST",
+    "checked_at": "2026-12-17 03:22 KST",
     "spike_days": 31,
     "with_major_disclosure": 11,
     "news_total": 154,
@@ -34,7 +34,7 @@
   },
   "search": {
     "status": "성공",
-    "checked_at": "2026-12-16 12:10 KST",
+    "checked_at": "2026-12-17 03:22 KST",
     "rows": 624,
     "groups": [
       "KG모빌리티",
@@ -46,8 +46,8 @@
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-12-16 12:10 KST",
-    "new": 3,
+    "checked_at": "2026-12-17 03:22 KST",
+    "new": 0,
     "total": 154,
     "first": "2026-10-20 11:42",
     "pages": 10,
@@ -55,22 +55,22 @@
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-12-16 12:10 KST",
+    "checked_at": "2026-12-17 03:22 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-12-16 12:10 KST",
-    "rows": 917,
-    "as_of": "2026-12-16",
+    "checked_at": "2026-12-17 03:22 KST",
+    "rows": 916,
+    "as_of": "2026-12-15",
     "per": null,
-    "pbr": 0.299
+    "pbr": 0.308
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-12-16 12:10 KST",
+    "checked_at": "2026-12-17 03:22 KST",
     "matched": 56,
     "total": 56,
     "message": ""
