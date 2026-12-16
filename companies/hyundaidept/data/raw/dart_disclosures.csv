@@ -427,3 +427,5 @@ rcept_no,rcept_dt,report_nm,flr_nm,rm,category,viewer_url
 20261215000480,20261215,주식등의대량보유상황보고서(일반),현대지에프홀딩스,,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000480
 20261215000483,20261215,임원ㆍ주요주주특정증권등소유상황보고서,현대지에프홀딩스,,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000483
 20261215801764,20261215,최대주주등소유주식변동신고서,현대백화점,유,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801764
+20261216800794,20261216,주주명부폐쇄기간또는기준일설정,현대백화점,유,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800794
+20261216800895,20261216,기타경영사항(자율공시) (배당기준일 관련 안내),현대백화점,유,배당,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800895
