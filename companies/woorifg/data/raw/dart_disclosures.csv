@@ -667,3 +667,5 @@ rcept_no,rcept_dt,report_nm,flr_nm,rm,category,viewer_url
 20261209000343,20261209,일괄신고추가서류,우리금융지주,,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000343
 20261209000354,20261209,투자설명서(일괄신고),우리금융지주,,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000354
 20261210000353,20261210,증권발행실적보고서,우리금융지주,,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000353
+20261215801298,20261215,주주명부폐쇄기간또는기준일설정,우리금융지주,유,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801298
+20261215801321,20261215,기타경영사항(자율공시) (배당기준일 변경 안내),우리금융지주,유,배당,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801321

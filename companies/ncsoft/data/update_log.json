@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-15 13:03 KST",
+    "checked_at": "2026-12-16 12:10 KST",
     "corp_code": "00261443",
     "reports_total": 18,
     "new_reports": [],
@@ -15,16 +15,16 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-15 13:03 KST",
-    "rows": 964,
-    "last_date": "2026-12-15",
-    "last_close": 190200,
+    "checked_at": "2026-12-16 12:11 KST",
+    "rows": 965,
+    "last_date": "2026-12-16",
+    "last_close": 179000,
     "source": "Yahoo Finance 036570.KS 일봉 (분할 반영 종가)",
     "index": "^KS11"
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-12-15 13:04 KST",
+    "checked_at": "2026-12-16 12:11 KST",
     "spike_days": 38,
     "with_major_disclosure": 6,
     "news_total": 41,
@@ -34,7 +34,7 @@
   },
   "search": {
     "status": "성공",
-    "checked_at": "2026-12-15 13:03 KST",
+    "checked_at": "2026-12-16 12:11 KST",
     "rows": 624,
     "groups": [
       "엔씨소프트",
@@ -46,7 +46,7 @@
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-12-15 13:03 KST",
+    "checked_at": "2026-12-16 12:11 KST",
     "new": 0,
     "total": 41,
     "first": "2026-08-06 12:16",
@@ -55,22 +55,22 @@
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-12-15 13:03 KST",
+    "checked_at": "2026-12-16 12:11 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-12-15 13:04 KST",
-    "rows": 911,
-    "as_of": "2026-12-15",
-    "per": 12.91,
-    "pbr": 1.083
+    "checked_at": "2026-12-16 12:11 KST",
+    "rows": 912,
+    "as_of": "2026-12-16",
+    "per": 12.15,
+    "pbr": 1.019
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-12-15 13:03 KST",
+    "checked_at": "2026-12-16 12:11 KST",
     "matched": 51,
     "total": 51,
     "message": ""
