@@ -278,3 +278,6 @@ rcept_no,rcept_dt,report_nm,flr_nm,rm,category,viewer_url
 20261202000396,20261202,임원ㆍ주요주주특정증권등소유상황보고서,국민연금공단,,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000396
 20261204800319,20261204,[기재정정]단일판매ㆍ공급계약체결,NC,유,공급계약,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800319
 20261209000011,20261209,임원ㆍ주요주주특정증권등소유상황보고서,국민연금공단,,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000011
+20261217800540,20261217,타법인주식및출자증권취득결정,NC,유,지분·출자,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800540
+20261217800566,20261217,유상증자결정(종속회사의주요경영사항),NC,유,증자·사채,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800566
+20261217800574,20261217,타법인주식및출자증권취득결정(종속회사의주요경영사항),NC,유,지분·출자,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800574

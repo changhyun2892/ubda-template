@@ -20,20 +20,6 @@ date,rcept_dt,category,major,report_nm,flr_nm,rcept_no,viewer_url
 2025-08-07,20250807,실적,Y,영업(잠정)실적(공정공시),카카오,20250807800006,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250807800006
 2025-08-07,20250807,기타,,기업설명회(IR)개최(안내공시),카카오,20250807800524,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250807800524
 2025-08-07,20250807,소송·제재,Y,풍문또는보도에대한해명,카카오,20250807800575,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250807800575
-2026-05-11,20260508,기타,,임원ㆍ주요주주특정증권등소유상황보고서,김대년,20260508000608,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260508000608
-2026-05-11,20260508,기타,,임원ㆍ주요주주특정증권등소유상황보고서,김준호,20260508000635,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260508000635
-2026-05-11,20260508,기타,,임원ㆍ주요주주특정증권등소유상황보고서,김춘호,20260508000665,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260508000665
-2026-05-11,20260508,기타,,임원ㆍ주요주주특정증권등소유상황보고서,노병석,20260508000687,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260508000687
-2026-05-11,20260508,기타,,임원ㆍ주요주주특정증권등소유상황보고서,서은희,20260508000706,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260508000706
-2026-05-11,20260508,기타,,임원ㆍ주요주주특정증권등소유상황보고서,윤종현,20260508000719,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260508000719
-2026-05-11,20260508,기타,,임원ㆍ주요주주특정증권등소유상황보고서,이재승,20260508000735,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260508000735
-2026-05-11,20260508,기타,,임원ㆍ주요주주특정증권등소유상황보고서,장영신,20260508000748,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260508000748
-2026-05-11,20260508,기타,,임원ㆍ주요주주특정증권등소유상황보고서,장정환,20260508000767,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260508000767
-2026-05-11,20260508,기타,,임원ㆍ주요주주특정증권등소유상황보고서,정혜윤,20260508000785,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260508000785
-2026-05-11,20260508,기타,,임원ㆍ주요주주특정증권등소유상황보고서,조수란,20260508000800,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260508000800
-2026-05-11,20260508,기타,,임원ㆍ주요주주특정증권등소유상황보고서,주성범,20260508000817,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260508000817
-2026-05-11,20260508,기타,,임원ㆍ주요주주특정증권등소유상황보고서,최동진,20260508000845,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260508000845
-2026-05-11,20260508,기타,,임원ㆍ주요주주특정증권등소유상황보고서,현동수,20260508000879,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260508000879
 2026-07-02,20260701,기타,,주식등의대량보유상황보고서(약식),국민연금공단,20260701000328,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260701000328
 2026-07-16,20260716,기타,,결산실적공시예고(안내공시),카카오,20260716800211,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260716800211
 2026-07-16,20260716,기타,,기업설명회(IR)개최(안내공시),카카오,20260716800213,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260716800213
@@ -57,3 +43,594 @@ date,rcept_dt,category,major,report_nm,flr_nm,rcept_no,viewer_url
 2026-11-05,20261105,실적,Y,연결재무제표기준영업(잠정)실적(공정공시),카카오,20261105800007,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261105800007
 2026-11-05,20261105,실적,Y,영업(잠정)실적(공정공시),카카오,20261105800008,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261105800008
 2026-11-05,20261105,자기주식,Y,주식소각결정,카카오,20261105800084,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261105800084
+2026-12-16,20261216,기타,,주주명부폐쇄기간또는기준일설정,카카오,20261216800180,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800180
+2026-12-16,20261215,보도,,카카오페이 14일 10.35% 상승…종가 3만7850원,vegannews.co.kr,,https://www.vegannews.co.kr/news/article.html?no=422433
+2026-12-16,20261215,보도,,"카카오페이, 커피 결제 7175만잔…'나의 페이리포트' 공개",bizwnews.com,,http://www.bizwnews.com/news/articleView.html?idxno=155130
+2026-12-16,20261215,보도,,"'SKT·KT·카카오' 주도, 모두의 AI 오늘 출시…나에게 맞는 AI는",nocutnews.co.kr,,https://n.news.naver.com/mnews/article/079/0004220146?sid=105
+2026-12-16,20261215,보도,,온 국민 비서 '모두의 AI'가 온다…SKT·KT·카카오 '3색 대결',jasm.co.kr,,https://www.jasm.co.kr/news/view/328230/?sc=Naver
+2026-12-16,20261215,보도,,"모두의 AI 시대 열렸는데 법은 제자리…네이버·카카오 ""포괄적 동의 허...",newsis.com,,https://n.news.naver.com/mnews/article/003/0014383051?sid=105
+2026-12-16,20261215,보도,,"모두의 AI 오늘 오전 10시 출격…SKT·KT·카카오, 국민 일상 바꿀 3가지...",cbci.co.kr,,https://www.cbci.co.kr/news/articleView.html?idxno=636222
+2026-12-16,20261215,보도,,"[단독] 카카오, 가이드라인 건너뛰고 ‘카모 ADR’ 반대… 1.5조 국제중...",biz.chosun.com,,https://n.news.naver.com/mnews/article/366/0001211619?sid=101
+2026-12-16,20261215,보도,,"정부, '모두의 AI' 15일 출범···SKT·KT·카카오 3종 서비스 개시",globale.co.kr,,https://www.globale.co.kr/news/articleView.html?idxno=42253
+2026-12-16,20261215,보도,,"놓치기 쉬운 혜택, AI가 '선톡'으로 알려준다...카카오 컨소시엄, '톡톡...",insight.co.kr,,https://www.insight.co.kr/news/586130
+2026-12-16,20261215,보도,,오늘 '모두의 AI' 첫 선…SKT·KT·카카오 맞대결,biz.sbs.co.kr,,https://n.news.naver.com/mnews/article/374/0000549348?sid=101
+2026-12-16,20261215,보도,,"구글·애플에 내준 결제 주도권…넷마블, 카카오 손잡고 되찾나",dealsite.co.kr,,https://dealsite.co.kr/articles/174468
+2026-12-16,20261215,보도,,카카오뱅크 AI 이모지 퀴즈 정답(12월15일)…오후 12시 정답 확인,gametoc.co.kr,,https://www.gametoc.co.kr/news/articleView.html?idxno=114033
+2026-12-16,20261215,보도,,"카카오뱅크 AI 이모지·OX 퀴즈, 12월 15일 정답은?",ajunews.com,,https://www.ajunews.com/view/20261215075718677
+2026-12-16,20261215,보도,,"카카오뱅크, '에코실험실, 에코임팩트' 결과공유회 개최 外",rcast.co.kr,,https://www.rcast.co.kr/news/articleView.html?idxno=32322
+2026-12-16,20261215,보도,,"삼성전자 '삼성 헬스', 의료 마이데이터 특수전문기관 지정…카카오헬...",k-health.com,,https://www.k-health.com/news/articleView.html?idxno=102868
+2026-12-16,20261215,보도,,"카카오벤처스·베이스벤처스, 국제물류 AI 스타트업 '올리브랩스'에 시...",view.asiae.co.kr,,https://n.news.naver.com/mnews/article/277/0005856295?sid=101
+2026-12-16,20261215,보도,,"카카오, 구글과 협력 AI 글래스에 카카오톡 탑재…음성 답장·통화 지원",epnc.co.kr,,https://www.epnc.co.kr/news/articleView.html?idxno=411188
+2026-12-16,20261215,보도,,"올리브랩스, 국제물류 실무자의 판단까지 AI로 구현…카카오벤처스·베...",venturesquare.net,,https://www.venturesquare.net/1137142/
+2026-12-16,20261215,보도,,"라인게임즈, 카카오게임즈에 270억원 규모 유상증자…PC·콘솔 사업 협력...",pinpointnews.co.kr,,https://www.pinpointnews.co.kr/news/articleView.html?idxno=514117
+2026-12-16,20261215,보도,,'모두의 AI' 오늘 정식 출시…SKT '에이닷올'·KT '이음큐브'·카카오 '톡...,cstimes.com,,https://www.cstimes.com/news/articleView.html?idxno=731946
+2026-12-16,20261215,보도,,"라인게임즈, 카카오게임즈 대상 269억원 유상증자 결정",financialpost.co.kr,,https://www.financialpost.co.kr/news/articleView.html?idxno=306806
+2026-12-16,20261215,보도,,"도로위 돌발상황 인과관계 꿰뚫는 VLM 추론력 입증…카카오모빌리티, '...",thefairnews.co.kr,,https://www.thefairnews.co.kr/news/articleView.html?idxno=97648
+2026-12-16,20261215,보도,,카카오뱅크 AI 이모지 퀴즈 정답 (12월 15일),wikitree.co.kr,,https://www.wikitree.co.kr/articles/1183277
+2026-12-16,20261215,보도,,"카카오모빌리티, '뉴립스 2026' 연계 자율주행 AI 챌린지 우승",worktoday.co.kr,,http://www.worktoday.co.kr/news/articleView.html?idxno=93782
+2026-12-16,20261215,보도,,"[더벨]카카오게임즈, 라인게임즈 지분 40%…합병설 이후 첫 출자",thebell.co.kr,,https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612141655152040103584
+2026-12-16,20261215,보도,,"카카오모빌리티, 엔비디아 자율주행 AI 챌린지 우승",edaily.co.kr,,https://n.news.naver.com/mnews/article/018/0006425422?sid=105
+2026-12-16,20261215,보도,,"카카오모빌리티, 엔비디아 주최 자율주행 AI 대회 1위",fnnews.com,,https://n.news.naver.com/mnews/article/014/0005619224?sid=105
+2026-12-16,20261215,보도,,12월 카카오페이지 웹툰 추천 신작 4종 공개,bntnews.co.kr,,https://www.bntnews.co.kr/article/view/bnt202612150119
+2026-12-16,20261215,보도,,"카카오페이손보 ""건강보험 가입자 178% 증가…분석 서비스 호응""",ajunews.com,,https://www.ajunews.com/view/20261215090230923
+2026-12-16,20261215,보도,,"물류 AI 스타트업 올리브랩스, 카카오벤처스·베이스벤처스서 시드 투자...",etnews.com,,https://n.news.naver.com/mnews/article/030/0003496920?sid=101
+2026-12-16,20261215,보도,,"'국제물류 AI 개발' 올리브랩스, 카카오벤처스서 시드 투자 유치",hankyung.com,,https://n.news.naver.com/mnews/article/015/0005365756?sid=101
+2026-12-16,20261215,보도,,"카카오모빌리티, '뉴립스 2026' 자율주행 AI 챌린지 1위…데이터 파이프...",pinpointnews.co.kr,,https://www.pinpointnews.co.kr/news/articleView.html?idxno=514148
+2026-12-16,20261215,보도,,"카카오뱅크, 대한민국 착한 기부대상 행안부장관 표창",finomy.com,,http://www.finomy.com/news/articleView.html?idxno=269939
+2026-12-16,20261215,보도,,"카카오페이손보, 건강보험 개정 후 가입자 178% 증가",etnews.com,,https://n.news.naver.com/mnews/article/030/0003496924?sid=101
+2026-12-16,20261215,보도,,"카카오모빌리티, 자율주행 학습 효율 높였다..뉴립스 2026 자율주행 AI 챌...",kpenews.com,,https://kpenews.com/View.aspx?No=4358460
+2026-12-16,20261215,보도,,[카카오] 스타트업 9개사 공동 기술 실증·AI 결제 표준 구축 참여…링...,webeconomy.co.kr,,https://www.webeconomy.co.kr/news/articleView.html?idxno=2399855
+2026-12-16,20261215,보도,,"4년간 누적 350억원 기부로 일상속 나눔 문화 확산…카카오뱅크, '대한민...",thefairnews.co.kr,,https://www.thefairnews.co.kr/news/articleView.html?idxno=97661
+2026-12-16,20261215,보도,,"라인게임즈, 카카오게임즈서 270억 조달...PC·콘솔 신작 협력",ftoday.co.kr,,http://www.ftoday.co.kr/news/articleView.html?idxno=372036
+2026-12-16,20261215,보도,,디지털 결제 판 커진다…상승랠리 탄 카카오페이 이어 NICE인프라·케이...,pinpointnews.co.kr,,https://www.pinpointnews.co.kr/news/articleView.html?idxno=514152
+2026-12-16,20261215,보도,,"카카오게임즈 '패스 오브 엑자일 2', 동접 100만명 육박",ftoday.co.kr,,http://www.ftoday.co.kr/news/articleView.html?idxno=372040
+2026-12-16,20261215,보도,,"카카오페이손해보험 건강보험, 개정 후 가입자 178% 증가",financialpost.co.kr,,https://www.financialpost.co.kr/news/articleView.html?idxno=306822
+2026-12-16,20261215,보도,,"카카오뱅크, '제6회 대한민국 착한 기부대상' 행정안전부장관 표창",financialpost.co.kr,,https://www.financialpost.co.kr/news/articleView.html?idxno=306825
+2026-12-16,20261215,보도,,"카카오페이손보, 건강보험 개정 후 가입자 178% 늘었다",fins.co.kr,,http://www.fins.co.kr/news/articleView.html?idxno=110965
+2026-12-16,20261215,보도,,"매드업, 2026 카카오 파트너스 커넥트에서 '파트너 오브 더 이어' 수상",beyondpost.co.kr,,http://www.beyondpost.co.kr/view.php?ud=20261215092411953737600e7ec7_30
+2026-12-16,20261215,보도,,"매드업, 2026 카카오 파트너스 커넥트 ‘파트너 오브 더 이어’ 수상",etoday.co.kr,,https://www.etoday.co.kr/news/view/2660904
+2026-12-16,20261215,보도,,"카카오뱅크, 착한 기부대상 행정안전부장관 표창…사회공헌 성과 인정",viva100.com,,https://www.viva100.com/article/20261215500239
+2026-12-16,20261215,보도,,"카카오페이손보, 건강보험 가입자 178%↑…디지털 보장 분석 강화",megaeconomy.co.kr,,https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065572839953597
+2026-12-16,20261215,보도,,"올리브랩스, 카카오벤처스·베이스벤처스 시드 투자 유치",hansbiz.co.kr,,http://www.hansbiz.co.kr/news/articleView.html?idxno=894082
+2026-12-16,20261215,보도,,"카카오뱅크, '대한민국 착한 기부대상' 행안부장관 표창 수상",srtimes.kr,,http://www.srtimes.kr/news/articleView.html?idxno=220357
+2026-12-16,20261215,보도,,"카카오뱅크, 4년간 누적 350억 기부…‘착한 기부대상’ 장관 표창",dt.co.kr,,https://n.news.naver.com/mnews/article/029/0003064512?sid=101
+2026-12-16,20261215,보도,,"카카오뱅크, 4년간 350억원 기부…'착한 기부대상' 행안부장관 표창",lcnews.co.kr,,https://www.lcnews.co.kr/news/articleView.html?idxno=213079
+2026-12-16,20261215,보도,,"카카오뱅크, '대한민국 착한 기부대상' 행안부 장관 표창",ajunews.com,,https://www.ajunews.com/view/20261215093703089
+2026-12-16,20261215,보도,,"카카오모빌리티, 뉴립스 연계 자율주행 AI 챌린지 우승",fetv.co.kr,,https://www.fetv.co.kr/news/articleView.html?idxno=315356
+2026-12-16,20261215,보도,,"카카오페이손보, 카톡으로 건강 유형 공유…보험진단서비스 3만5000명 돌...",news1.kr,,https://n.news.naver.com/mnews/article/421/0009345209?sid=101
+2026-12-16,20261215,보도,,"카카오페이손보, 건강보험 개정 후 가입자 178% 증가..보장 진단 서비스...",kpenews.com,,https://kpenews.com/View.aspx?No=4358548
+2026-12-16,20261215,보도,,"카카오뱅크, 4년간 350억원 기부 공로 행안부 장관 표창",press9.kr,,https://www.press9.kr/news/articleView.html?idxno=90129
+2026-12-16,20261215,보도,,"카카오모빌리티, 엔비디아 자율주행 AI 대회 정상...""독자 E2E 기술 고도...",paxetv.com,,http://www.paxetv.com/news/articleView.html?idxno=289456
+2026-12-16,20261215,보도,,"카카오엔터프라이즈, AI 시대 기업 GPU 도입 전략 제시",edaily.co.kr,,https://n.news.naver.com/mnews/article/018/0006425481?sid=105
+2026-12-16,20261215,보도,,"카카오페이손보, 건강보험 개정 후 가입자 수 178% 증가",srtimes.kr,,http://www.srtimes.kr/news/articleView.html?idxno=220364
+2026-12-16,20261215,보도,,"카카오모빌리티, 엔비디아 주최 자율주행 AI 대회서 우승",yna.co.kr,,https://n.news.naver.com/mnews/article/001/0016499275?sid=101
+2026-12-16,20261215,보도,,"카카오게임즈, 라인게임즈에 269억 투자",insight.co.kr,,https://www.insight.co.kr/news/586167
+2026-12-16,20261215,보도,,"탑을 부수는 천마부터 던전 농사꾼까지…카카오페이지, 12월 신작 웹툰 ...",worktoday.co.kr,,http://www.worktoday.co.kr/news/articleView.html?idxno=93793
+2026-12-16,20261215,보도,,"카카오엔터, 12월 신작 웹툰 4종 공개…일간 랭킹 1·2위 석권",sportsworldi.com,,https://m.entertain.naver.com/article/396/0000763761
+2026-12-16,20261215,보도,,"카카오뱅크, ‘착한기부대상’서 행안부 장관표창…누적 350억 기부",inthenews.co.kr,,https://www.inthenews.co.kr/news/article.html?no=95928
+2026-12-16,20261215,보도,,"카카오모빌리티, 엔비디아 주최 자율주행 AI 대회서 우승",biz.chosun.com,,https://n.news.naver.com/mnews/article/366/0001211685?sid=105
+2026-12-16,20261215,보도,,"카카오뱅크, '대한민국 착한 기부대상' 행안부 장관 표창",hansbiz.co.kr,,http://www.hansbiz.co.kr/news/articleView.html?idxno=894065
+2026-12-16,20261215,보도,,"카카오페이손보, 건강보험 가입자 178% 증가…보험 진단 서비스 확대",popcornnews.net,,http://www.popcornnews.net/news/articleView.html?idxno=144167
+2026-12-16,20261215,보도,,토종 AI 정식 개시…SKT·KT·카카오 3사 ‘실행형 에이전트’ 격돌,metroseoul.co.kr,,https://www.metroseoul.co.kr/article/20261215500118
+2026-12-16,20261215,보도,,"카카오페이손보, 건강보험 가입자 178% 증가...보장 진단 수요 확대",asiaa.co.kr,,https://www.asiaa.co.kr/news/articleView.html?idxno=276013
+2026-12-16,20261215,보도,,'12월 15일' 카카오페이 퀴즈타임 정답은?,wikitree.co.kr,,https://www.wikitree.co.kr/articles/1183313
+2026-12-16,20261215,보도,,"카카오엔터프라이즈, AI 에이전트 시대 GPU 도입 및 운영 전략 제시",worktoday.co.kr,,http://www.worktoday.co.kr/news/articleView.html?idxno=93801
+2026-12-16,20261215,보도,,SK텔레콤·카카오·KT '모두의 AI' 출격…전화·카톡·TV로 만나는 국민...,e-science.co.kr,,https://www.e-science.co.kr/news/articleView.html?idxno=142269
+2026-12-16,20261215,보도,,"라인게임즈, 카카오게임즈 대상 제3자배정 유상증자 결정",cnbnews.com,,https://www.cnbnews.com/news/articleView.html?idxno=1028285
+2026-12-16,20261215,보도,,[IT라운지] '카카오 비즈 페어' 폐막·'네이버 블로그' 결산·'AXYZ 서밋'...,newsworks.co.kr,,https://www.newsworks.co.kr/news/articleView.html?idxno=906724
+2026-12-16,20261215,보도,,대국민 AI 서비스 '모두아이' 정식 출시...SKT·KT·카카오 3종 제공,wolyo.co.kr,,https://www.wolyo.co.kr/news/articleView.html?idxno=322148
+2026-12-16,20261215,보도,,"AI 시대 소상공인·스몰 브랜드 성장 해법 모색…카카오, '카카오비즈니...",thefairnews.co.kr,,https://www.thefairnews.co.kr/news/articleView.html?idxno=97680
+2026-12-16,20261215,보도,,"라인게임즈, 카카오게임즈 대상 제3자 유상증자…270억 확보",news.bizwatch.co.kr,,https://n.news.naver.com/mnews/article/648/0000053529?sid=105
+2026-12-16,20261215,보도,,"카카오페이손해보험, 건강보험 가입자 2.8배로 늘어…보장 분석 서비스...",socialvalue.kr,,https://www.socialvalue.kr/news/view/1065576000843284
+2026-12-16,20261215,보도,,"카카오페이손보, 건강보험 가입자 178% 늘어…보장 분석 서비스 확대",viva100.com,,https://www.viva100.com/article/20261215500403
+2026-12-16,20261215,보도,,"카카오모빌리티, 세계 최고 권위 AI 학회 '뉴립스' 자율주행 챌린지 1위",financialpost.co.kr,,https://www.financialpost.co.kr/news/articleView.html?idxno=306853
+2026-12-16,20261215,보도,,"카카오모빌리티, 글로벌 자율주행 AI 경진대회 우승... 비전언어 모델 ...",meconomynews.com,,https://www.meconomynews.com/news/articleView.html?idxno=204895
+2026-12-16,20261215,보도,,"카카오, 첫 '카카오비즈니스 페어' 개최…사업자 4000여명 참여",digitaltoday.co.kr,,https://www.digitaltoday.co.kr/news/articleView.html?idxno=722559
+2026-12-16,20261215,보도,,"카카오, 첫 비즈니스 페어 개최…소상공인 AI 사업 전략 공유",fnnews.com,,https://n.news.naver.com/mnews/article/014/0005619329?sid=105
+2026-12-16,20261215,보도,,[산업 브리핑] 카카오·팀네이버·하이브·한화비전,niceeconomy.co.kr,,https://www.niceeconomy.co.kr/news/articleView.html?idxno=92329
+2026-12-16,20261215,보도,,카카오 부스에 선 방문객…'모두를 위한 AI' 출시 행사,gukjenews.com,,https://www.gukjenews.com/news/articleView.html?idxno=3782305
+2026-12-16,20261215,보도,,"생활 속 AI 경쟁 본격화⋯SKT·KT·카카오, 어떤 강점 갖췄나?",autodaily.co.kr,,https://www.autodaily.co.kr/news/articleView.html?idxno=603023
+2026-12-16,20261215,보도,,"라인게임즈, 카카오게임즈서 270억원 투자 유치…글로벌 공략 맞손",asiatime.co.kr,,https://www.asiatime.co.kr/article/20261215500071
+2026-12-16,20261215,보도,,'모두의 AI' 첫날부터 일부 차질…KT·카카오 서비스 한때 문제,yna.co.kr,,https://n.news.naver.com/mnews/article/001/0016499467?sid=105
+2026-12-16,20261215,보도,,[금융레이더]카카오뱅크/AIA생명/카카오페이손보/하나카드/페이히어/기...,dnews.co.kr,,https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612151000529070309
+2026-12-16,20261215,보도,,"카카오페이손보, 건강보험 개정 후 가입자 178% 증가…보험 진단 서비스...",thepublic.kr,,https://www.thepublic.kr/news/articleView.html?idxno=331504
+2026-12-16,20261215,보도,,"카카오, 카카오톡서 '톡톡박사' 공개…5000만 이용자 기반 AI 생활 서비...",gukjenews.com,,https://www.gukjenews.com/news/articleView.html?idxno=3782315
+2026-12-16,20261215,보도,,"카카오, '카카오비즈니스 페어 2026' 성료",newsdream.kr,,http://www.newsdream.kr/news/articleView.html?idxno=124407
+2026-12-16,20261215,보도,,"매드업, 카카오 파트너스 커넥트서 '파트너 오브 더 이어' 수상",thepublic.kr,,https://www.thepublic.kr/news/articleView.html?idxno=331499
+2026-12-16,20261215,보도,,"""돌발 상황 읽는 AI""… 카카오모빌리티, 세계 자율주행 대회 우승",newswell.co.kr,,http://www.newswell.co.kr/news/articleView.html?idxno=24546
+2026-12-16,20261215,보도,,"액션부터 던전 농사까지…카카오엔터, 12월 신작 웹툰 4종 소개",dailian.co.kr,,https://n.news.naver.com/mnews/article/119/0003166495?sid=105
+2026-12-16,20261215,보도,,"카카오엔터프라이즈, GPU 운영 부담 낮추는 AI인프라 전략 제시",fnnews.com,,https://n.news.naver.com/mnews/article/014/0005619342?sid=105
+2026-12-16,20261215,보도,,"[카드] 카카오뱅크, 착한 기부대상 '행안부장관 표창'",newsprime.co.kr,,http://www.newsprime.co.kr/news/article.html?no=759247
+2026-12-16,20261215,보도,,"카카오뱅크, '착한 기부대상' 행안부장관 표창",enewstoday.co.kr,,http://www.enewstoday.co.kr/news/articleView.html?idxno=2504418
+2026-12-16,20261215,보도,,"카카오엔터 ""하이브리드 GPUaaS, 비용·시간·TCO 절감하는 해결책""",itbiznews.com,,https://www.itbiznews.com/news/articleView.html?idxno=234759
+2026-12-16,20261215,보도,,"모두의 AI, 출시 첫날부터 접속자 몰려…KT 이음큐브·카카오 톡톡박사...",slist.kr,,https://www.slist.kr/news/articleView.html?idxno=789900
+2026-12-16,20261215,보도,,SKT·KT·카카오 전 국민 무료 AI 서비스 15일 출시…KT·카카오 한때 서...,issuenbiz.com,,http://www.issuenbiz.com/news/articleView.html?idxno=82659
+2026-12-16,20261215,보도,,"카카오페이손보, 건강보험 개정 후 가입자 178% 급증",pointdaily.co.kr,,https://www.pointdaily.co.kr/news/articleView.html?idxno=330031
+2026-12-16,20261215,보도,,"말로 묘사한 돌발 상황을 주행 영상에서 찾는 AI, 카카오모빌리티 뉴립...",platum.kr,,https://platum.kr/archives/301114
+2026-12-16,20261215,보도,,[오늘의 은행] 키움예스저축은행·카카오뱅크·신한은행,financialreview.co.kr,,http://www.financialreview.co.kr/news/articleView.html?idxno=47142
+2026-12-16,20261215,보도,,'모두의 AI' 출시 첫날부터 접속량 급증…KT·카카오 한때 서비스 오류,joongangenews.com,,https://www.joongangenews.com/news/articleView.html?idxno=571163
+2026-12-16,20261215,보도,,[산업소식] 카카오 '비즈니스 페어 2026' 개최..파트너 4천여명 참여,4th.kr,,http://www.4th.kr/news/articleView.html?idxno=2124179
+2026-12-16,20261215,보도,,"'모두의 AI' 출시 첫날 한때 오류…KT·카카오 ""접속 몰려""",tjb.co.kr,,https://www.tjb.co.kr/news05/bodo/view/id/107282
+2026-12-16,20261215,보도,,[뉴공 아카이브]AI위원회: 전화·카카오톡으로 쓰는 AI… ‘모두의 AI’...,ddanzi.com,,http://www.ddanzi.com/901764635
+2026-12-16,20261215,보도,,"카카오페이손해보험, 건강보험 개정 후 가입자 178% 증가… 보험 진단 서...",digitalchosun.dizzo.com,,http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/15/2026121580058.html
+2026-12-16,20261215,보도,,"하락장 버틴 카카오, AI 증명 남았다",biz.heraldcorp.com,,https://n.news.naver.com/mnews/article/016/0002737127?sid=101
+2026-12-16,20261215,보도,,"카카오모빌리티, 엔비디아 주최 글로벌 자율주행 AI 챌린지 '종합 우승...",newsdream.kr,,http://www.newsdream.kr/news/articleView.html?idxno=124432
+2026-12-16,20261215,보도,,"카카오모빌리티 뉴립스 자율주행 AI 챌린지 1위, 돌발상황 읽는 VLM 기술...",econovill.com,,https://www.econovill.com/news/articleView.html?idxno=760834
+2026-12-16,20261215,보도,,골라 쓰는 '모두의 AI'…SKT·KT·카카오 차별점은,ntoday.co.kr,,https://www.ntoday.co.kr/news/articleView.html?idxno=131678
+2026-12-16,20261215,보도,,"카카오, 첫 비즈니스 페어 성료…소상공인 등 4000명 참여",news1.kr,,https://n.news.naver.com/mnews/article/421/0009345640?sid=105
+2026-12-16,20261215,보도,,‘모두의 AI’ 첫날부터 일부 차질…KT·카카오 서비스 “한때 지연”,news.kbs.co.kr,,https://n.news.naver.com/mnews/article/056/0012313445?sid=105
+2026-12-16,20261215,보도,,"카카오, AI 시대 소상공인 성장 지원…비즈니스 페어에 4천명 참여",news.tvchosun.com,,https://n.news.naver.com/mnews/article/448/0000657472?sid=101
+2026-12-16,20261215,보도,,"카카오뱅크, '대한민국 착한 기부대상' 행정안전부장관 표창 받아",bizwnews.com,,http://www.bizwnews.com/news/articleView.html?idxno=155224
+2026-12-16,20261215,보도,,"카카오모빌리티, '뉴립스 2026' 자율주행 AI 챌린지서 1위",news1.kr,,https://n.news.naver.com/mnews/article/421/0009345650?sid=105
+2026-12-16,20261215,보도,,3분기 죽 쑨 카카오게임즈...'무설치 챗봇 게임'으로 활로 찾을까,financialpost.co.kr,,https://www.financialpost.co.kr/news/articleView.html?idxno=306866
+2026-12-16,20261215,보도,,"'모두의 AI' 출시 첫날부터 한때 서비스 장애…KT·카카오 ""접속 몰려""",hidomin.com,,https://www.hidomin.com/news/articleView.html?idxno=733861
+2026-12-16,20261215,보도,,"톡톡박사 출시, 별도 앱 설치 없이 쓴다…카카오톡에서 어디까지 가능할...",cbci.co.kr,,https://www.cbci.co.kr/news/articleView.html?idxno=636332
+2026-12-16,20261215,보도,,"카카오게임즈 '우마무스메 프리티 더비', GS25와 한국 서버 첫 단독 대형...",gamechosun.co.kr,,https://www.gamechosun.co.kr/webzine/article/view.php?no=229045
+2026-12-16,20261215,보도,,"카카오페이손보, 개정 건강보험 가입자 178%↑…진단 서비스도 인기",ftoday.co.kr,,http://www.ftoday.co.kr/news/articleView.html?idxno=372072
+2026-12-16,20261215,보도,,"[특징주] 외국인 '루닛·카카오', 기관 '한국타이어앤테크놀로지'...삼성...",newstnt.com,,https://www.newstnt.com/news/articleView.html?idxno=734087
+2026-12-16,20261215,보도,,"카카오모빌리티, 엔비디아 주최 자율주행 AI 챌린지 1위",news.bbsi.co.kr,,https://news.bbsi.co.kr/news/articleView.html?idxno=4124828
+2026-12-16,20261215,보도,,카카오엔터프라이즈 '2026 클라우드&데이터 진흥주간'서 하이브리드 GPU...,gamefocus.co.kr,,https://gamefocus.co.kr/detail.php?number=181290
+2026-12-16,20261215,보도,,"카카오페이손해보험, 건강보험 가입자 178% 증가…진단 서비스 강화",econovill.com,,https://www.econovill.com/news/articleView.html?idxno=760864
+2026-12-16,20261215,보도,,청년들의 실험을 환경문제의 새로운 해법으로...숲과나눔-카카오뱅크 '...,lifein.news,,https://www.lifein.news/news/articleView.html?idxno=20616
+2026-12-16,20261215,보도,,금융소비자보호 평가 카카오페이·토스證 '미흡'…KB·미래에셋·하나證...,newsworks.co.kr,,https://www.newsworks.co.kr/news/articleView.html?idxno=906740
+2026-12-16,20261215,보도,,"카카오뱅크, 고객 참여형 기부문화 확산 공로 인정받아",popcornnews.net,,http://www.popcornnews.net/news/articleView.html?idxno=144195
+2026-12-16,20261215,보도,,증권사 6곳 중 5곳 소비자보호 ‘미흡’… 카카오페이·토스증권 경영진...,biz.chosun.com,,https://n.news.naver.com/mnews/article/366/0001211746?sid=101
+2026-12-16,20261215,보도,,"NH저축은행·카카오페이증권·토스증권, 금감원 소비자보호 평가 '미흡...",newsway.co.kr,,https://www.newsway.co.kr/news/view?ud=2026121510074718992
+2026-12-16,20261215,보도,,"카카오, '비즈니스 페어 2026' 진행…협력사 동반 성장 가속",shinailbo.co.kr,,https://www.shinailbo.co.kr/news/articleView.html?idxno=5095279
+2026-12-16,20261215,보도,,카카오페이·토스증권 ‘소비자 보호 미흡’…조직·점검 체계 허점,hani.co.kr,,https://n.news.naver.com/mnews/article/028/0002836910?sid=101
+2026-12-16,20261215,보도,,카카오페이증권·토스증권 등 소비자보호 '미흡'…경영진 면담,news.einfomax.co.kr,,https://news.einfomax.co.kr/news/articleView.html?idxno=4449646
+2026-12-16,20261215,보도,,윤호영 카카오뱅크 대표 “변화 빠를수록 과감한 도전 중요…소비자 편...,donga.com,,https://n.news.naver.com/mnews/article/020/0003769901?sid=101
+2026-12-16,20261215,보도,,소비자보호 체계 갖췄다는데…농협은행·카카오페이·토스증권 ‘미흡...,joseilbo.com,,https://n.news.naver.com/mnews/article/123/0002396199?sid=101
+2026-12-16,20261215,보도,,"매드업, 2026 카카오 파트너스 커넥트 '파트너 오브 더 이어' 수상",newsprime.co.kr,,http://www.newsprime.co.kr/news/article.html?no=759269
+2026-12-16,20261215,보도,,"카카오페이손보 건강보험, 진단 결과 카톡 공유 기능 출시",newskr.kr,,http://www.newskr.kr/news/articleView.html?idxno=108890
+2026-12-16,20261215,보도,,"금감원 금융소비자보호 평가 ""9곳 부진""…카카오·토스·NH '경영진 면담...",youthdaily.co.kr,,https://www.youthdaily.co.kr/news/article.html?no=231222
+2026-12-16,20261215,보도,,"웹소설·웹툰 누적 조회수 1억 작가 컴백… 카카오엔터, 12월 '신작' 공개",wikitree.co.kr,,https://www.wikitree.co.kr/articles/1183349
+2026-12-16,20261215,보도,,"'모두의 AI' 첫날부터 '삐그덕'…KT·카카오, 한때 이용 차질",jasm.co.kr,,https://www.jasm.co.kr/news/view/328275/?sc=Naver
+2026-12-16,20261215,보도,,"'모두의 AI' 15일 공개..SKT·카카오·KT 참여 ""전화·문자·메신저·TV 등...",kdpress.co.kr,,https://www.kdpress.co.kr/news/articleView.html?idxno=210345
+2026-12-16,20261215,보도,,"[BDN MZ지수] 카카오뱅크, 인터넷은행중 11월 'MZ지수' 1위...일상금융 편...",thebigdata.co.kr,,https://www.thebigdata.co.kr/view.php?ud=202612151121223242d0a8833aad_23
+2026-12-16,20261215,보도,,"김범수 돌아와도 '가시밭길'…TPG에 발목 잡힌 카카오, 인적분할 '좌초...",news.tf.co.kr,,https://n.news.naver.com/mnews/article/629/0000561832?sid=101
+2026-12-16,20261215,보도,,모두의 AI 사용법…카카오톡 톡톡박사·에이닷올 전화번호·KT 이음큐브...,topstarnews.net,,https://www.topstarnews.net/news/articleView.html?idxno=16301268
+2026-12-16,20261215,보도,,"카카오엔터테인먼트, 12월 카카오페이지 신작 웹툰 4종 공개",news.bbsi.co.kr,,https://news.bbsi.co.kr/news/articleView.html?idxno=4124859
+2026-12-16,20261215,보도,,카카오페이증권·토스증권·NH저축은행 소비자보호 '미흡'…경영진 면담,raonnews.com,,https://www.raonnews.com/news/article.html?no=63649
+2026-12-16,20261215,보도,,"[카카오] 카카오엔터프라이즈, GPUaaS 기반 AI 인프라 전략…카카오모빌...",webeconomy.co.kr,,https://www.webeconomy.co.kr/news/articleView.html?idxno=2416147
+2026-12-16,20261215,보도,,"매드업 주가 24% 급등…메타·네이버·카카오 수상, 실적은",topstarnews.net,,https://www.topstarnews.net/news/articleView.html?idxno=16301285
+2026-12-16,20261215,보도,,"카카오게임즈, '드래곤 플라이트 키우기' 퍼블리싱 계약",newscape.co.kr,,http://www.newscape.co.kr/news/articleView.html?idxno=126570
+2026-12-16,20261215,보도,,"액션 판타지부터 로맨스까지…카카오엔터, 웹툰 신작 4종 선봬",sentv.co.kr,,https://www.sentv.co.kr/article/view/sentv202612150208
+2026-12-16,20261215,보도,,"카카오게임즈, 라인게임즈와 '드래곤 플라이드 키우기' 퍼블리싱 계약",daily.hankooki.com,,https://daily.hankooki.com/news/articleView.html?idxno=1435741
+2026-12-16,20261215,보도,,"연말 정주행할 명분 생겼다…카카오엔터, 웹툰 신작 4종 공개",atstar1.com,,https://m.entertain.naver.com/article/415/0000054910
+2026-12-16,20261215,보도,,"[AI 플랫폼戰➁] 토스·카카오는 '모회사 시너지', 키움은 'WM·IB' 주력",insightkorea.co.kr,,https://www.insightkorea.co.kr/news/articleView.html?idxno=261421
+2026-12-16,20261215,보도,,"카카오게임즈, IP 장르 확장…'드래곤 플라이트 키우기' 퍼블리싱 계약",mediapen.com,,https://www.mediapen.com/news/view/1144920
+2026-12-16,20261215,보도,,"[전자·IT 레이더] 삼성SDS·카페24·카카오, AI 확대…클로드 리셀러·혁...",thevaluenews.co.kr,,http://www.thevaluenews.co.kr/news/view.php?idx=204398
+2026-12-16,20261215,보도,,"카카오 '톡톡박사', 모두에게 똑똑할까 써보니",zdnet.co.kr,,https://n.news.naver.com/mnews/article/092/0002449670?sid=105
+2026-12-16,20261215,보도,,[이슈플러스] 전 국민 무료 '모두의 AI' 출격…SKT·KT·카카오 3파전,news.dealsitetv.com,,https://news.dealsitetv.com/articles/180067
+2026-12-16,20261215,보도,,"카카오게임즈, ‘드래곤 플라이트 키우기’ 퍼블리싱 맡는다",sentv.co.kr,,https://www.sentv.co.kr/article/view/sentv202612150215
+2026-12-16,20261215,보도,,"카카오게임즈, '드래곤 플라이트 키우기' 퍼블리싱 계약…내년 글로벌 ...",pinpointnews.co.kr,,https://www.pinpointnews.co.kr/news/articleView.html?idxno=514330
+2026-12-16,20261215,보도,,"""고객보호 얼마나 못했으면""...카카오페이·토스證 '경영진 면담' 수모",nongaek.com,,http://www.nongaek.com/news/articleView.html?idxno=97870
+2026-12-16,20261215,보도,,"카카오게임즈, '드래곤 플라이트 키우기' 퍼블리싱 계약…내년 출시 목...",m-i.kr,,https://www.m-i.kr/news/articleView.html?idxno=2031387
+2026-12-16,20261215,보도,,"카카오뱅크, '대한민국 착한 기부대상' 행안부장관 표창 수상",ezyeconomy.com,,https://www.ezyeconomy.com/news/articleView.html?idxno=242893
+2026-12-16,20261215,보도,,"라인게임즈에 직접 269억…카카오게임즈, PC·콘솔 퍼블리싱 넓힌다",newsway.co.kr,,https://www.newsway.co.kr/news/view?ud=2026121510415987879
+2026-12-16,20261215,보도,,"'카카오 비즈니스 페어 2026' 성료…카카오, 소상공인과 동반 성장 모색",worktoday.co.kr,,http://www.worktoday.co.kr/news/articleView.html?idxno=93842
+2026-12-16,20261215,보도,,카카오 플레이MCP 서버 500개 돌파…AI 에이전트 생태계 확장 채비,etnews.com,,https://n.news.naver.com/mnews/article/030/0003497266?sid=101
+2026-12-16,20261215,보도,,[오늘 뭐했니?] 카카오·카카오스타일·카카오모빌리티,financialreview.co.kr,,http://www.financialreview.co.kr/news/articleView.html?idxno=47156
+2026-12-16,20261215,보도,,"카카오게임즈, '드래곤 플라이트 키우기' 글로벌 퍼블리싱 계약 체결",worktoday.co.kr,,http://www.worktoday.co.kr/news/articleView.html?idxno=93844
+2026-12-16,20261215,보도,,"'아빠식당' 운영사 ㈜호재에프에스, 카카오비즈니스 베스트 어워즈 '풀...",sisunnews.co.kr,,http://www.sisunnews.co.kr/news/articleView.html?idxno=251720
+2026-12-16,20261215,보도,,"카카오게임즈, '드래곤 플라이트 키우기' 퍼블리싱 계약…내년 글로벌 ...",pointe.co.kr,,https://www.pointe.co.kr/news/articleView.html?idxno=89368
+2026-12-16,20261215,보도,,"네이버·카카오 등 5개사, 간접배출 증가율 2년 새 3.5배↑",esgeconomy.com,,https://www.esgeconomy.com/news/articleView.html?idxno=17773
+2026-12-16,20261215,보도,,[더밸류 브리핑] 오늘의 은행 소식...신한은행·카카오뱅크,thevaluenews.co.kr,,http://www.thevaluenews.co.kr/news/view.php?idx=204414
+2026-12-16,20261215,보도,,[더밸류 브리핑] 오늘의 금융계 소식...하나은행·카카오페이손해보험,thevaluenews.co.kr,,http://www.thevaluenews.co.kr/news/view.php?idx=204415
+2026-12-16,20261215,보도,,"카카오, 비즈니스 파트너 4000여명과 성장 전략 공유…AI로 소상공인 지...",thefirstmedia.net,,http://www.thefirstmedia.net/news/articleView.html?idxno=216498
+2026-12-16,20261215,보도,,"[포커스] 카카오 '톡톡박사', 톡 하면 척? 직접 써보니",startuptoday.co.kr,,https://www.startuptoday.co.kr/news/articleView.html?idxno=822023
+2026-12-16,20261215,보도,,"카카오게임즈 '우마무스메', 한국 서버 첫 대형 협업…GS25와 맞손",zdnet.co.kr,,https://n.news.naver.com/mnews/article/092/0002449685?sid=105
+2026-12-16,20261215,보도,,"[단독]카카오페이, 메타 AI 에이전트 '뮤즈'에 결제 연동",etnews.com,,https://n.news.naver.com/mnews/article/030/0003497290?sid=101
+2026-12-16,20261215,보도,,"[오늘의 게임 소식] 카카오게임즈, '드래곤 플라이트 키우기' 퍼블리싱...",fetv.co.kr,,https://www.fetv.co.kr/news/articleView.html?idxno=315420
+2026-12-16,20261215,보도,,"카카오엔터프라이즈, 'GPU는 고객 소유·운영은 클라우드'",finomy.com,,http://www.finomy.com/news/articleView.html?idxno=270017
+2026-12-16,20261215,보도,,[단독] SKT·KT는 PC 웹 비로그인 허용했는데…카카오 '톡톡박사'는 로그...,thebigdata.co.kr,,https://www.thebigdata.co.kr/view.php?ud=2026121516033364920ecbf9426b_23
+2026-12-16,20261215,보도,,"'아빠식당' 호재에프에스, '2026 카카오 비즈니스 페어' 풀퍼널 성과 부...",nextdaily.co.kr,,https://www.nextdaily.co.kr/news/articleView.html?idxno=256048
+2026-12-16,20261215,보도,,"카카오, 비즈니스 페어에 약 4000명 방문···소상공인 AI 전략 공유",finomy.com,,http://www.finomy.com/news/articleView.html?idxno=270024
+2026-12-16,20261215,보도,,"카카오페이·토스證, 첫 소비자보호 평가서 나란히 '미흡'…금감원, 경...",news2day.co.kr,,https://www.news2day.co.kr/article/20261215500223
+2026-12-16,20261215,보도,,메타 '뮤즈' 韓 결제 파트너로 카카오페이 낙점,news1.kr,,https://n.news.naver.com/mnews/article/421/0009346701?sid=105
+2026-12-16,20261215,보도,,"[속보] 카카오페이 주가, 애프터마켓서 13% 급등…장후 VI까지 발동",cbci.co.kr,,https://www.cbci.co.kr/news/articleView.html?idxno=636409
+2026-12-16,20261215,보도,,[보험 NOW] 한화생명·ABL생명·AIA생명·카카오페이손해보험·현대해상,wikileaks-kr.org,,https://www.wikileaks-kr.org/news/articleView.html?idxno=196339
+2026-12-16,20261215,보도,,[게임 NOW] 네오위즈·스마일게이트·넥슨·컴투스·카카오게임즈·넷마...,wikileaks-kr.org,,https://www.wikileaks-kr.org/news/articleView.html?idxno=196340
+2026-12-16,20261215,보도,,"카카오엔터, 연말 웹툰 시장 공략…판타지 신작 4종 선봬",hansbiz.co.kr,,http://www.hansbiz.co.kr/news/articleView.html?idxno=894296
+2026-12-16,20261215,보도,,"카카오모빌리티, 뉴립스 연계 자율주행 AI 대회 우승…돌발상황 검색 기...",dailian.co.kr,,https://n.news.naver.com/mnews/article/119/0003166753?sid=105
+2026-12-16,20261215,보도,,"카카오게임즈, 라인게임즈 2대 주주 등극 눈앞...IP 협력 확대 모색",sateconomy.co.kr,,https://sateconomy.co.kr/news/view/1065595122566469
+2026-12-16,20261215,보도,,"[카카오엔터프라이즈 리스크] 이재한 체제, 잇단 클라우드 장애… 인프...",newsclaim.co.kr,,https://www.newsclaim.co.kr/news/articleView.html?idxno=3086992
+2026-12-16,20261215,보도,,"카카오뱅크, '제6회 대한민국 착한 기부대상' 행안부장관 표창 수상",asiaa.co.kr,,https://www.asiaa.co.kr/news/articleView.html?idxno=276186
+2026-12-16,20261215,보도,,"카카오게임즈, ‘드래곤 플라이트 키우기’ 퍼블리싱 계약…슈팅 원작...",wikitree.co.kr,,https://www.wikitree.co.kr/articles/1183504
+2026-12-16,20261215,보도,,"라인게임즈-카카오게임즈, '드래곤 플라이트' IP 신작 퍼블리싱 계약",game.dailyesports.com,,https://m.sports.naver.com/esports/article/347/0000197054
+2026-12-16,20261215,보도,,카카오페이·토스증권 소비자보호 '낙제점',safetimes.co.kr,,https://www.safetimes.co.kr/news/articleView.html?idxno=248613
+2026-12-16,20261215,보도,,SKT·KT·카카오 대국민 '모두의 AI' 출시 : AI 에이전트 대부분 접근 차...,huffingtonpost.kr,,https://www.huffingtonpost.kr/article/262945
+2026-12-16,20261215,보도,,"""카카오톡 같은 국민 서비스 목표""…한국형 AI 비서 '피클'의 도전",mt.co.kr,,https://n.news.naver.com/mnews/article/008/0005455735?sid=101
+2026-12-16,20261215,보도,,"카카오페이손보, ‘내 건강 카드 공유’ 기능 출시",dt.co.kr,,https://n.news.naver.com/mnews/article/029/0003064654?sid=101
+2026-12-16,20261215,보도,,"""한국 넘어 세계로""…카카오X가 그리는 글로벌 미래는?",ddaily.co.kr,,https://n.news.naver.com/mnews/article/138/0002252214?sid=105
+2026-12-16,20261215,보도,,"카카오뱅크, '대한민국 착한 기부대상' 행안부 장관 표창 수상",pointdaily.co.kr,,https://www.pointdaily.co.kr/news/articleView.html?idxno=330128
+2026-12-16,20261215,보도,,"카카오페이손보, 건강보험 가입자 178%↑…보장 분석 서비스 확대",newsis.com,,https://n.news.naver.com/mnews/article/003/0014385258?sid=101
+2026-12-16,20261215,보도,,카카오모빌리티 자율주행 '데이터 마이닝' 핵심 기술 엔비디아 연계 챌...,newsis.com,,https://n.news.naver.com/mnews/article/003/0014385274?sid=101
+2026-12-16,20261215,보도,,"편의점서 만나는 ‘우마무스메’…카카오게임즈, GS25와 협업",ddaily.co.kr,,https://n.news.naver.com/mnews/article/138/0002252222?sid=105
+2026-12-16,20261215,보도,,카카오 이모티콘은 어떻게 '산업'이 됐나 [옛날신문보기],sisaon.co.kr,,https://www.sisaon.co.kr/news/articleView.html?idxno=206965
+2026-12-16,20261215,보도,,"카카오페이, 메타 ‘뮤즈’ 韓 결제 파트너로 낙점",biz.chosun.com,,https://n.news.naver.com/mnews/article/366/0001211873?sid=101
+2026-12-16,20261215,보도,,"카카오게임즈, ‘드래곤 플라이트 키우기’ 퍼블리싱 맡는다…라인게임...",metroseoul.co.kr,,https://www.metroseoul.co.kr/article/20261215501162
+2026-12-16,20261215,보도,,"[기업] 카카오모빌리티, 엔비디아 자율주행 AI 대회 우승",ytn.co.kr,,https://n.news.naver.com/mnews/article/052/0002447181?sid=101
+2026-12-16,20261215,보도,,"청년들이 낸 환경 아이디어, 사업·정책으로...카카오뱅크, 3억원 지원",insight.co.kr,,https://www.insight.co.kr/news/586274
+2026-12-16,20261215,보도,,"""카카오페이로 결제할까요?""… 메타 AI 비서 ‘뮤즈’에 카카오페이 깔...",zdnet.co.kr,,https://n.news.naver.com/mnews/article/092/0002449705?sid=105
+2026-12-16,20261215,보도,,"3천만 명이 즐긴 국민 슈팅 게임, 이번엔 방치형으로! 카카오게임즈 '드...",gamechosun.co.kr,,https://www.gamechosun.co.kr/webzine/article/view.php?no=229066
+2026-12-16,20261215,보도,,[카드뉴스] SKT·KT·카카오...국민의 일상으로 들어온 '모두의 AI'가 그...,techm.kr,,https://www.techm.kr/news/articleView.html?idxno=158383
+2026-12-16,20261215,보도,,"[게시판] 카카오, 소상공인 AI 성장 전략 공유 등 단신",aitimes.com,,https://www.aitimes.com/news/articleView.html?idxno=218458
+2026-12-16,20261215,보도,,"카카오엔터, 12월 신작 웹툰 4편 공개…액션·가족·로맨스 판타지 구성",lawissue.co.kr,,https://www.lawissue.co.kr/view.php?ud=202612151742465674204ead0791_12
+2026-12-16,20261215,보도,,"헤드리스, ‘2026 카카오비즈니스 베스트 어워즈’ 우수상 수상",joongang.co.kr,,https://n.news.naver.com/mnews/article/025/0003572725?sid=102
+2026-12-16,20261215,보도,,"합병 선 그은 카카오게임즈, '자본잠식' 라인게임즈 지분 40% 품는 이유",bloter.net,,https://n.news.naver.com/mnews/article/293/0000094827?sid=105
+2026-12-16,20261215,보도,,이복현 시절 촉발된 카카오페이 제재 논란…130억 과징금 적법성 심판대,topdaily.kr,,https://www.topdaily.kr/articles/113488
+2026-12-16,20261215,보도,,"카카오모빌리티, 엔비디아 주최 자율주행 AI 챌린지 우승",lawissue.co.kr,,https://www.lawissue.co.kr/view.php?ud=2026121517513060539817d053b9_12
+2026-12-16,20261215,보도,,카카오게임즈 '우마무스메 프리티 더비' 편의점 GS25와 한국 서버 첫 단...,gamefocus.co.kr,,https://gamefocus.co.kr/detail.php?number=181302
+2026-12-16,20261215,보도,,"카카오, 첫 오프라인 비즈니스 페어에 4000여 명 참여",lawissue.co.kr,,https://www.lawissue.co.kr/view.php?ud=2026121517560831709817d053b9_12
+2026-12-16,20261215,보도,,"리윤바이오, 카카오메이커스 리페어로션 판매 이달 말까지 연장",siminilbo.co.kr,,https://www.siminilbo.co.kr/news/newsview.php?ncode=1160297768104735
+2026-12-16,20261215,보도,,"카카오뱅크, 350억 기부 공로 인정…행안부장관 표창",thepublic.kr,,https://www.thepublic.kr/news/articleView.html?idxno=331664
+2026-12-16,20261215,보도,,글로벌 팬덤에 힘 싣는 카카오… 그룹사 시너지 본격화,edaily.co.kr,,https://n.news.naver.com/mnews/article/018/0006425903?sid=103
+2026-12-16,20261215,보도,,"카카오모빌리티, 엔비디아 자율주행 챌린지 세계 1위",enewstoday.co.kr,,http://www.enewstoday.co.kr/news/articleView.html?idxno=2504735
+2026-12-16,20261215,보도,,메타 AI 에이전트 '뮤즈'에 카카오페이 결제 연동한다,yna.co.kr,,https://n.news.naver.com/mnews/article/001/0016501117?sid=105
+2026-12-16,20261215,보도,,"카카오페이, 메타 AI 에이전트 '뮤즈' 결제 파트너 됐다",ajunews.com,,https://www.ajunews.com/view/20261215181341426
+2026-12-16,20261215,보도,,"메타 AI 에이전트 '뮤즈', 카카오페이로 결제된다",ditoday.com,,https://ditoday.com/%eb%a9%94%ed%83%80-ai-%ec%97%90%ec%9d%b4%ec%a0%84%ed%8a%b8-%eb%ae%a4%ec%a6%88-%ec%b9%b4%ec%b9%b4%ec%98%a4%ed%8e%98%ec%9d%b4%eb%a1%9c-%ea%b2%b0%ec%a0%9c%eb%90%9c%eb%8b%a4/
+2026-12-16,20261215,보도,,플랫폼·커머스 등 역량 총결집… 지역 상생사업 키우는 카카오,fnnews.com,,https://n.news.naver.com/mnews/article/014/0005619688?sid=105
+2026-12-16,20261215,보도,,"카카오엔터프라이즈, GPU 확보 경쟁 속 하이브리드 전략… AI 인프라 시...",biztribune.co.kr,,http://www.biztribune.co.kr/news/articleView.html?idxno=364442
+2026-12-16,20261215,보도,,"메타 AI 비서 '뮤즈', 카카오페이로 결제한다",edaily.co.kr,,https://n.news.naver.com/mnews/article/018/0006425913?sid=105
+2026-12-16,20261215,보도,,"카카오페이-금융위 '개인정보 부당제공' 공방…""내년 1월 선고""",newsdream.kr,,http://www.newsdream.kr/news/articleView.html?idxno=124470
+2026-12-16,20261215,보도,,"카카오게임즈, 라인게임즈 슈퍼어썸 공동 개발 '드래곤 플라이트 키우기...",gamefocus.co.kr,,https://gamefocus.co.kr/detail.php?number=181310
+2026-12-16,20261215,보도,,"메타, ‘뮤즈’에 카카오페이 결제 연동…쇼핑 더 쉬워진다",biz.heraldcorp.com,,https://n.news.naver.com/mnews/article/016/0002737416?sid=105
+2026-12-16,20261215,보도,,"""아이유·에스파에 달렸다""…카카오가 K팝 팬덤 노리는 이유",hankyung.com,,https://n.news.naver.com/mnews/article/015/0005366130?sid=105
+2026-12-16,20261215,보도,,"카카오페이, 메타 AI 결제 파트너 낙점…애프터마켓서 11% 급등",edaily.co.kr,,https://n.news.naver.com/mnews/article/018/0006425923?sid=101
+2026-12-16,20261215,보도,,"SKT·카카오페이 과징금 소송 '열린 법정'서 공방…재판장 ""기록 수천 쪽...",newspim.com,,https://www.newspim.com/news/view/20261215001189
+2026-12-16,20261215,보도,,카카오페이 품은 메타 '뮤즈'…AI 쇼핑 주도권 공략,hansbiz.co.kr,,http://www.hansbiz.co.kr/news/articleView.html?idxno=894561
+2026-12-16,20261215,보도,,"돌발 상황 읽는 자율주행 AI…카카오모빌리티, 글로벌 대회 1위",ddaily.co.kr,,https://n.news.naver.com/mnews/article/138/0002252228?sid=105
+2026-12-16,20261215,보도,,"카카오모빌리티, 엔비디아·뉴립스 자율주행 AI 대회서 우승",sentv.co.kr,,https://www.sentv.co.kr/article/view/sentv202612150254
+2026-12-16,20261215,보도,,카카오·토스뱅크 편하긴 한데…국회서 나온 파격 제안,wowtv.co.kr,,https://n.news.naver.com/mnews/article/215/0001276333?sid=101
+2026-12-16,20261215,보도,,카카오페이증권·토스증권·NH저축은행 금융소비자보호 '미흡',koreareport.co.kr,,https://www.koreareport.co.kr/news/articleView.html?idxno=55981
+2026-12-16,20261215,보도,,AI가 소비자 대신 상품 찾는다…카카오페이·전자결제주 '정조준',pinpointnews.co.kr,,https://www.pinpointnews.co.kr/news/articleView.html?idxno=514519
+2026-12-16,20261215,보도,,"카카오, 첫 대규모 오프라인 행사 '비즈니스 페어 2026' 개최",cnbizm.com,,https://www.cnbizm.com/news/articleView.html?idxno=324957
+2026-12-16,20261215,보도,,"엄마의이유, 배달앱 대신 카카오톡으로 만든 지역 상생 모델…카카오비...",venturesquare.net,,https://www.venturesquare.net/1137388/
+2026-12-16,20261215,보도,,"메타·카카오페이, AI가 상품 찾고 이용자가 결제한다…‘뮤즈’에 간편...",venturesquare.net,,https://www.venturesquare.net/1137399/
+2026-12-16,20261215,보도,,"[S-현장 ] 케이뱅크 최우형·카카오뱅크 윤호영·토스뱅크 이은미, AI 시...",s-journal.co.kr,,https://www.s-journal.co.kr/news/articleView.html?idxno=46392
+2026-12-16,20261215,보도,,"메타 뮤즈 카카오페이 품고 ""추천한 상품 결제까지 한 번에""",econovill.com,,https://www.econovill.com/news/articleView.html?idxno=760970
+2026-12-16,20261215,보도,,"카카오뱅크, '대한민국 착한 기부대상' 행정안전부장관 표창...11월 '금융...",thebigdata.co.kr,,https://www.thebigdata.co.kr/view.php?ud=202612151810215731d0a8833aad_23
+2026-12-16,20261215,보도,,"12월 15일 카카오뱅크 AI 이모지 퀴즈, 저녁 8시 정답은 ‘미라’",vegannews.co.kr,,https://www.vegannews.co.kr/news/article.html?no=422941
+2026-12-16,20261215,보도,,이유있는 흥행돌풍! 카카오게임즈 ‘패스 오브 엑자일2’,gamechosun.co.kr,,https://www.gamechosun.co.kr/webzine/article/view.php?no=229089
+2026-12-16,20261215,보도,,"카카오게임즈 '도깨비의세계', 1대1 '환영비무'·100강 확장 업데이트",gamevu.co.kr,,https://www.gamevu.co.kr/news/articleView.html?idxno=63247
+2026-12-16,20261215,보도,,"엄마의이유, '2026 카카오비즈니스 베스트 어워즈' 로컬 임팩트 부문 최...",businesskorea.co.kr,,https://www.businesskorea.co.kr/news/articleView.html?idxno=283829
+2026-12-16,20261215,보도,,"[모두의 AI] 카카오 '톡톡박사', 어디서 찾고 어떻게 쓸까",bloter.net,,https://n.news.naver.com/mnews/article/293/0000094836?sid=105
+2026-12-16,20261215,보도,,"[핫게임] 카카오게임즈, '드래곤 플라이트 키우기' 퍼블리싱…넷마블문...",webeconomy.co.kr,,https://www.webeconomy.co.kr/news/articleView.html?idxno=2416944
+2026-12-16,20261215,보도,,"메타, AI 에이전트 '뮤즈'에 카카오페이 연동…상품 추천부터 결제까지",m-i.kr,,https://www.m-i.kr/news/articleView.html?idxno=2031483
+2026-12-16,20261215,보도,,"메타 뮤즈, 카카오페이와 손잡고 결제까지 돕는다",technoa.co.kr,,http://www.technoa.co.kr/news/articleView.html?idxno=101754
+2026-12-16,20261215,보도,,"'돌발상황' 앞뒤까지 읽었다…카카오모빌리티, 뉴립스 연계 대회 1위",thedailypost.kr,,https://www.thedailypost.kr/news/articleView.html?idxno=117973
+2026-12-16,20261215,보도,,정부 '모두의 AI' 출범 첫날 접속 혼선…KT·카카오·SK텔레콤 서비스 한...,jemin.com,,https://www.jemin.com/news/articleView.html?idxno=852150
+2026-12-16,20261216,보도,,카카오페이 NXT 4만3400원 마감,vegannews.co.kr,,https://www.vegannews.co.kr/news/article.html?no=423059
+2026-12-16,20261216,보도,,SC은행·카카오페이證 등… 9곳 소비자보호 미흡 평가 [경제 레이더],segye.com,,https://n.news.naver.com/mnews/article/022/0004183367?sid=101
+2026-12-16,20261216,보도,,"카카오모빌리티, 엔비디아 주최 자율주행 AI 대회서 우승",sedaily.com,,https://n.news.naver.com/mnews/article/011/0004693214?sid=105
+2026-12-16,20261216,보도,,"[더벨][TPG·카카오 국제 분쟁] 이사회를 압도하는 전략위, 카카오모빌리...",thebell.co.kr,,https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612141020432640106510
+2026-12-16,20261216,보도,,방치형으로 돌아온 '드래곤 플라이트'…카카오게임즈 손잡았다,hansbiz.co.kr,,http://www.hansbiz.co.kr/news/articleView.html?idxno=894289
+2026-12-16,20261216,보도,,소탐대실 막았다...카카오톡 친구목록 복원 1년 '광고 성장·체류 확대',digitaltoday.co.kr,,https://www.digitaltoday.co.kr/news/articleView.html?idxno=722707
+2026-12-16,20261216,보도,,"메타 AI 비서 '뮤즈', 카카오페이로 결제한다",newsis.com,,https://n.news.naver.com/mnews/article/003/0014385867?sid=105
+2026-12-16,20261216,보도,,카카오뱅크 AI 이모지 퀴즈 정답(12월16일)…오후 12시 정답 확인,gametoc.co.kr,,https://www.gametoc.co.kr/news/articleView.html?idxno=114054
+2026-12-16,20261216,보도,,카카오페이·토스證 등 증권사 6곳 중 5곳 소비자보호 '미흡',g-enews.com,,https://www.g-enews.com/view.php?ud=202612160735019942923c501012_1
+2026-12-16,20261216,보도,,"AI 인프라 사업자로 입지 굳혀..카카오엔터프라이즈, 과기정통부 장관상...",kpenews.com,,https://kpenews.com/View.aspx?No=4360302
+2026-12-16,20261216,보도,,"메타, AI 에이전트 '뮤즈'에 카카오페이 결제 연동…국내 서비스 확대",epnc.co.kr,,https://www.epnc.co.kr/news/articleView.html?idxno=411263
+2026-12-16,20261216,보도,,"[청년뉴스] 숲과나눔·카카오뱅크, 청년 환경 아이디어 실험 성과 공유...",ibabynews.com,,https://www.ibabynews.com/news/articleView.html?idxno=158292
+2026-12-16,20261216,보도,,"화면 밖으로 나온 라이언·춘식이...카카오, DDP서 연말 축제",hansbiz.co.kr,,http://www.hansbiz.co.kr/news/articleView.html?idxno=894551
+2026-12-16,20261216,보도,,[이슈+]'심부름은 되는데 믿고 다 맡기기엔 아직 좀'…SKT·KT·카카오 '모...,businessplus.kr,,https://www.businessplus.kr/news/articleView.html?idxno=121520
+2026-12-16,20261216,보도,,"[더벨][TPG·카카오 국제 분쟁] 모빌리티 경영에 힘 실린 TPG, 주주보호 ...",thebell.co.kr,,https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612151043267000109529
+2026-12-16,20261216,보도,,"카카오뱅크, 직원 생산성 나홀로↑",datanews.co.kr,,http://datanews.co.kr/news/article.html?no=148164
+2026-12-16,20261216,보도,,"[BDN MZ지수] 카카오페이, 간편결제중 11월 'MZ지수' 1위...네이버페이 ...",thebigdata.co.kr,,https://www.thebigdata.co.kr/view.php?ud=202612151510081615d0a8833aad_23
+2026-12-16,20261216,보도,,"카카오엔터프라이즈, AI 에이전트 시대 '하이브리드 GPUaaS' 도입 전략 제...",epnc.co.kr,,https://www.epnc.co.kr/news/articleView.html?idxno=411267
+2026-12-16,20261216,보도,,"[디깅노트] SKT·KT·카카오 '모두의 AI', 모두가 알아야 쓴다",bloter.net,,https://n.news.naver.com/mnews/article/293/0000094847?sid=110
+2026-12-16,20261216,보도,,12월 카드 소비 3년 연속 연중 최대…카카오 선물하기 1월의 2.2배,cstimes.com,,https://www.cstimes.com/news/articleView.html?idxno=732135
+2026-12-16,20261216,보도,,"카카오페이손보, ‘올해의 CIO상’ 금융 부문 수상…AI 초고속 보상체계...",globalepic.co.kr,,https://www.globalepic.co.kr/view.php?ud=2026121609033943957cc35ccc5c_29
+2026-12-16,20261216,보도,,"김희준 카카오페이손보 기술부문장, 금융부문 '올해의 CIO상' 수상",etnews.com,,https://n.news.naver.com/mnews/article/030/0003497393?sid=101
+2026-12-16,20261216,보도,,카카오페이 주가 3거래일째 상승 이유는? 메타 AI 결제 제휴에 쏠린 눈,topstarnews.net,,https://www.topstarnews.net/news/articleView.html?idxno=16301957
+2026-12-16,20261216,보도,,"[이슈PICK+] 카카오게임즈, '도깨비의세계' 흥행 이어 POE2·오딘Q 출격·...",todaykorea.co.kr,,https://www.todaykorea.co.kr/news/articleView.html?idxno=410399
+2026-12-16,20261216,보도,,"12월 16일 카카오뱅크 AI 이모지 퀴즈, 오전 8시 정답은 ‘액면가’",vegannews.co.kr,,https://www.vegannews.co.kr/news/article.html?no=423269
+2026-12-16,20261216,보도,,"카카오엔터프라이즈, 클라우드 산업 발전 공로로 과기정통부 장관상 수...",sentv.co.kr,,https://www.sentv.co.kr/article/view/sentv202612160030
+2026-12-16,20261216,보도,,스테이블코인 관련주 장초반 흐름은?…더즌·위메이드·카카오페이 등 ...,cbci.co.kr,,https://www.cbci.co.kr/news/articleView.html?idxno=636591
+2026-12-16,20261216,보도,,"디지털 화폐 시계 빨라진다… 카카오페이·한네트, 수혜 폭 커지나",pinpointnews.co.kr,,https://www.pinpointnews.co.kr/news/articleView.html?idxno=514627
+2026-12-16,20261216,보도,,세 글자… 카카오뱅크 AI 이모지 퀴즈 '12월 16일' 정답,wikitree.co.kr,,https://www.wikitree.co.kr/articles/1183624
+2026-12-16,20261216,보도,,"카카오뱅크, 국제 AI 학회서 논문 10편 채택",press9.kr,,https://www.press9.kr/news/articleView.html?idxno=90248
+2026-12-16,20261216,보도,,"카카오톡, 11차 업데이트…리액션·댓글 한눈에",etnews.com,,https://n.news.naver.com/mnews/article/030/0003497402?sid=101
+2026-12-16,20261216,보도,,"카카오스타일 지그재그, 운영 전략 지원 '2027 트렌드 리포트' 발행",ftoday.co.kr,,http://www.ftoday.co.kr/news/articleView.html?idxno=372161
+2026-12-16,20261216,보도,,"카카오게임즈, '드래곤 플라이트 키우기' 퍼블리싱 계약",newsfreezone.co.kr,,https://www.newsfreezone.co.kr/news/articleView.html?idxno=724685
+2026-12-16,20261216,보도,,"""사진 찾기 쉽게, 프로필 변경은 조용히""…카카오톡 11차 개편",edaily.co.kr,,https://n.news.naver.com/mnews/article/018/0006426119?sid=105
+2026-12-16,20261216,보도,,"카카오뱅크, 금융 특화 AI 연구 확대…보안부터 금융 상담까지",thefairnews.co.kr,,https://www.thefairnews.co.kr/news/articleView.html?idxno=97767
+2026-12-16,20261216,보도,,"카카오, 카톡 사진·영상에 설명 붙인다…검색으로 다시 찾기",mydaily.co.kr,,https://n.news.naver.com/mnews/article/117/0004133574?sid=105
+2026-12-16,20261216,보도,,"AI 보상 혁신 이끈 카카오페이손보, '올해의 CIO상' 금융 부문 영예",pointe.co.kr,,https://www.pointe.co.kr/news/articleView.html?idxno=89388
+2026-12-16,20261216,보도,,사진 찾고 알림 모아보고…카카오톡 11차 개편,etoday.co.kr,,https://www.etoday.co.kr/news/view/2661481
+2026-12-16,20261216,보도,,"카카오페이손보, '2026 올해의 CIO상' 금융 부문 수상",srtimes.kr,,http://www.srtimes.kr/news/articleView.html?idxno=220476
+2026-12-16,20261216,보도,,"카카오, 카카오톡 업데이트…사진 설명 검색·알림 폴더 추가",digitaltoday.co.kr,,https://www.digitaltoday.co.kr/news/articleView.html?idxno=722913
+2026-12-16,20261216,보도,,"[테크스냅] 카카오엔터프라이즈, '클라우드 우수기업' 장관상",yna.co.kr,,https://n.news.naver.com/mnews/article/001/0016501771?sid=105
+2026-12-16,20261216,보도,,"카카오뱅크, 'AI 보안·안정성' 잡는다…국제 학회서 논문 10편 채택",wolyo.co.kr,,https://www.wolyo.co.kr/news/articleView.html?idxno=322208
+2026-12-16,20261216,보도,,"'메타 AI 결제 파트너 낙점' 카카오페이, 장 초반 9% 급등후 보합[핫종목...",news1.kr,,https://n.news.naver.com/mnews/article/421/0009347643?sid=101
+2026-12-16,20261216,보도,,카카오톡 11차 정기 업데이트…프로필 조용히 업데이트·사진 설명 검색...,economist.co.kr,,https://n.news.naver.com/mnews/article/243/0000107240?sid=105
+2026-12-16,20261216,보도,,"카카오뱅크, '제6회 대한민국 착한 기부대상' 행안부장관 표창 받아",cnbnews.com,,https://www.cnbnews.com/news/articleView.html?idxno=1028536
+2026-12-16,20261216,보도,,"김희준 카카오페이손보 기술부문장, 올해의 CIO상 수상",fins.co.kr,,http://www.fins.co.kr/news/articleView.html?idxno=110990
+2026-12-16,20261216,보도,,"카카오엔터프라이즈, 국내 클라우드 우수 기업 장관상 수상",news.bbsi.co.kr,,https://news.bbsi.co.kr/news/articleView.html?idxno=4125102
+2026-12-16,20261216,보도,,카카오톡의 새로운 변화…일상 속 소통에 AI를 더하다,thefairnews.co.kr,,https://www.thefairnews.co.kr/news/articleView.html?idxno=97780
+2026-12-16,20261216,보도,,금융소비자보호 '미흡' 9곳...카카오페이·토스-하나증권 포함,dailybrief.co.kr,,https://www.dailybrief.co.kr/news/articleView.html?idxno=7605
+2026-12-16,20261216,보도,,"메타, AI 에이전트 '뮤즈'에 카카오페이 결제 연동…결제 편의 높인다",mt.co.kr,,https://n.news.naver.com/mnews/article/008/0005455983?sid=105
+2026-12-16,20261216,보도,,'금융 AI' 경쟁력 높이는 카카오뱅크…국제학회 논문 10편 채택,ajunews.com,,https://www.ajunews.com/view/20261216093510243
+2026-12-16,20261216,보도,,"카카오, 카카오톡 정기 11차 업데이트…말풍선 설명·알림 폴더 추가",newsdream.kr,,http://www.newsdream.kr/news/articleView.html?idxno=124509
+2026-12-16,20261216,보도,,"카카오그룹, 콘텐츠 IP·AI 사업 경쟁력 강화…소상공인 성장 지원 확대",webeconomy.co.kr,,https://www.webeconomy.co.kr/news/articleView.html?idxno=2417993
+2026-12-16,20261216,보도,,"""해외여행보험금 최단 1초만에 지급""…카카오페이손보 '올해의 CIO상' 수...",news1.kr,,https://n.news.naver.com/mnews/article/421/0009347699?sid=101
+2026-12-16,20261216,보도,,"카카오페이손보, 보험금 최단 1초 지급…'올해의 CIO상' 수상",joongangenews.com,,https://www.joongangenews.com/news/articleView.html?idxno=571416
+2026-12-16,20261216,보도,,"카카오뱅크, AI 환각·탈옥 대응 연구로 국제학회 논문 10편",joongangenews.com,,https://www.joongangenews.com/news/articleView.html?idxno=571415
+2026-12-16,20261216,보도,,"메타 '뮤즈', 카카오페이와 연동…상품 탐색·결제 연결 확대",itdaily.kr,,https://www.itdaily.kr/news/articleView.html?idxno=243702
+2026-12-16,20261216,보도,,"[금융 게시판] 케이뱅크, 전사 AI 거버넌스 가동…카카오뱅크, 글로벌 A...",lcnews.co.kr,,https://www.lcnews.co.kr/news/articleView.html?idxno=213161
+2026-12-16,20261216,보도,,[특징주] AI서비스 내놨지만…네이버·카카오 동반 약세,newsdream.kr,,http://www.newsdream.kr/news/articleView.html?idxno=124513
+2026-12-16,20261216,보도,,"카카오톡, 사진·동영상에 달린 설명으로도 검색 가능",yna.co.kr,,https://n.news.naver.com/mnews/article/001/0016501890?sid=105
+2026-12-16,20261216,보도,,"카카오뱅크, 글로벌 AI 학회서 논문 10편 채택",yna.co.kr,,https://n.news.naver.com/mnews/article/001/0016501923?sid=101
+2026-12-16,20261216,보도,,카카오톡 11차 업데이트…사진·동영상 설명 검색,news1.kr,,https://n.news.naver.com/mnews/article/421/0009347762?sid=105
+2026-12-16,20261216,보도,,"부산교육청, 홍보캐릭터 '부션' 카카오톡 이모티콘 무료 배포",fnnews.com,,https://n.news.naver.com/mnews/article/014/0005619967?sid=102
+2026-12-16,20261216,보도,,"카카오톡, 11차 정기 업데이트...채팅·친구탭·프로필 개선",thebigdata.co.kr,,https://www.thebigdata.co.kr/view.php?ud=2026121609520114400a47484cf8_23
+2026-12-16,20261216,보도,,"카카오클라우드 운영사 카카오엔터프라이즈, 과기정통부 장관상",newsis.com,,https://n.news.naver.com/mnews/article/003/0014386324?sid=105
+2026-12-16,20261216,보도,,카카오페이 퀴즈타임 정답(12월 16일),gametoc.co.kr,,https://www.gametoc.co.kr/news/articleView.html?idxno=114057
+2026-12-16,20261216,보도,,"[카드] 카카오뱅크, 글로벌 AI 학회 '논문 10편' 채택",newsprime.co.kr,,http://www.newsprime.co.kr/news/article.html?no=759439
+2026-12-16,20261216,보도,,"카카오뱅크, 글로벌 AI 학회서 논문 10편 채택",enewstoday.co.kr,,http://www.enewstoday.co.kr/news/articleView.html?idxno=2504936
+2026-12-16,20261216,보도,,"카카오페이손해보험, AI 통한 보험금 청구 및 지급 절차 개선 인정받아",popcornnews.net,,http://www.popcornnews.net/news/articleView.html?idxno=144334
+2026-12-16,20261216,보도,,"티머니, '카카오프렌즈 춘식이 붉은 양의 해 티머니카드' 출시",ppss.kr,,https://www.ppss.kr/news/articleView.html?idxno=326903
+2026-12-16,20261216,보도,,파운드 스테이블코인 제도권 진입 본격화…카카오페이·헥토파이낸셜 매...,pinpointnews.co.kr,,https://www.pinpointnews.co.kr/news/articleView.html?idxno=514680
+2026-12-16,20261216,보도,,"""날이 좋아서, 적당해서, 모든 날이 좋았다"" 카카오게임즈 도깨비의세계...",econovill.com,,https://www.econovill.com/news/articleView.html?idxno=761040
+2026-12-16,20261216,보도,,"카카오뱅크, 올해 글로벌 AI 학회서 논문 10편 채택...안전성 연구 집중",newsquest.co.kr,,https://www.newsquest.co.kr/news/articleView.html?idxno=307214
+2026-12-16,20261216,보도,,카카오게임즈 '도깨비의세계' 연말 업데이트…이용자 소통 콘텐츠 추가,newsquest.co.kr,,https://www.newsquest.co.kr/news/articleView.html?idxno=307218
+2026-12-16,20261216,보도,,카카오톡 11차 업데이트…사진 설명 검색부터 ‘조용히 업데이트’까지,metroseoul.co.kr,,https://www.metroseoul.co.kr/article/20261216500101
+2026-12-16,20261216,보도,,"메타, AI 에이전트 ‘뮤즈’에 카카오페이 결제 연동",biz.chosun.com,,https://n.news.naver.com/mnews/article/366/0001212011?sid=105
+2026-12-16,20261216,보도,,"카카오톡, 사진·동영상 설명 검색 지원···프로필 노출 선택권 확대",enewstoday.co.kr,,http://www.enewstoday.co.kr/news/articleView.html?idxno=2504905
+2026-12-16,20261216,보도,,'클라우드 우수기업' 장관상 수상한 이재한 카카오엔터프라이즈 대표,yna.co.kr,,https://n.news.naver.com/mnews/article/001/0016502056?sid=105
+2026-12-16,20261216,보도,,"카카오페이손보, AI 보험금 지급 혁신으로 CIO상 수상",pointdaily.co.kr,,https://www.pointdaily.co.kr/news/articleView.html?idxno=330214
+2026-12-16,20261216,보도,,"카카오뱅크, 금융 AI 안전성 연구 강화…글로벌 학회 논문 10편 채택",g-enews.com,,https://www.g-enews.com/view.php?ud=202612160927565127cd0bfacc1c_1
+2026-12-16,20261216,보도,,"카카오페이손보, AI 보상 혁신 성과…‘올해의 CIO상’ 수상",viva100.com,,https://www.viva100.com/article/20261216500428
+2026-12-16,20261216,보도,,"카카오엔터프라이즈, ‘국내 클라우드 우수 기업 공모’ 과기정통부 장...",metroseoul.co.kr,,https://www.metroseoul.co.kr/article/20261216500187
+2026-12-16,20261216,보도,,카카오페이에 메타 AI 에이전트 '뮤즈' 연동,view.asiae.co.kr,,https://n.news.naver.com/mnews/article/277/0005857172?sid=101
+2026-12-16,20261216,보도,,"카카오뱅크, 올해 국제 AI 학회서 논문 10편 채택…금융 특화 기술 경쟁...",ziksir.com,,https://www.ziksir.com/news/articleView.html?idxno=157189
+2026-12-16,20261216,보도,,"카카오엔터 웹툰 ‘기프트’, 드라마 흥행 타고 매출 27배 급증",metroseoul.co.kr,,https://www.metroseoul.co.kr/article/20261216500212
+2026-12-16,20261216,보도,,"카카오뱅크, 글로벌 AI 학회서 논문 10편 채택",etnews.com,,https://n.news.naver.com/mnews/article/030/0003497487?sid=101
+2026-12-16,20261216,보도,,"카카오엔터프라이즈, 클라우드 우수 기업 선정…과기부 장관상",fnnews.com,,https://n.news.naver.com/mnews/article/014/0005620031?sid=105
+2026-12-16,20261216,보도,,"카카오톡, 11차 업데이트…프로필 '조용히 바꾸기' 기능 추가",itdaily.kr,,https://www.itdaily.kr/news/articleView.html?idxno=243708
+2026-12-16,20261216,보도,,"카카오뱅크, 글로벌 AI 학회 논문 10편 채택",finomy.com,,http://www.finomy.com/news/articleView.html?idxno=270119
+2026-12-16,20261216,보도,,"KT나스미디어, 카카오 ‘올해의 광고 파트너’ 선정",zdnet.co.kr,,https://n.news.naver.com/mnews/article/092/0002449780?sid=105
+2026-12-16,20261216,보도,,메타 AI 에이전트 '뮤즈'에 카카오페이 연동…쇼핑·결제 지원,jnilbo.com,,https://www.jnilbo.com/news/articleView.html?idxno=90000094002
+2026-12-16,20261216,보도,,"카카오톡 11차 업데이트 ""대화는 편하게 프로필은 나답게""",econovill.com,,https://www.econovill.com/news/articleView.html?idxno=761035
+2026-12-16,20261216,보도,,"카카오톡 11차 정기 업데이트… 프로필 변경, 친구들에게 알릴지 이용자...",biz.chosun.com,,https://n.news.naver.com/mnews/article/366/0001212020?sid=105
+2026-12-16,20261216,보도,,"법무법인 광장, 카카오 시세조종·오세훈 정치자금법 사건 잇단 무죄",biz.chosun.com,,https://n.news.naver.com/mnews/article/366/0001212023?sid=102
+2026-12-16,20261216,보도,,SKT·KT·카카오가 만든 1조원짜리 모두의AI 평가는...첫날부터 성능·편...,newsworker.co.kr,,https://www.newsworker.co.kr/news/articleView.html?idxno=520005
+2026-12-16,20261216,보도,,"카카오뱅크, 글로벌 AI 학회 논문 10편 채택",ddaily.co.kr,,https://n.news.naver.com/mnews/article/138/0002252295?sid=101
+2026-12-16,20261216,보도,,카카오 반격...'버드' 출시에 '카톡' 사진·동영상 기능 강화,thelec.kr,,https://www.thelec.kr/news/articleView.html?idxno=66906
+2026-12-16,20261216,보도,,"[더벨][TPG·카카오 국제 분쟁] TPG, 카카오모빌리티 C레벨 인사 동의권...",thebell.co.kr,,https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612140942566320102759
+2026-12-16,20261216,보도,,"메타 '뮤즈', 카카오페이로 결제한다…AI 쇼핑 강화",fnnews.com,,https://n.news.naver.com/mnews/article/014/0005620074?sid=105
+2026-12-16,20261216,보도,,카카오톡 업데이트했더니…이번엔 꽤 유용한 기능들이 추가됐다,wikitree.co.kr,,https://www.wikitree.co.kr/articles/1183692
+2026-12-16,20261216,보도,,"카카오게임즈 '도깨비의세계', 연말 대규모 업데이트",seoultimes.news,,https://www.seoultimes.news/news/article.html?no=2000103603
+2026-12-16,20261216,보도,,[특징주] 외국인 '카카오페이·더즌' 매도…기관 '제주항공·엔키AX' 매수,newstnt.com,,https://www.newstnt.com/news/articleView.html?idxno=734373
+2026-12-16,20261216,보도,,"이용자 의견도 하나의 게임 콘텐츠로! 카카오게임즈 '도깨비의세계', 도...",gamechosun.co.kr,,https://www.gamechosun.co.kr/webzine/article/view.php?no=229104
+2026-12-16,20261216,보도,,"카카오게임즈 '아키에이지 워', 주말 보스전 추가…최초 태초 장신구 등...",newsquest.co.kr,,https://www.newsquest.co.kr/news/articleView.html?idxno=307231
+2026-12-16,20261216,보도,,카카오게임즈 모바일 주요작들 잇따라 순위 반등,tgdaily.co.kr,,https://www.tgdaily.co.kr/news/articleView.html?idxno=408598
+2026-12-16,20261216,보도,,메타 '뮤즈'에 카카오페이 결제 연동…쇼핑 편의 높인다,aitimes.com,,https://www.aitimes.com/news/articleView.html?idxno=218496
+2026-12-16,20261216,보도,,"카카오엔터프라이즈, 국내 클라우드 우수 기업 선정…과기정통부 장관...",lawissue.co.kr,,https://www.lawissue.co.kr/view.php?ud=202612161150222520204ead0791_12
+2026-12-16,20261216,보도,,"카카오페이손해보험, AI 기반 보험 서비스 혁신으로 '올해의 CIO상' 수상",intn.co.kr,,https://www.intn.co.kr/news/articleView.html?idxno=3001016
+2026-12-16,20261216,보도,,"카카오게임즈, '도깨비의세계' 연말 업데이트",weekly.hankooki.com,,https://weekly.hankooki.com/news/articleView.html?idxno=7199134
+2026-12-16,20261216,보도,,"카카오페이손보, '2026 올해의 CIO상' 금융 부문 수상",insnews.co.kr,,https://www.insnews.co.kr/news/articleView.html?idxno=94450
+2026-12-16,20261216,보도,,"카카오페이손보, 보험금 청구·심사·지급에 AI 접목…CIO상 금융 부문 ...",financialpost.co.kr,,https://www.financialpost.co.kr/news/articleView.html?idxno=307126
+2026-12-16,20261216,보도,,"국세청, 근로자 82.7만명에게 카카오톡으로 맞춤형 세금혜택 안내",intn.co.kr,,https://www.intn.co.kr/news/articleView.html?idxno=3001010
+2026-12-16,20261216,보도,,"82만명에 카카오톡으로 맞춤형 공제 혜택 알려준다...국세청, 2026년 귀속...",chosun.com,,https://n.news.naver.com/mnews/article/023/0004015690?sid=101
+2026-12-16,20261216,보도,,네이버 주가 5% 가까이 하락…카카오 동반 급락 이유는?,topstarnews.net,,https://www.topstarnews.net/news/articleView.html?idxno=16302138
+2026-12-16,20261216,보도,,"카카오톡, 11차 정기 업데이트…채팅·프로필 관리 기능 개선",kdfnews.com,,http://www.kdfnews.com/news/articleView.html?idxno=192344
+2026-12-16,20261216,보도,,"톡채널 채팅방에서 상품 추천부터 결제까지, 카카오 사업자용 AI 에이전...",platum.kr,,https://platum.kr/archives/301289
+2026-12-16,20261216,보도,,"카카오뱅크, 금융 AI 안전성 연구 강화…올해 국제학회 논문 10편 채택",socialvalue.kr,,https://www.socialvalue.kr/news/view/1065583345905212
+2026-12-16,20261216,보도,,"에이전트 판, 사업자 쪽부터 깐다..카카오, ‘카나나 비즈니스 커넥트’...",kpenews.com,,https://kpenews.com/View.aspx?No=4361031
+2026-12-16,20261216,보도,,"부산교육청, 홍보캐릭터 ‘부션’ 카카오톡 이모티콘 16종 무료 배포",inews24.com,,https://n.news.naver.com/mnews/article/031/0001084477?sid=102
+2026-12-16,20261216,보도,,"카카오페이, 카카오 AI 플랫폼에 결제 서비스 연동",thereport.co.kr,,https://www.thereport.co.kr/news/articleView.html?idxno=94428
+2026-12-16,20261216,보도,,"라이프스타일 뷰티 ‘슬로우라운지’, 카카오톡 선물하기 공식 입점...연...",beyondpost.co.kr,,http://www.beyondpost.co.kr/view.php?ud=2026121612030513709aeda69934_30
+2026-12-16,20261216,보도,,"카카오페이, '카나나 비즈니스 커넥트' 결제 지원…대화형 커머스 본격...",pointe.co.kr,,https://www.pointe.co.kr/news/articleView.html?idxno=89405
+2026-12-16,20261216,보도,,게임 속 의견을 생방송에서 논의… 카카오게임즈 ‘도깨비의세계’에 ...,game.donga.com,,https://game.donga.com/125623/
+2026-12-16,20261216,보도,,"카카오게임즈, '아키에이지 워' 신규 콘텐츠 '징조의 틈' 추가하고, 그델...",game.donga.com,,https://game.donga.com/125622/
+2026-12-16,20261216,보도,,"“모두의 AI야, 너희 회사 주가는 왜…” 네이버·카카오 동반 -6% 급락 ...",seoul.co.kr,,https://n.news.naver.com/mnews/article/081/0003709362?sid=101
+2026-12-16,20261216,보도,,"아임웹, 카카오와 AI 에이전트 제휴…카카오톡서 상품 추천부터 결제까...",gokorea.kr,,https://www.gokorea.kr/news/articleView.html?idxno=889420
+2026-12-16,20261216,보도,,"카카오뱅크, 금융 AI 안전성·신뢰성 연구 강화...논문 10편 채택 성과",popcornnews.net,,http://www.popcornnews.net/news/articleView.html?idxno=144369
+2026-12-16,20261216,보도,,"[소비자보호 실태①] 카카오페이증권, 형식적 고객보호...32곳 중 꼴찌",dailybrief.co.kr,,https://www.dailybrief.co.kr/news/articleView.html?idxno=7608
+2026-12-16,20261216,보도,,"카카오페이 1000억 오버행 공포…신원근, 변종 블록딜 손놓나[더시그널...",hansbiz.co.kr,,http://www.hansbiz.co.kr/news/articleView.html?idxno=894778
+2026-12-16,20261216,보도,,[모두의 AI 출격] 카톡 안에 AI만 4개로…카카오 톡톡박사 '양날의 검',dealsite.co.kr,,https://dealsite.co.kr/articles/174734
+2026-12-16,20261216,보도,,"카카오뱅크, AI학회서 논문 10편 채택",naeil.com,,https://www.naeil.com/news/read/612611?ref=naver
+2026-12-16,20261216,보도,,"카카오페이, AI 커머스로 결제 영역 확대…카카오톡 대화창서 주문부터...",socialvalue.kr,,https://www.socialvalue.kr/news/view/1065585957200952
+2026-12-16,20261216,보도,,카카오엔터 웹툰 '기프트' 드라마 방영 2주 만에 매출 27배 증가,gamefocus.co.kr,,https://gamefocus.co.kr/detail.php?number=181332
+2026-12-16,20261216,보도,,"카카오, AI 에이전트 연동 플랫폼 '카나나 비즈니스 커넥트' 출범…카톡...",newsworks.co.kr,,https://www.newsworks.co.kr/news/articleView.html?idxno=906958
+2026-12-16,20261216,보도,,"아임웹, 카카오와 AI 에이전트 제휴… 카카오톡서 상품 결제",hansbiz.co.kr,,http://www.hansbiz.co.kr/news/articleView.html?idxno=894896
+2026-12-16,20261216,보도,,"카톡 대화창서 결제까지…카카오페이, AI 커머스 시장 공략",ajunews.com,,https://www.ajunews.com/view/20261216130022968
+2026-12-16,20261216,보도,,"아임웹, 카카오와 AI 에이전트 제휴 · 자사몰 기반 에이전틱 커머스 지...",fashionbiz.co.kr,,https://www.fashionbiz.co.kr/article/231910
+2026-12-16,20261216,보도,,"카톡서 묻고 고르고 결제까지…카카오, 14개사와 AI 쇼핑 시동",newsis.com,,https://n.news.naver.com/mnews/article/003/0014387084?sid=105
+2026-12-16,20261216,보도,,"카카오 인적분할 '운명의 날'…거래소, 카카오AI 재상장 심의",news.einfomax.co.kr,,https://news.einfomax.co.kr/news/articleView.html?idxno=4449896
+2026-12-16,20261216,보도,,"아임웹, 카카오와 AI 에이전트 제휴 체결",cstimes.com,,https://www.cstimes.com/news/articleView.html?idxno=732165
+2026-12-16,20261216,보도,,"카카오뱅크, 글로벌 AI 학회 논문 10편 채택…금융 AI 안전성·신뢰성 연...",polinews.co.kr,,https://www.polinews.co.kr/news/articleView.html?idxno=750876
+2026-12-16,20261216,보도,,"아임웹, 카카오와 AI 에이전트 제휴",apparelnews.co.kr,,http://www.apparelnews.co.kr/news/news_view/?idx=229684
+2026-12-16,20261216,보도,,"카카오, AI 에이전트 연동 플랫폼 '카나나 비즈니스 커넥트' 출시",newsdream.kr,,http://www.newsdream.kr/news/articleView.html?idxno=124546
+2026-12-16,20261216,보도,,"AI가 추천한 상품, 카톡에서 바로 산다…카카오페이, 카나나 결제 연동",popcornnews.net,,http://www.popcornnews.net/news/articleView.html?idxno=144386
+2026-12-16,20261216,보도,,"스승의날 영어연구소, '10년간 교육자료 무료 나눔' 카카오비즈니스 우...",kdpress.co.kr,,https://www.kdpress.co.kr/news/articleView.html?idxno=210372
+2026-12-16,20261216,보도,,"카카오게임즈, 연말 맞아 '도깨비의세계' 대규모 업데이트",newscape.co.kr,,http://www.newscape.co.kr/news/articleView.html?idxno=126593
+2026-12-16,20261216,보도,,사진 설명 찾고 알림 한눈에…카카오톡 업데이트 무엇이 달라졌나,financialpost.co.kr,,https://www.financialpost.co.kr/news/articleView.html?idxno=307121
+2026-12-16,20261216,보도,,"영어 자료 무료 나눔 10년…스승의날 영어연구소, 카카오 채널 임팩트상",thepublic.kr,,https://www.thepublic.kr/news/articleView.html?idxno=331801
+2026-12-16,20261216,보도,,"카카오톡, 외부 쇼핑몰 개방…오픈 쇼핑으로 네이버·쿠팡에 도전장",thelec.kr,,https://www.thelec.kr/news/articleView.html?idxno=66917
+2026-12-16,20261216,보도,,"티머니, 양의 해 맞아 '카카오프렌즈 춘식이' 교통카드 출시",breaknews.com,,http://www.breaknews.com/1260645
+2026-12-16,20261216,보도,,"카카오, 카카오톡 11차 업데이트…사진·동영상 검색부터 프로필 관리까...",e-science.co.kr,,https://www.e-science.co.kr/news/articleView.html?idxno=142395
+2026-12-16,20261216,보도,,"카카오페이, 카카오 '카나나 비즈니스 커넥트'에 결제 서비스 제공",it-b.co.kr,,https://www.it-b.co.kr/news/articleView.html?idxno=91155
+2026-12-16,20261216,보도,,"아임웹, 카카오톡 채널을 AI 판매 창구로 넓힌다",econovill.com,,https://www.econovill.com/news/articleView.html?idxno=761075
+2026-12-16,20261216,보도,,"카카오페이, 카카오 AI 에이전트에 결제 서비스 연동",digitalchosun.dizzo.com,,http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/16/2026121680087.html
+2026-12-16,20261216,보도,,"카카오 2만9650원, 3만원 아래…인베스트먼트 합병 일정 점검",job-post.co.kr,,https://www.job-post.co.kr/news/articleView.html?idxno=245621
+2026-12-16,20261216,보도,,"카카오페이 ""카톡 대화창에서 상품 추천받고 결제까지 끝낸다""",econovill.com,,https://www.econovill.com/news/articleView.html?idxno=761080
+2026-12-16,20261216,보도,,"카카오뱅크, 국제 AI 학회 논문 10편 채택…6편은 안전·신뢰성 연구",cstimes.com,,https://www.cstimes.com/news/articleView.html?idxno=732209
+2026-12-16,20261216,보도,,카카오페이 장중 4만2600원 찍고 3만6450원…전일 대비 6.66% 하락,job-post.co.kr,,https://www.job-post.co.kr/news/articleView.html?idxno=245628
+2026-12-16,20261216,보도,,"카카오엔터프라이즈, '국내 클라우드 우수 기업 공모' 과기부 장관상 수...",etnews.com,,https://n.news.naver.com/mnews/article/030/0003497601?sid=105
+2026-12-16,20261216,보도,,"아임웹, 카카오와 AI 에이전트 제휴…자사몰 기반 에이전틱 커머스 확대",newspim.com,,https://www.newspim.com/news/view/20261216000749
+2026-12-16,20261216,보도,,"카카오게임즈 'POE 2', 소통과 무료화로 깬 얼리 액세스 징크스",gamevu.co.kr,,https://www.gamevu.co.kr/news/articleView.html?idxno=63264
+2026-12-16,20261216,보도,,"카카오페이손보, 올해의 CIO상 수상…AI로 보험금 청구 간소화",ftoday.co.kr,,http://www.ftoday.co.kr/news/articleView.html?idxno=372183
+2026-12-16,20261216,보도,,"카카오페이, AI 상담 뒤 대화창서 결제…카나나 플랫폼 연동",joongangenews.com,,https://www.joongangenews.com/news/articleView.html?idxno=571498
+2026-12-16,20261216,보도,,"아임웹, 카카오 AI 에이전트 '카나나 비즈니스 커넥트' 파트너사로 참여",it-b.co.kr,,https://www.it-b.co.kr/news/articleView.html?idxno=91156
+2026-12-16,20261216,보도,,무료 AI 경쟁 뛰어든 SKT·KT·카카오…돈은 어떻게 벌까,theviewers.co.kr,,https://theviewers.co.kr/View.aspx?No=4360715
+2026-12-16,20261216,보도,,"아임웹, 카카오와 ‘AI 에이전트’ 제휴…카카오톡 채널 내 쇼핑 기능 연...",sentv.co.kr,,https://www.sentv.co.kr/article/view/sentv202612160128
+2026-12-16,20261216,보도,,"카카오페이손해보험, 올해의 CIO상 금융 부문 수상…AI 보험 혁신 성과",megaeconomy.co.kr,,https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065589304514240
+2026-12-16,20261216,보도,,카카오게임즈 도깨비의세계 연말 대규모 업데이트,gamemeca.com,,https://n.news.naver.com/mnews/article/356/0000089252?sid=105
+2026-12-16,20261216,보도,,VC와 첫 맞손 네이버페이·AI 대화창에 결제 심은 카카오페이 [핀테크 톡...,m-i.kr,,https://www.m-i.kr/news/articleView.html?idxno=2031769
+2026-12-16,20261216,보도,,"12월 16일 카카오뱅크 AI 이모지 퀴즈, 낮 12시 정답은 ‘정박’",vegannews.co.kr,,https://www.vegannews.co.kr/news/article.html?no=423407
+2026-12-16,20261216,보도,,"카카오뱅크, AI 논문 10편 국제학회 채택…6편은 공격 방어·환각 탐지",ftoday.co.kr,,http://www.ftoday.co.kr/news/articleView.html?idxno=372196
+2026-12-16,20261216,보도,,카카오게임즈 아키에이지 워 징조의 틈 업데이트,gamemeca.com,,https://m.sports.naver.com/esports/article/356/0000089253
+2026-12-16,20261216,보도,,김우빈 드라마 터지자 '27배' 껑충…카카오 웹툰도 '홈런',hankyung.com,,https://n.news.naver.com/mnews/article/015/0005366373?sid=103
+2026-12-16,20261216,보도,,"아임웹, 카카오와 AI 에이전트 제휴…자사몰 연동 'AI 쇼핑' 지원",enewstoday.co.kr,,http://www.enewstoday.co.kr/news/articleView.html?idxno=2505075
+2026-12-16,20261216,보도,,"민원 829% 폭증에도 소비자보호 뒷전…신호철號 카카오페이증권, 예견된...",news.tf.co.kr,,https://n.news.naver.com/mnews/article/629/0000562291?sid=101
+2026-12-16,20261216,보도,,"카오페이, 카카오 AI 에이전트에 결제 서비스 연동…대화형 커머스 확대",lcnews.co.kr,,https://www.lcnews.co.kr/news/articleView.html?idxno=213193
+2026-12-16,20261216,보도,,"카카오페이, AI 플랫폼에 결제 연동…대화형 쇼핑 지원",pointdaily.co.kr,,https://www.pointdaily.co.kr/news/articleView.html?idxno=330250
+2026-12-16,20261216,보도,,"카카오게임즈 15.78% 급락, 장중 1만810원까지",job-post.co.kr,,https://www.job-post.co.kr/news/articleView.html?idxno=245679
+2026-12-16,20261216,보도,,"아임웹·카카오, AI 에이전트 제휴... 카톡서 자사몰 상품 판매",ditoday.com,,https://ditoday.com/%ec%95%84%ec%9e%84%ec%9b%b9%c2%b7%ec%b9%b4%ec%b9%b4%ec%98%a4-ai-%ec%97%90%ec%9d%b4%ec%a0%84%ed%8a%b8-%ec%a0%9c%ed%9c%b4-%ec%b9%b4%ed%86%a1%ec%84%9c-%ec%9e%90%ec%82%ac%eb%aa%b0-%ec%83%81%ed%92%88/
+2026-12-16,20261216,보도,,"아임웹·카카오, AI 에이전트 분야 협력…자사몰 기반 에이전틱 커머스...",segyebiz.com,,http://www.segyebiz.com/newsView/20261216511810?OutUrl=naver
+2026-12-16,20261216,보도,,"[G-IT템+] 신작 키우고 장수 게임 지키고..카카오게임즈, MMORPG 집중 관리",kpenews.com,,https://kpenews.com/View.aspx?No=4361153
+2026-12-16,20261216,보도,,"카카오, AI 에이전트 플랫폼 ‘카나나 비즈니스 커넥트’ 출시",theviewers.co.kr,,https://theviewers.co.kr/View.aspx?No=4361157
+2026-12-16,20261216,보도,,"카카오페이, AI 에이전트와 결제 연결…카톡 대화창에서 상품 추천부터...",e-science.co.kr,,https://www.e-science.co.kr/news/articleView.html?idxno=142411
+2026-12-16,20261216,보도,,"카카오뱅크, 글로벌 AI 학회서 논문 10편 채택…금융 AI 보안·신뢰성 연...",e-science.co.kr,,https://www.e-science.co.kr/news/articleView.html?idxno=142406
+2026-12-16,20261216,보도,,"카카오뱅크, 올해 국제 AI 학회서 논문 10편 기염",financialpost.co.kr,,https://www.financialpost.co.kr/news/articleView.html?idxno=307153
+2026-12-16,20261216,보도,,"카카오게임즈, '오딘' 신규 클래스 '듀얼 슈터' 업데이트…PvP 특화 원거...",newsquest.co.kr,,https://www.newsquest.co.kr/news/articleView.html?idxno=307245
+2026-12-16,20261216,보도,,"카카오게임즈, 모바일 넘어 PC·콘솔로 승부수…2027년 실적 반등 노린다",polinews.co.kr,,https://www.polinews.co.kr/news/articleView.html?idxno=750898
+2026-12-16,20261216,보도,,"카카오페이손보 김희준 기술부문장, '올해의 CIO상' 금융 부문 수상",thepublic.kr,,https://www.thepublic.kr/news/articleView.html?idxno=331796
+2026-12-16,20261216,보도,,"카카오페이, '카나나 비즈니스 커넥트' 결제 연동…AI 커머스 확대",thepublic.kr,,https://www.thepublic.kr/news/articleView.html?idxno=331793
+2026-12-16,20261216,보도,,"카카오, AI 에이전트 연동 플랫폼 '카나나 비즈니스 커넥트' 선봬...11월...",thebigdata.co.kr,,https://www.thebigdata.co.kr/view.php?ud=202612161405132467d0a8833aad_23
+2026-12-16,20261216,보도,,"카카오, 한국형 AI 커머스 연동 규격 개발…GS샵·요기요 등 14개사와 협...",etnews.com,,https://n.news.naver.com/mnews/article/030/0003497635?sid=101
+2026-12-16,20261216,보도,,"""카카오게임즈 주가급락, 경영진 자본 배분정책 불신""",junggi.co.kr,,https://www.junggi.co.kr/news/articleView.html?idxno=38928
+2026-12-16,20261216,보도,,"[금융권 이모저모]카카오페이, 카카오톡 AI 상담부터 결제까지 지원 外",businessplus.kr,,https://www.businessplus.kr/news/articleView.html?idxno=121561
+2026-12-16,20261216,보도,,"카카오, ‘카나나 비즈니스 커넥트’ 공개…“쇼핑몰 연동하면 AI가 응...",biz.heraldcorp.com,,https://n.news.naver.com/mnews/article/016/0002737879?sid=105
+2026-12-16,20261216,보도,,연동 한 번이면 카카오 AI 에이전트가 우수수…'카나나 비즈니스 커넥트...,mt.co.kr,,https://n.news.naver.com/mnews/article/008/0005456176?sid=105
+2026-12-16,20261216,보도,,카카오게임즈 오딘 듀얼 슈터로 PvP 판 흔든다,econovill.com,,https://www.econovill.com/news/articleView.html?idxno=761094
+2026-12-16,20261216,보도,,"아임웹, 카카오와 AI 에이전트 제휴…자사몰 기반 커머스 채널 확대",itbiznews.com,,https://www.itbiznews.com/news/articleView.html?idxno=234985
+2026-12-16,20261216,보도,,"카카오페이, 카카오 AI 쇼핑에 결제 붙인다…대화형 커머스 확대",g-enews.com,,https://www.g-enews.com/view.php?ud=202612161422239047cd0bfacc1c_1
+2026-12-16,20261216,보도,,"카카오, 14개 사업자와 AI 에이전트 연동 맞손",news1.kr,,https://n.news.naver.com/mnews/article/421/0009348615?sid=105
+2026-12-16,20261216,보도,,"카카오, AI 에이전트 연동 플랫폼 '카나나 비즈니스 커넥트' 출시…14개...",widedaily.com,,https://www.widedaily.com/news/articleView.html?idxno=306516
+2026-12-16,20261216,보도,,"카카오톡, 11차 정기 업데이트…사진·동영상 설명 검색 기능 추가",pinpointnews.co.kr,,https://www.pinpointnews.co.kr/news/articleView.html?idxno=514656
+2026-12-16,20261216,보도,,"카카오, 사업자용 AI 에이전트 플랫폼 '카나나 비즈니스 커넥트' 출시",aitimes.com,,https://www.aitimes.com/news/articleView.html?idxno=218508
+2026-12-16,20261216,보도,,"보험금 지급까지 단 1초…카카오페이손보, AI 혁신 통했다",joseilbo.com,,https://n.news.naver.com/mnews/article/123/0002396306?sid=101
+2026-12-16,20261216,보도,,"카카오페이, 카카오 AI 에이전트 플랫폼에 결제 연동…상품 추천부터 결...",ftoday.co.kr,,http://www.ftoday.co.kr/news/articleView.html?idxno=372200
+2026-12-16,20261216,보도,,"카카오페이손보, 디지털 보험 혁신…'올해의 CIO상' 수상",lcnews.co.kr,,https://www.lcnews.co.kr/news/articleView.html?idxno=213201
+2026-12-16,20261216,보도,,"카카오엔터프라이즈, ‘클라우드 우수 기업 공모’ 과기부 장관상",biz.heraldcorp.com,,https://n.news.naver.com/mnews/article/016/0002737894?sid=105
+2026-12-16,20261216,보도,,"카카오 채팅방에서 주문·결제 끝낸다 ""한 번 연동으로 AI 에이전트 활용...",econovill.com,,https://www.econovill.com/news/articleView.html?idxno=761082
+2026-12-16,20261216,보도,,파트너사에 AI에이전트 제공…카카오 연동플랫폼 공개,smedaily.co.kr,,http://www.smedaily.co.kr/news/articleView.html?idxno=367615
+2026-12-16,20261216,보도,,"카카오페이, '카나나 비즈니스 커넥트' 결제 서비스 제공… AI 상담부터...",s-journal.co.kr,,https://www.s-journal.co.kr/news/articleView.html?idxno=46439
+2026-12-16,20261216,보도,,"카카오, AI 상담부터 주문·결제까지…'카나나 비즈니스 커넥트' 출시",digitaltoday.co.kr,,https://www.digitaltoday.co.kr/news/articleView.html?idxno=723043
+2026-12-16,20261216,보도,,"카카오페이, 카나나 비즈니스 커넥트 결제 연동…AI 커머스 확대",megaeconomy.co.kr,,https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065590120921915
+2026-12-16,20261216,보도,,"카카오엔터 '기프트', 드라마 인기에 원작 웹툰 매출 27배 증가",news.bbsi.co.kr,,https://news.bbsi.co.kr/news/articleView.html?idxno=4125249
+2026-12-16,20261216,보도,,"카톡 대화창이 쇼핑몰로…카카오페이, AI 결제 연동",view.asiae.co.kr,,https://n.news.naver.com/mnews/article/277/0005857338?sid=101
+2026-12-16,20261216,보도,,카톡서 상품 추천·결제까지…카카오 AI에이전트 플랫폼 출시,yna.co.kr,,https://n.news.naver.com/mnews/article/001/0016503094?sid=101
+2026-12-16,20261216,보도,,"카카오톡, '조용히 업데이트' 기능 도입…프로필 변경 알림 노출 선택 ...",job-post.co.kr,,https://www.job-post.co.kr/news/articleView.html?idxno=245740
+2026-12-16,20261216,보도,,[보험브리핑]DB손보·카카오페이손보·푸본현대생명·교보생명,metroseoul.co.kr,,https://www.metroseoul.co.kr/article/20261216500772
+2026-12-16,20261216,보도,,12월 16일 카카오뱅크 OX 퀴즈 정답은 ‘X’,vegannews.co.kr,,https://www.vegannews.co.kr/news/article.html?no=423442
+2026-12-16,20261216,보도,,"카카오페이 ""알리페이 정보전송 과징금 130억, 부당한 중복제재"" [법정워...",newswatch.kr,,http://www.newswatch.kr/news/articleView.html?idxno=82378
+2026-12-16,20261216,보도,,"카카오, 사업자용 AI 연동 플랫폼 출시…톡 상담부터 주문·결제까지",dailian.co.kr,,https://n.news.naver.com/mnews/article/119/0003167169?sid=105
+2026-12-16,20261216,보도,,[더밸류 브리핑] 오늘의 손해보험사 소식...DB손해보험·카카오페이손해...,thevaluenews.co.kr,,http://www.thevaluenews.co.kr/news/view.php?idx=204442
+2026-12-16,20261216,보도,,"카카오뱅크, 글로벌 AI 학회 논문 10편 채택… 금융 AI 안전성·신뢰성 ...",s-journal.co.kr,,https://www.s-journal.co.kr/news/articleView.html?idxno=46425
+2026-12-16,20261216,보도,,[더밸류 브리핑] 오늘의 은행 소식...BNK부산은행·카카오뱅크·케이뱅크,thevaluenews.co.kr,,http://www.thevaluenews.co.kr/news/view.php?idx=204437
+2026-12-16,20261216,보도,,"아임웹, 카카오 '카나나 비즈니스 커넥트' 참여…AI 기반 쇼핑 서비스 연...",epnc.co.kr,,https://www.epnc.co.kr/news/articleView.html?idxno=411330
+2026-12-16,20261216,보도,,"카카오, 카톡서 AI 상품 추천부터 결제까지···커머스 생태계 확장",finomy.com,,http://www.finomy.com/news/articleView.html?idxno=270168
+2026-12-16,20261216,보도,,12월 16일 카카오페이 퀴즈타임 정답은 ‘46108’,vegannews.co.kr,,https://www.vegannews.co.kr/news/article.html?no=423446
+2026-12-16,20261216,보도,,"카카오페이, 카카오 AI 플랫폼에 결제 서비스 연동…대화창서 구매까지",hansbiz.co.kr,,http://www.hansbiz.co.kr/news/articleView.html?idxno=895001
+2026-12-16,20261216,보도,,"AI 에이전트로 상담부터 결제까지…카카오, '카나나 비즈니스 커넥트' ...",m-i.kr,,https://www.m-i.kr/news/articleView.html?idxno=2031892
+2026-12-16,20261216,보도,,김우빈 '기프트' 인기에…카카오 웹툰 매출 27배 '홈런',mt.co.kr,,https://n.news.naver.com/mnews/article/008/0005456224?sid=105
+2026-12-16,20261216,보도,,"카카오 '카나나 비즈니스 커넥트' 공개, AI 에이전트로 카톡 내 주문·결...",businesspost.co.kr,,https://www.businesspost.co.kr/BP?command=article_view&num=454610
+2026-12-16,20261216,보도,,"카카오게임즈 '오딘', 신규 클래스 '듀얼 슈터' 추가...서비스 2000일 이...",ppss.kr,,https://www.ppss.kr/news/articleView.html?idxno=326962
+2026-12-16,20261216,보도,,"스승의날 영어연구소, 카카오비즈니스 베스트 어워즈 채널 임팩트 부문...",thebilliards.kr,,https://www.thebilliards.kr/news/articleView.html?idxno=32800
+2026-12-16,20261216,보도,,"혁신 외친 카카오페이·토스증권, 소비자 보호는 '총체적 부실'…금감원...",newsroad.co.kr,,http://www.newsroad.co.kr/news/articleView.html?idxno=69657
+2026-12-16,20261216,보도,,"군산의료원, 카카오톡 '케어챗'…예약부터 보험 청구까지",newsis.com,,https://n.news.naver.com/mnews/article/003/0014387594?sid=102
+2026-12-16,20261216,보도,,"카카오, AI가 상품 추천부터 주문까지…카카오페이 결제 연동으로 커머...",joongangenews.com,,https://www.joongangenews.com/news/articleView.html?idxno=571513
+2026-12-16,20261216,보도,,"카카오페이, 카나나 비즈니스 커넥트 결제·정산 맡는다",newspost.kr,,https://www.newspost.kr/news/articleView.html?idxno=228549
+2026-12-16,20261216,보도,,"군산의료원, 카카오톡으로 진료예약부터 보험 청구까지",jeollailbo.com,,http://www.jeollailbo.com/news/articleView.html?idxno=820029
+2026-12-16,20261216,보도,,"카카오게임즈 '도깨비의세계', 연말 대규모 업데이트…'도깨비 총회' 도...",ppss.kr,,https://www.ppss.kr/news/articleView.html?idxno=326966
+2026-12-16,20261216,보도,,"AI가 상품 추천하고 고객이 결제 승인…카카오페이, AI 결제 영역 확대",financialpost.co.kr,,https://www.financialpost.co.kr/news/articleView.html?idxno=307179
+2026-12-16,20261216,보도,,"김태환 카카오게임즈 대표, 자본잠식 '라인게임즈'에 왜 베팅하나",insightkorea.co.kr,,https://www.insightkorea.co.kr/news/articleView.html?idxno=261515
+2026-12-16,20261216,보도,,"카카오, 카카오톡 11차 업데이트…대화·친구 관리 편의성 높여",thefirstmedia.net,,http://www.thefirstmedia.net/news/articleView.html?idxno=216604
+2026-12-16,20261216,보도,,"카카오, 상품 추천부터 결제까지 카톡에서…AI 커머스 사업 본격화",thefirstmedia.net,,http://www.thefirstmedia.net/news/articleView.html?idxno=216622
+2026-12-16,20261216,보도,,"‘뮤즈’ 이어 ‘카나나’까지…카카오페이, 내·외부 AI 결제망 동시 선...",zdnet.co.kr,,https://n.news.naver.com/mnews/article/092/0002449825?sid=105
+2026-12-16,20261216,보도,,"아임웹, 카카오톡을 브랜드의 AI 판매 채널로…카카오와 에이전틱 커머...",venturesquare.net,,https://www.venturesquare.net/1137708/
+2026-12-16,20261216,보도,,사진·영상 설명 검색에 오픈채팅 닉네임 중복 방지… 카카오톡 v26.11.0...,gamefocus.co.kr,,https://gamefocus.co.kr/detail.php?number=181337
+2026-12-16,20261216,보도,,"군산의료원, 카카오톡으로 진료예약·실손보험 청구까지 가능",jeonmin.co.kr,,http://www.jeonmin.co.kr/news/articleView.html?idxno=452407
+2026-12-16,20261216,보도,,"카카오뱅크, 금융 AI 기술 경쟁력 높인다…국제학회서 논문 10편 채택",newsis.com,,https://n.news.naver.com/mnews/article/003/0014387663?sid=101
+2026-12-16,20261216,보도,,"왓챠 품은 OTT 검색 스타트업 키노라이츠, 카카오벤처스 등서 시리즈B 투...",platum.kr,,https://platum.kr/archives/301064
+2026-12-16,20261216,보도,,강화 최대 100강 확장·'장비 환원' 도입… 카카오게임즈 '도깨비의세계...,gamefocus.co.kr,,https://gamefocus.co.kr/detail.php?number=181347
+2026-12-16,20261216,보도,,"메타 AI 에이전트 '뮤즈', 국내 쇼핑 결제는 카카오페이로…며칠 내 적...",platum.kr,,https://platum.kr/archives/301204
+2026-12-16,20261216,보도,,"카카오페이, 메타 이어 카나나까지…AI 결제 생태계 확장",economist.co.kr,,https://n.news.naver.com/mnews/article/243/0000107261?sid=105
+2026-12-16,20261216,보도,,"아임웹, 카카오와 AI 에이전트 협력...브랜드 카카오톡 채널 ‘AI 매장’...",globalepic.co.kr,,https://www.globalepic.co.kr/view.php?ud=2026121613144861689aeda69934_29
+2026-12-16,20261216,보도,,네이버 '버드' vs 카카오 '카나나'… AI 에이전트 경쟁 본격화,newscj.com,,https://www.newscj.com/news/articleView.html?idxno=3458072
+2026-12-16,20261216,보도,,"카카오게임즈 '아키에이지 워', 보스 중심 유니버스 던전 '징조의 틈' 추...",sportschosun.com,,https://n.news.naver.com/mnews/article/076/0004475676?sid=105
+2026-12-16,20261216,보도,,"카카오게임즈 '도깨비의세계', 연말 맞이 대규모 업데이트…게임 속 대...",zdnet.co.kr,,https://n.news.naver.com/mnews/article/092/0002449834?sid=105
+2026-12-16,20261216,보도,,"AI로 상품 추천부터 결제까지...카카오, '카나나 비즈니스 커넥트' 출시",pinpointnews.co.kr,,https://www.pinpointnews.co.kr/news/articleView.html?idxno=514786
+2026-12-16,20261216,보도,,[오늘의 은행] 우리은행·카카오뱅크·신한은행·BNK경남은행,financialreview.co.kr,,http://www.financialreview.co.kr/news/articleView.html?idxno=47200
+2026-12-16,20261216,보도,,"카카오뱅크, 글로벌 AI 학회서 논문 10편 채택",pointdaily.co.kr,,https://www.pointdaily.co.kr/news/articleView.html?idxno=330274
+2026-12-16,20261216,보도,,"자사몰 접속 없이 카톡서 쇼핑 끝…아임웹, 카카오 AI 에이전트 연동",ddaily.co.kr,,https://n.news.naver.com/mnews/article/138/0002252344?sid=101
+2026-12-16,20261216,보도,,"카카오, 에이전틱 커머스 시동...GS25·아디다스 등 14개사와 첫발",dizzotv.com,,https://www.dizzotv.com/site/data/html_dir/2026/12/16/2026121680143.html
+2026-12-16,20261216,보도,,"메타 AI 에이전트 '뮤즈', 카카오페이 연동...추천부터 구매까지 연결",dizzotv.com,,https://www.dizzotv.com/site/data/html_dir/2026/12/16/2026121680125.html
+2026-12-16,20261216,보도,,"카카오, 사업자용 AI 에이전트 플랫폼 출시…주문·결제까지 지원",newsway.co.kr,,https://www.newsway.co.kr/news/view?ud=2026121616045468232
+2026-12-16,20261216,보도,,"카카오뱅크, 2026년 글로벌 AI 학회서 연구 논문 10편 채택",asiaa.co.kr,,https://www.asiaa.co.kr/news/articleView.html?idxno=276406
+2026-12-16,20261216,보도,,"""말만 하는 AI vs 일하는 AI""…카카오뱅크, 'AI 에이전트' 격차 벌린다",wolyo.co.kr,,https://www.wolyo.co.kr/news/articleView.html?idxno=322252
+2026-12-16,20261216,보도,,"""AI 개발 없이 바로 장사""…카카오, 사업자용 에이전트 플랫폼 출시",edaily.co.kr,,https://n.news.naver.com/mnews/article/018/0006426465?sid=105
+2026-12-16,20261216,보도,,"카카오뱅크, '틀리고 뚫리는' 금융 AI 파고들어 국제학회 논문 10편 채택",greened.kr,,https://www.greened.kr/news/articleView.html?idxno=357632
+2026-12-16,20261216,보도,,"카카오, 사업자 위한 AI 비서 연동 플랫폼 출시",news.bizwatch.co.kr,,https://n.news.naver.com/mnews/article/648/0000053578?sid=105
+2026-12-16,20261216,보도,,"[게임 Pick] 카카오게임즈, '오딘'·'도깨비의세계'·'아키에이지 워'…...",lcnews.co.kr,,https://www.lcnews.co.kr/news/articleView.html?idxno=213215
+2026-12-16,20261216,보도,,"[게임스토커] '경영권 변경 기대' 위메이드맥스↑, '주가 조정' 카카오게...",khgames.co.kr,,https://www.khgames.co.kr/news/articleView.html?idxno=311463
+2026-12-16,20261216,보도,,"카카오뱅크, 올해 글로벌 AI 학회서 논문 10편 채택…보안·신뢰성 연구...",widedaily.com,,https://www.widedaily.com/news/articleView.html?idxno=306541
+2026-12-16,20261216,보도,,"AI 에이전트가 상담부터 추천·결제까지 한 번에…카카오, ‘카나나 비...",metroseoul.co.kr,,https://www.metroseoul.co.kr/article/20261216500939
+2026-12-16,20261216,보도,,"카카오, 검색·클릭에서 대화·주문으로…AI 에이전트가 바꾸는 온라인...",e-science.co.kr,,https://www.e-science.co.kr/news/articleView.html?idxno=142454
+2026-12-16,20261216,보도,,"카카오, 사업자용 AI 연동 플랫폼 출시…GS25·요기요 14개사 협업",etoday.co.kr,,https://www.etoday.co.kr/news/view/2661823
+2026-12-16,20261216,보도,,"""보험금 지급까지 단 1초""···카카오페이손보, '올해의 CIO상' 수상",fnnews.com,,https://n.news.naver.com/mnews/article/014/0005620289?sid=101
+2026-12-16,20261216,보도,,"카카오그룹, ‘지속 가능한 지역 상생’ 확장…지역의 발견부터 재방문...",kmib.co.kr,,https://n.news.naver.com/mnews/article/005/0001891659?sid=101
+2026-12-16,20261216,보도,,"카카오뱅크, 글로벌 AI 학회서 인정받았다...논문 10편 채택",fnnews.com,,https://n.news.naver.com/mnews/article/014/0005620295?sid=101
+2026-12-16,20261216,보도,,"카카오게임즈, 라인게임즈에 269억 투입···지배구조는 라인야후에",seoulfn.com,,https://www.seoulfn.com/news/articleView.html?idxno=646005
+2026-12-16,20261216,보도,,[콘텐츠 NOW] 카카오엔터ㆍSOOP,dnews.co.kr,,https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612161625319630654
+2026-12-16,20261216,보도,,[테크 NOW] 네이버ㆍ카카오ㆍNHN링크,dnews.co.kr,,https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612161630134760656
+2026-12-16,20261216,보도,,[업앤다운]게임주 하락…위메이드맥스↑·카카오게임즈↓,nspna.com,,https://www.nspna.com/news/?mode=view&newsid=840933
+2026-12-16,20261216,보도,,"부산교육청, 홍보캐릭터 '부션' 카카오톡 이모티콘 무료 배포",gukjenews.com,,https://www.gukjenews.com/news/articleView.html?idxno=3784148
+2026-12-16,20261216,보도,,"카카오게임즈 ‘오딘’, 로그 신규 전직 ‘듀얼 슈터’ 등장",mk.co.kr,,https://n.news.naver.com/mnews/article/009/0005778755?sid=105
+2026-12-16,20261216,보도,,'피클' 하루 이용자 120만명 돌파…네이버·카카오부터 빅테크까지 AI 비...,thepublic.kr,,https://www.thepublic.kr/news/articleView.html?idxno=331865
+2026-12-16,20261216,보도,,드라마 흥행에 원작도 인기…카카오엔터 웹툰 ‘기프트’ 매출 27배 뛰어,biz.chosun.com,,https://n.news.naver.com/mnews/article/366/0001212151?sid=105
+2026-12-16,20261216,보도,,[더밸류 브리핑] 오늘의 금융계 소식...한화생명·교보생명·카카오페이,thevaluenews.co.kr,,http://www.thevaluenews.co.kr/news/view.php?idx=204470
+2026-12-16,20261216,보도,,"[마켓H] 카카오게임즈, 라인게임즈에 269억 투자…주주 우려 확산",hansbiz.co.kr,,http://www.hansbiz.co.kr/news/articleView.html?idxno=895050
+2026-12-16,20261216,보도,,"카카오톡, 사진·동영상 검색부터 프로필까지 개편…AI 서비스도 강화",joongangenews.com,,https://www.joongangenews.com/news/articleView.html?idxno=571401
+2026-12-16,20261216,보도,,[게임월드] 크래프톤ㆍ스마일게이트ㆍ엔씨ㆍ넷마블ㆍ펄어비스ㆍ카카오...,dnews.co.kr,,https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612161656189930665
+2026-12-16,20261216,보도,,"상품 추천부터 주문까지…카카오, AI 에이전트 연동 플랫폼 출시",view.asiae.co.kr,,https://n.news.naver.com/mnews/article/277/0005857409?sid=105
+2026-12-16,20261216,보도,,"카카오, AI 에이전트로 상품 추천부터 결제까지 지원…'카나나 비즈니스...",news.bbsi.co.kr,,https://news.bbsi.co.kr/news/articleView.html?idxno=4125339
+2026-12-16,20261216,보도,,"카카오페이, 카카오 AI 에이전트에 결제 서비스 연동",industrynews.co.kr,,https://www.industrynews.co.kr/news/articleView.html?idxno=91644
+2026-12-16,20261216,보도,,"카카오, 카카오톡 11차 정기 업데이트···편의성·이용경험 개선",ziksir.com,,https://www.ziksir.com/news/articleView.html?idxno=157238
+2026-12-16,20261216,보도,,"카카오, AI 에이전트 연동 플랫폼 ‘카나나 비즈니스 커넥트’ 출시",ditoday.com,,https://ditoday.com/%ec%b9%b4%ec%b9%b4%ec%98%a4-ai-%ec%97%90%ec%9d%b4%ec%a0%84%ed%8a%b8-%ec%97%b0%eb%8f%99-%ed%94%8c%eb%9e%ab%ed%8f%bc-%ec%b9%b4%eb%82%98%eb%82%98-%eb%b9%84%ec%a6%88%eb%8b%88%ec%8a%a4-%ec%bb%a4/
+2026-12-16,20261216,보도,,비트코인 폭락에 흔들리는 두나무…네이버·투자사 동반 타격 속 카카오...,ilyo.co.kr,,https://ilyo.co.kr/?ac=article_view&entry_id=514110
+2026-12-16,20261216,보도,,"카카오, '카나나 비즈니스 커넥트' 출시…AI 에이전트로 상담부터 결제...",epnc.co.kr,,https://www.epnc.co.kr/news/articleView.html?idxno=411342
+2026-12-16,20261216,보도,,"카카오, 모든 사업자 위한 AI 에이전트 플랫폼 출범",getnews.co.kr,,https://www.getnews.co.kr/news/articleView.html?idxno=890987
+2026-12-16,20261216,보도,,카카오게임즈 주가 16% 급락 이유는? 라인게임즈 269억 투자에 주주 반발,topstarnews.net,,https://www.topstarnews.net/news/articleView.html?idxno=16302309
+2026-12-16,20261216,보도,,[카카오모빌리티 지배력 재편] 첫 배당 문턱…FI 회수 대안 될까,bloter.net,,https://n.news.naver.com/mnews/article/293/0000094907?sid=105
+2026-12-16,20261216,보도,,"엔씨·컴투스·카카오게임즈·펄어비스, 게임 속 연말 분위기…동문회·...",onews.tv,,https://www.onews.tv/news/articleView.html?idxno=294107
+2026-12-16,20261216,보도,,"카카오, ‘카나나 비즈니스 커넥트’ 공개⋯14개 파트너사와 협력",viva100.com,,https://www.viva100.com/article/20261216501310
+2026-12-16,20261216,보도,,"카카오게임즈 '도깨비의세계', 이용자 의견 나누는 총회 도입…연말 업...",dailian.co.kr,,https://n.news.naver.com/mnews/article/119/0003167269?sid=105
+2026-12-16,20261216,보도,,"아임웹·카카오, 카톡 채널서 AI로 상품 추천·결제 지원",sentv.co.kr,,https://www.sentv.co.kr/article/view/sentv202612160209
+2026-12-16,20261216,보도,,"[카드 뉴스브리핑] 카카오페이, AI 에이전트 결제 서비스 제공",asiatime.co.kr,,https://www.asiatime.co.kr/article/20261216500405
+2026-12-16,20261216,보도,,"카카오, 14개사와 AI 커머스 동맹… 쇼핑·결제 생태계 확장",biztribune.co.kr,,http://www.biztribune.co.kr/news/articleView.html?idxno=364495
+2026-12-16,20261216,보도,,"카카오페이손보, '올해의 CIO상' 금융 부문 수상…AI로 보험금 청구 간소...",daily.hankooki.com,,https://daily.hankooki.com/news/articleView.html?idxno=1436238
+2026-12-16,20261216,보도,,"카카오뱅크, 올해 글로벌 AI 학회 논문 10편 채택",kfenews.co.kr,,https://www.kfenews.co.kr/news/articleView.html?idxno=670179
+2026-12-16,20261216,보도,,"카카오뱅크, 수수료 면제로 저변 확대…누적 혜택 1.5조",sentv.co.kr,,https://www.sentv.co.kr/article/view/sentv202612160104
+2026-12-16,20261216,보도,,"카톡서 상품 추천부터 결제까지…카카오, AI 커머스 본격화",hansbiz.co.kr,,http://www.hansbiz.co.kr/news/articleView.html?idxno=895071
+2026-12-16,20261216,보도,,"카카오엔터 웹툰 ‘기프트’, 드라마 방영 2주 만에 매출 27배 증가",lawissue.co.kr,,https://www.lawissue.co.kr/view.php?ud=202612161814222874204ead0791_12
+2026-12-16,20261216,보도,,"케이뱅크는 '사장님', 카카오는 '플랫폼', 토스는 '법인'…인뱅 3사 다음...",wikileaks-kr.org,,https://www.wikileaks-kr.org/news/articleView.html?idxno=196431
+2026-12-16,20261216,보도,,배송으로 묶고 AI로 연결… 네이버·카카오페이 결제 경쟁,dt.co.kr,,https://n.news.naver.com/mnews/article/029/0003064907?sid=101
+2026-12-16,20261216,보도,,"오직 보스만 등장하는 3단계 전투! 카카오게임즈 '아키에이지 워', 유니...",gamechosun.co.kr,,https://www.gamechosun.co.kr/webzine/article/view.php?no=229125
+2026-12-16,20261216,보도,,"카카오게임즈 오딘, 신규 전직 듀얼 슈터 추가",gamemeca.com,,https://n.news.naver.com/mnews/article/356/0000089292?sid=105
+2026-12-16,20261216,보도,,"카카오뱅크, 글로벌 AI 학회 논문 10편 채택…안전성·신뢰성 연구 집중",thepublic.kr,,https://www.thepublic.kr/news/articleView.html?idxno=331889
+2026-12-16,20261216,보도,,"카카오뱅크, 글로벌 AI 학회서 논문 10편 채택…금융 AI 경쟁력 강화",thepublic.kr,,https://www.thepublic.kr/news/articleView.html?idxno=331891
+2026-12-16,20261216,보도,,살을 내주고 뼈를 취한다…카카오의 AI 커머스 전략,byline.network,,https://byline.network/?p=9004111222632317
+2026-12-16,20261216,보도,,[게임 NOW] 컴투스·카카오게임즈·크래프톤·엔씨·그라비티·데브시스...,wikileaks-kr.org,,https://www.wikileaks-kr.org/news/articleView.html?idxno=196403
+2026-12-16,20261216,보도,,"카카오페이손해보험, 여행보험금 최단 1초·휴대폰보험금 13초 만에 지급",sisacast.kr,,http://www.sisacast.kr/news/articleView.html?idxno=103277
+2026-12-16,20261216,보도,,[보험 NOW] DB손보·AXA손보·카카오페이손보·한화생명·푸본현대생명·...,wikileaks-kr.org,,https://www.wikileaks-kr.org/news/articleView.html?idxno=196383
+2026-12-16,20261216,보도,,[뱅크 NOW] 신협중앙회·카카오뱅크·케이뱅크,wikileaks-kr.org,,https://www.wikileaks-kr.org/news/articleView.html?idxno=196438
+2026-12-16,20261216,보도,,[핀테크 NOW] 네이버페이·카카오페이·더존비즈온,wikileaks-kr.org,,https://www.wikileaks-kr.org/news/articleView.html?idxno=196439
+2026-12-16,20261216,보도,,사진 찾고 프로필은 몰래 바꾸고…카카오톡 또 달라졌다,hansbiz.co.kr,,http://www.hansbiz.co.kr/news/articleView.html?idxno=895117
+2026-12-16,20261216,보도,,"카카오페이, AI 추천부터 결제까지…카카오톡서 쇼핑 한 번에",dailian.co.kr,,https://n.news.naver.com/mnews/article/119/0003167293?sid=101
+2026-12-16,20261216,보도,,"카카오, 에이전틱 커머스 본격화…상담부터 상품 추천·주문·결제까지...",aitimes.kr,,https://www.aitimes.kr/news/articleView.html?idxno=43269
+2026-12-16,20261216,보도,,드라마 흥행에 웹툰 매출 27배…카카오엔터 '기프트' 돌풍,hansbiz.co.kr,,http://www.hansbiz.co.kr/news/articleView.html?idxno=895099
+2026-12-16,20261216,보도,,"카카오페이, AI 결제 확대…신한투자증권, 퇴직연금 수익률 경쟁력 입증",sateconomy.co.kr,,https://sateconomy.co.kr/news/view/1065591224155701
+2026-12-16,20261216,보도,,"AI 인프라 경쟁력 입증…카카오엔터프라이즈, 과기정통부 장관상",hansbiz.co.kr,,http://www.hansbiz.co.kr/news/articleView.html?idxno=895104
+2026-12-16,20261216,보도,,"[HOT 금융 트렌드] 카카오페이, AI가 상품 추천하면 카카오톡에서 바로...",bizwnews.com,,http://www.bizwnews.com/news/articleView.html?idxno=155466
+2026-12-16,20261216,보도,,"카카오엔터, 드라마 '기프트' 흥행에 원작 웹툰 매출 27배… IP 확장 효...",biztribune.co.kr,,http://www.biztribune.co.kr/news/articleView.html?idxno=364520
+2026-12-16,20261216,보도,,"카카오게임즈 ‘도깨비의세계’, 연말 대규모 업데이트",byline.network,,https://byline.network/?p=9004111222632348
+2026-12-16,20261216,보도,,두 자루의 석궁으로 전장을 제압한다! 카카오게임즈 '오딘: 발할라 라이...,gamechosun.co.kr,,https://www.gamechosun.co.kr/webzine/article/view.php?no=229132
+2026-12-16,20261216,보도,,"카카오뱅크, 올 글로벌 AI 학회서 논문 10편 채택, '안전·신뢰' 집중......",thebigdata.co.kr,,https://www.thebigdata.co.kr/view.php?ud=202612161359301796d0a8833aad_23
+2026-12-16,20261216,보도,,"[법안돋보기] ""AI야, 예약하고 결제해 줘""···네이버·카카오 규제 완...",womaneconomy.co.kr,,https://www.womaneconomy.co.kr/news/articleView.html?idxno=262447
