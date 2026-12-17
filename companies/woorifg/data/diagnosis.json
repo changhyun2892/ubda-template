@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-17 03:24 KST",
+ "built_at": "2026-12-17 23:41 KST",
  "method": "같은 산업 기업 사이 백분위(0~100, 50 = 가운데) · 성향별 가중치는 UBDA가 임의로 정한 기준 · 투자 권유 아님",
  "weights": {
   "stable": {
@@ -79,7 +79,7 @@
   "stable": {
    "label": "안정형",
    "focus": "재무 안정·배당·주가 변동",
-   "score": 46,
+   "score": 49,
    "level": "보통",
    "comment": "주가 변동성(연환산) 38.6%(업종 9곳 중 2위)는 강점, 자기자본비율 6.3%(업종 9곳 중 9위)는 확인할 지점",
    "parts": [
@@ -95,7 +95,7 @@
      "key": "div_yield",
      "label": "배당수익률",
      "weight": 0.25,
-     "score": 50,
+     "score": 62,
      "best": "div_yield",
      "worst": "div_yield"
     },
@@ -161,9 +161,9 @@
   "active": {
    "label": "적극투자형",
    "focus": "성장과 주가 흐름",
-   "score": 43,
+   "score": 39,
    "level": "보통",
-   "comment": "1년 시장 대비 수익률 -14.4%p(업종 9곳 중 3위)는 강점, 영업이익 증가율 -13.6%(업종 9곳 중 9위)는 확인할 지점",
+   "comment": "1년 시장 대비 수익률 -18.7%p(업종 9곳 중 4위)는 강점, 영업이익 증가율 -13.6%(업종 9곳 중 9위)는 확인할 지점",
    "parts": [
     {
      "key": "axis:growth",
@@ -177,7 +177,7 @@
      "key": "ret_1y",
      "label": "1년 시장 대비 수익률",
      "weight": 0.3,
-     "score": 75,
+     "score": 62,
      "best": "ret_1y",
      "worst": "ret_1y"
     },
@@ -302,8 +302,8 @@
   },
   "per": {
    "label": "PER",
-   "value": 6.94,
-   "text": "6.9배",
+   "value": 7.03,
+   "text": "7.0배",
    "pctile": 25,
    "rank": 7,
    "n": 9,
@@ -311,8 +311,8 @@
   },
   "pbr": {
    "label": "PBR",
-   "value": 0.529,
-   "text": "0.53배",
+   "value": 0.536,
+   "text": "0.54배",
    "pctile": 62,
    "rank": 4,
    "n": 9,
@@ -320,16 +320,16 @@
   },
   "div_yield": {
    "label": "배당수익률",
-   "value": 4.78,
-   "text": "4.78%",
-   "pctile": 50,
-   "rank": 5,
+   "value": 4.714,
+   "text": "4.71%",
+   "pctile": 62,
+   "rank": 4,
    "n": 9,
    "higher_better": true
   },
   "vol_1y": {
    "label": "주가 변동성(연환산)",
-   "value": 38.58951882323265,
+   "value": 38.600411586271505,
    "text": "38.6%",
    "pctile": 88,
    "rank": 2,
@@ -347,13 +347,13 @@
   },
   "ret_1y": {
    "label": "1년 시장 대비 수익률",
-   "value": -14.413232914846308,
-   "text": "-14.4%p",
-   "pctile": 75,
-   "rank": 3,
+   "value": -18.653278465479794,
+   "text": "-18.7%p",
+   "pctile": 62,
+   "rank": 4,
    "n": 9,
    "higher_better": true
   }
  },
- "stock_asof": "2026-12-15"
+ "stock_asof": "2026-12-17"
 }

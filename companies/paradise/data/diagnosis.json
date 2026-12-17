@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-17 03:24 KST",
+ "built_at": "2026-12-17 23:41 KST",
  "method": "같은 산업 기업 사이 백분위(0~100, 50 = 가운데) · 성향별 가중치는 UBDA가 임의로 정한 기준 · 투자 권유 아님",
  "weights": {
   "stable": {
@@ -68,7 +68,7 @@
   },
   "value": {
    "label": "가격 매력",
-   "score": 62,
+   "score": 68,
    "factors": [
     "per",
     "pbr"
@@ -79,9 +79,9 @@
   "stable": {
    "label": "안정형",
    "focus": "재무 안정·배당·주가 변동",
-   "score": 54,
+   "score": 56,
    "level": "보통",
-   "comment": "부채비율 84%(업종 10곳 중 2위)는 강점, 주가 변동성(연환산) 56.8%(업종 10곳 중 8위)는 확인할 지점",
+   "comment": "부채비율 84%(업종 10곳 중 2위)는 강점, 주가 변동성(연환산) 56.4%(업종 10곳 중 7위)는 확인할 지점",
    "parts": [
     {
      "key": "axis:stable",
@@ -103,7 +103,7 @@
      "key": "vol_1y",
      "label": "주가 변동성(연환산)",
      "weight": 0.25,
-     "score": 22,
+     "score": 33,
      "best": "vol_1y",
      "worst": "vol_1y"
     },
@@ -120,9 +120,9 @@
   "neutral": {
    "label": "위험중립형",
    "focus": "수익성과 가격의 균형",
-   "score": 67,
+   "score": 68,
    "level": "높음",
-   "comment": "부채비율 84%(업종 10곳 중 2위) 등 이 성향이 보는 지표가 업종 중간 이상",
+   "comment": "PBR 0.45배(업종 10곳 중 3위) 등 이 성향이 보는 지표가 업종 중간 이상",
    "parts": [
     {
      "key": "axis:profit",
@@ -136,7 +136,7 @@
      "key": "axis:value",
      "label": "가격 매력",
      "weight": 0.3,
-     "score": 62,
+     "score": 68,
      "best": "pbr",
      "worst": "per"
     },
@@ -302,8 +302,8 @@
   },
   "per": {
    "label": "PER",
-   "value": 10.55,
-   "text": "10.6배",
+   "value": 10.2,
+   "text": "10.2배",
    "pctile": 57,
    "rank": 4,
    "n": 8,
@@ -311,17 +311,17 @@
   },
   "pbr": {
    "label": "PBR",
-   "value": 0.463,
-   "text": "0.46배",
-   "pctile": 67,
-   "rank": 4,
+   "value": 0.448,
+   "text": "0.45배",
+   "pctile": 78,
+   "rank": 3,
    "n": 10,
    "higher_better": false
   },
   "div_yield": {
    "label": "배당수익률",
-   "value": 1.603,
-   "text": "1.60%",
+   "value": 1.657,
+   "text": "1.66%",
    "pctile": 50,
    "rank": 5,
    "n": 9,
@@ -329,31 +329,31 @@
   },
   "vol_1y": {
    "label": "주가 변동성(연환산)",
-   "value": 56.82554280376178,
-   "text": "56.8%",
-   "pctile": 22,
-   "rank": 8,
+   "value": 56.38151380823584,
+   "text": "56.4%",
+   "pctile": 33,
+   "rank": 7,
    "n": 10,
    "higher_better": false
   },
   "mdd_1y": {
    "label": "1년 최대 낙폭",
-   "value": -56.72897196261681,
-   "text": "-56.7%",
-   "pctile": 22,
-   "rank": 8,
+   "value": -57.710280373831765,
+   "text": "-57.7%",
+   "pctile": 11,
+   "rank": 9,
    "n": 10,
    "higher_better": true
   },
   "ret_1y": {
    "label": "1년 시장 대비 수익률",
-   "value": -69.98999983174436,
-   "text": "-70.0%p",
+   "value": -70.87024931237534,
+   "text": "-70.9%p",
    "pctile": 11,
    "rank": 9,
    "n": 10,
    "higher_better": true
   }
  },
- "stock_asof": "2026-12-15"
+ "stock_asof": "2026-12-17"
 }
