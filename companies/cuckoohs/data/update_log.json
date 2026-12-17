@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-17 03:21 KST",
+    "checked_at": "2026-12-17 23:36 KST",
     "corp_code": "01267684",
     "reports_total": 19,
     "new_reports": [],
@@ -9,7 +9,7 @@
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-12-17 03:21 KST",
+    "checked_at": "2026-12-17 23:36 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
@@ -22,16 +22,16 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-17 03:21 KST",
-    "rows": 964,
-    "last_date": "2026-12-15",
-    "last_close": 22850,
+    "checked_at": "2026-12-17 23:36 KST",
+    "rows": 966,
+    "last_date": "2026-12-17",
+    "last_close": 23000,
     "source": "Yahoo Finance 284740.KS 일봉 (분할 반영 종가)",
     "index": "^KS11"
   },
   "search": {
     "status": "성공",
-    "checked_at": "2026-12-17 03:21 KST",
+    "checked_at": "2026-12-17 23:36 KST",
     "rows": 416,
     "groups": [
       "쿠쿠홈시스",
@@ -42,7 +42,7 @@
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-12-17 03:21 KST",
+    "checked_at": "2026-12-17 23:36 KST",
     "new": 0,
     "total": 78,
     "first": "2025-09-10 10:46",
@@ -51,7 +51,7 @@
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-12-17 03:21 KST",
+    "checked_at": "2026-12-17 23:36 KST",
     "spike_days": 22,
     "with_major_disclosure": 4,
     "news_total": 78,
@@ -61,15 +61,15 @@
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-12-17 03:21 KST",
-    "rows": 912,
-    "as_of": "2026-12-15",
-    "per": 4.04,
-    "pbr": 0.452
+    "checked_at": "2026-12-17 23:36 KST",
+    "rows": 914,
+    "as_of": "2026-12-17",
+    "per": 4.07,
+    "pbr": 0.455
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-12-17 03:21 KST",
+    "checked_at": "2026-12-17 23:36 KST",
     "matched": 54,
     "total": 54,
     "message": ""
