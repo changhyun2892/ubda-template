@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-17 03:22 KST",
+    "checked_at": "2026-12-17 23:38 KST",
     "corp_code": "00939331",
     "reports_total": 18,
     "new_reports": [],
@@ -15,16 +15,16 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-17 03:22 KST",
-    "rows": 964,
-    "last_date": "2026-12-15",
-    "last_close": 141000,
+    "checked_at": "2026-12-17 23:38 KST",
+    "rows": 966,
+    "last_date": "2026-12-17",
+    "last_close": 138700,
     "source": "Yahoo Finance 161890.KS 일봉 (분할 반영 종가)",
     "index": "^KS11"
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-12-17 03:22 KST",
+    "checked_at": "2026-12-17 23:38 KST",
     "spike_days": 39,
     "with_major_disclosure": 14,
     "news_total": 895,
@@ -34,7 +34,7 @@
   },
   "search": {
     "status": "성공",
-    "checked_at": "2026-12-17 03:22 KST",
+    "checked_at": "2026-12-17 23:38 KST",
     "rows": 416,
     "groups": [
       "한국콜마",
@@ -45,8 +45,8 @@
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-12-17 03:22 KST",
-    "new": 2,
+    "checked_at": "2026-12-17 23:38 KST",
+    "new": 0,
     "total": 895,
     "first": "2026-10-26 11:23",
     "pages": 9,
@@ -54,22 +54,22 @@
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-12-17 03:22 KST",
+    "checked_at": "2026-12-17 23:38 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-12-17 03:22 KST",
-    "rows": 911,
-    "as_of": "2026-12-15",
-    "per": 17.19,
-    "pbr": 3.197
+    "checked_at": "2026-12-17 23:38 KST",
+    "rows": 913,
+    "as_of": "2026-12-17",
+    "per": 16.91,
+    "pbr": 3.145
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-12-17 03:22 KST",
+    "checked_at": "2026-12-17 23:38 KST",
     "matched": 56,
     "total": 56,
     "message": ""

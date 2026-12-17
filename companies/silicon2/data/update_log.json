@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-17 03:20 KST",
+    "checked_at": "2026-12-17 23:35 KST",
     "corp_code": "00982023",
     "reports_total": 18,
     "new_reports": [],
@@ -15,16 +15,16 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-17 03:20 KST",
-    "rows": 964,
-    "last_date": "2026-12-15",
-    "last_close": 32200,
+    "checked_at": "2026-12-17 23:35 KST",
+    "rows": 966,
+    "last_date": "2026-12-17",
+    "last_close": 30250,
     "source": "Yahoo Finance 257720.KQ 일봉 (분할 반영 종가)",
     "index": "^KQ11"
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-12-17 03:20 KST",
+    "checked_at": "2026-12-17 23:36 KST",
     "spike_days": 40,
     "with_major_disclosure": 13,
     "news_total": 246,
@@ -34,7 +34,7 @@
   },
   "search": {
     "status": "성공",
-    "checked_at": "2026-12-17 03:20 KST",
+    "checked_at": "2026-12-17 23:35 KST",
     "rows": 624,
     "groups": [
       "실리콘투",
@@ -46,7 +46,7 @@
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-12-17 03:20 KST",
+    "checked_at": "2026-12-17 23:35 KST",
     "new": 0,
     "total": 246,
     "first": "2026-08-25 00:46",
@@ -55,22 +55,22 @@
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-12-17 03:20 KST",
+    "checked_at": "2026-12-17 23:35 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-12-17 03:20 KST",
-    "rows": 910,
-    "as_of": "2026-12-15",
-    "per": 13.56,
-    "pbr": 3.237
+    "checked_at": "2026-12-17 23:36 KST",
+    "rows": 912,
+    "as_of": "2026-12-17",
+    "per": 12.74,
+    "pbr": 3.041
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-12-17 03:20 KST",
+    "checked_at": "2026-12-17 23:35 KST",
     "matched": 56,
     "total": 56,
     "message": ""
