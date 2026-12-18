@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-17 23:36 KST",
+    "checked_at": "2026-12-18 23:21 KST",
     "corp_code": "01263022",
     "reports_total": 22,
     "new_reports": [],
@@ -15,16 +15,16 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-17 23:36 KST",
-    "rows": 966,
-    "last_date": "2026-12-17",
-    "last_close": 139100,
+    "checked_at": "2026-12-18 23:21 KST",
+    "rows": 967,
+    "last_date": "2026-12-18",
+    "last_close": 135400,
     "source": "Yahoo Finance 282330.KS 일봉 (분할 반영 종가)",
     "index": "^KS11"
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-12-17 23:36 KST",
+    "checked_at": "2026-12-18 23:21 KST",
     "spike_days": 29,
     "with_major_disclosure": 6,
     "news_total": 406,
@@ -34,7 +34,7 @@
   },
   "search": {
     "status": "성공",
-    "checked_at": "2026-12-17 23:36 KST",
+    "checked_at": "2026-12-18 23:21 KST",
     "rows": 416,
     "groups": [
       "BGF리테일",
@@ -45,8 +45,8 @@
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-12-17 23:36 KST",
-    "new": 4,
+    "checked_at": "2026-12-18 23:21 KST",
+    "new": 0,
     "total": 406,
     "first": "2026-10-20 08:58",
     "pages": 2,
@@ -54,22 +54,22 @@
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-12-17 23:36 KST",
+    "checked_at": "2026-12-18 23:21 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-12-17 23:36 KST",
-    "rows": 914,
-    "as_of": "2026-12-17",
-    "per": 11.44,
-    "pbr": 1.719
+    "checked_at": "2026-12-18 23:21 KST",
+    "rows": 915,
+    "as_of": "2026-12-18",
+    "per": 11.14,
+    "pbr": 1.674
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-12-17 23:36 KST",
+    "checked_at": "2026-12-18 23:21 KST",
     "matched": 56,
     "total": 56,
     "message": ""

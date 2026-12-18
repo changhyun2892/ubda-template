@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-17 23:39 KST",
+    "checked_at": "2026-12-18 23:23 KST",
     "corp_code": "00382199",
     "reports_total": 19,
     "new_reports": [],
@@ -15,16 +15,16 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-17 23:39 KST",
-    "rows": 966,
-    "last_date": "2026-12-17",
-    "last_close": 82000,
+    "checked_at": "2026-12-18 23:23 KST",
+    "rows": 967,
+    "last_date": "2026-12-18",
+    "last_close": 82600,
     "source": "Yahoo Finance 055550.KS 일봉 (분할 반영 종가)",
     "index": "^KS11"
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-12-17 23:39 KST",
+    "checked_at": "2026-12-18 23:24 KST",
     "spike_days": 26,
     "with_major_disclosure": 5,
     "news_total": 67,
@@ -34,7 +34,7 @@
   },
   "search": {
     "status": "성공",
-    "checked_at": "2026-12-17 23:39 KST",
+    "checked_at": "2026-12-18 23:23 KST",
     "rows": 832,
     "groups": [
       "신한지주",
@@ -47,8 +47,8 @@
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-12-17 23:39 KST",
-    "new": 1,
+    "checked_at": "2026-12-18 23:23 KST",
+    "new": 0,
     "total": 67,
     "first": "2026-10-27 20:22",
     "pages": 10,
@@ -56,22 +56,22 @@
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-12-17 23:39 KST",
+    "checked_at": "2026-12-18 23:23 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-12-17 23:39 KST",
-    "rows": 753,
-    "as_of": "2026-12-17",
-    "per": 6.95,
-    "pbr": 0.644
+    "checked_at": "2026-12-18 23:24 KST",
+    "rows": 754,
+    "as_of": "2026-12-18",
+    "per": 7.0,
+    "pbr": 0.649
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-12-17 23:39 KST",
+    "checked_at": "2026-12-18 23:23 KST",
     "matched": 48,
     "total": 48,
     "message": ""
