@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-18 23:23 KST",
+    "checked_at": "2026-12-22 02:12 KST",
     "corp_code": "00382199",
     "reports_total": 19,
     "new_reports": [],
@@ -15,7 +15,7 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-18 23:23 KST",
+    "checked_at": "2026-12-22 02:12 KST",
     "rows": 967,
     "last_date": "2026-12-18",
     "last_close": 82600,
@@ -24,7 +24,7 @@
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-12-18 23:24 KST",
+    "checked_at": "2026-12-22 02:13 KST",
     "spike_days": 26,
     "with_major_disclosure": 5,
     "news_total": 67,
@@ -34,7 +34,7 @@
   },
   "search": {
     "status": "성공",
-    "checked_at": "2026-12-18 23:23 KST",
+    "checked_at": "2026-12-22 02:12 KST",
     "rows": 832,
     "groups": [
       "신한지주",
@@ -47,7 +47,7 @@
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-12-18 23:23 KST",
+    "checked_at": "2026-12-22 02:12 KST",
     "new": 0,
     "total": 67,
     "first": "2026-10-27 20:22",
@@ -56,14 +56,14 @@
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-12-18 23:23 KST",
+    "checked_at": "2026-12-22 02:12 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-12-18 23:24 KST",
+    "checked_at": "2026-12-22 02:13 KST",
     "rows": 754,
     "as_of": "2026-12-18",
     "per": 7.0,
@@ -71,7 +71,7 @@
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-12-18 23:23 KST",
+    "checked_at": "2026-12-22 02:12 KST",
     "matched": 48,
     "total": 48,
     "message": ""

@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-18 23:24 KST",
+    "checked_at": "2026-12-22 02:13 KST",
     "corp_code": "01407909",
     "reports_total": 24,
     "new_reports": [],
@@ -15,7 +15,7 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-18 23:24 KST",
+    "checked_at": "2026-12-22 02:13 KST",
     "rows": 967,
     "last_date": "2026-12-18",
     "last_close": 3875,
@@ -24,7 +24,7 @@
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-12-18 23:24 KST",
+    "checked_at": "2026-12-22 02:13 KST",
     "spike_days": 40,
     "with_major_disclosure": 11,
     "news_total": 562,
@@ -34,7 +34,7 @@
   },
   "search": {
     "status": "성공",
-    "checked_at": "2026-12-18 23:24 KST",
+    "checked_at": "2026-12-22 02:13 KST",
     "rows": 416,
     "groups": [
       "원텍",
@@ -45,23 +45,23 @@
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-12-18 23:24 KST",
-    "new": 8,
+    "checked_at": "2026-12-22 02:13 KST",
+    "new": 0,
     "total": 562,
     "first": "2026-01-26 15:26",
-    "pages": 9,
+    "pages": 1,
     "source": "NAVER API HUB 뉴스 검색 (제목에 회사명 포함 기사만)"
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-12-18 23:24 KST",
+    "checked_at": "2026-12-22 02:13 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-12-18 23:24 KST",
+    "checked_at": "2026-12-22 02:13 KST",
     "rows": 917,
     "as_of": "2026-12-18",
     "per": 11.65,
@@ -69,7 +69,7 @@
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-12-18 23:24 KST",
+    "checked_at": "2026-12-22 02:13 KST",
     "matched": 56,
     "total": 56,
     "message": ""
