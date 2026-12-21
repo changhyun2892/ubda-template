@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-18 23:22 KST",
+    "checked_at": "2026-12-22 02:10 KST",
     "corp_code": "00980122",
     "reports_total": 20,
     "new_reports": [],
@@ -15,7 +15,7 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-18 23:22 KST",
+    "checked_at": "2026-12-22 02:10 KST",
     "rows": 967,
     "last_date": "2026-12-18",
     "last_close": 22900,
@@ -24,7 +24,7 @@
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-12-18 23:22 KST",
+    "checked_at": "2026-12-22 02:11 KST",
     "spike_days": 28,
     "with_major_disclosure": 3,
     "news_total": 57,
@@ -34,7 +34,7 @@
   },
   "search": {
     "status": "성공",
-    "checked_at": "2026-12-18 23:22 KST",
+    "checked_at": "2026-12-22 02:10 KST",
     "rows": 552,
     "groups": [
       "JB금융지주",
@@ -46,8 +46,8 @@
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-12-18 23:22 KST",
-    "new": 1,
+    "checked_at": "2026-12-22 02:10 KST",
+    "new": 0,
     "total": 57,
     "first": "2026-08-13 19:40",
     "pages": 10,
@@ -55,14 +55,14 @@
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-12-18 23:22 KST",
+    "checked_at": "2026-12-22 02:10 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-12-18 23:22 KST",
+    "checked_at": "2026-12-22 02:11 KST",
     "rows": 754,
     "as_of": "2026-12-18",
     "per": 5.79,
@@ -70,7 +70,7 @@
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-12-18 23:22 KST",
+    "checked_at": "2026-12-22 02:10 KST",
     "matched": 50,
     "total": 50,
     "message": ""
