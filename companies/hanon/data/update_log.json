@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-22 02:10 KST",
+    "checked_at": "2026-12-23 00:22 KST",
     "corp_code": "00161125",
     "reports_total": 19,
     "new_reports": [],
@@ -15,16 +15,16 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-22 02:10 KST",
-    "rows": 967,
-    "last_date": "2026-12-18",
-    "last_close": 3640,
+    "checked_at": "2026-12-23 00:22 KST",
+    "rows": 968,
+    "last_date": "2026-12-21",
+    "last_close": 3755,
     "source": "Yahoo Finance 018880.KS 일봉 (분할 반영 종가)",
     "index": "^KS11"
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-12-22 02:10 KST",
+    "checked_at": "2026-12-23 00:22 KST",
     "spike_days": 36,
     "with_major_disclosure": 15,
     "news_total": 377,
@@ -34,20 +34,20 @@
   },
   "search": {
     "status": "성공",
-    "checked_at": "2026-12-22 02:10 KST",
-    "rows": 624,
+    "checked_at": "2026-12-23 00:22 KST",
+    "rows": 627,
     "groups": [
       "한온시스템",
       "현대모비스",
       "HL만도"
     ],
-    "last_period": "2026-12-14",
+    "last_period": "2026-12-21",
     "source": "NAVER API HUB 검색어 트렌드 (주 단위, 상대 비율)"
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-12-22 02:10 KST",
-    "new": 1,
+    "checked_at": "2026-12-23 00:22 KST",
+    "new": 0,
     "total": 377,
     "first": "2026-08-29 09:52",
     "pages": 3,
@@ -55,22 +55,22 @@
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-12-22 02:10 KST",
+    "checked_at": "2026-12-23 00:22 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-12-22 02:10 KST",
-    "rows": 914,
-    "as_of": "2026-12-18",
+    "checked_at": "2026-12-23 00:22 KST",
+    "rows": 915,
+    "as_of": "2026-12-21",
     "per": null,
-    "pbr": 1.051
+    "pbr": 1.085
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-12-22 02:10 KST",
+    "checked_at": "2026-12-23 00:22 KST",
     "matched": 56,
     "total": 56,
     "message": ""
