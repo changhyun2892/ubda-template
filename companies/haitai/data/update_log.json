@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-22 02:13 KST",
+    "checked_at": "2026-12-23 00:20 KST",
     "corp_code": "00428321",
     "reports_total": 20,
     "new_reports": [],
@@ -15,16 +15,16 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-22 02:13 KST",
-    "rows": 967,
-    "last_date": "2026-12-18",
-    "last_close": 4450,
+    "checked_at": "2026-12-23 00:20 KST",
+    "rows": 968,
+    "last_date": "2026-12-21",
+    "last_close": 4425,
     "source": "Yahoo Finance 101530.KS 일봉 (분할 반영 종가)",
     "index": "^KS11"
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-12-22 02:14 KST",
+    "checked_at": "2026-12-23 00:20 KST",
     "spike_days": 25,
     "with_major_disclosure": 2,
     "news_total": 722,
@@ -34,21 +34,21 @@
   },
   "search": {
     "status": "성공",
-    "checked_at": "2026-12-22 02:13 KST",
-    "rows": 829,
+    "checked_at": "2026-12-23 00:20 KST",
+    "rows": 833,
     "groups": [
       "해태제과",
       "오리온",
       "롯데웰푸드",
       "크라운제과"
     ],
-    "last_period": "2026-12-14",
+    "last_period": "2026-12-21",
     "source": "NAVER API HUB 검색어 트렌드 (주 단위, 상대 비율)"
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-12-22 02:13 KST",
-    "new": 1,
+    "checked_at": "2026-12-23 00:20 KST",
+    "new": 0,
     "total": 722,
     "first": "2026-09-21 08:56",
     "pages": 5,
@@ -56,22 +56,22 @@
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-12-22 02:13 KST",
+    "checked_at": "2026-12-23 00:20 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-12-22 02:14 KST",
-    "rows": 906,
-    "as_of": "2026-12-18",
-    "per": 5.82,
-    "pbr": 0.374
+    "checked_at": "2026-12-23 00:20 KST",
+    "rows": 907,
+    "as_of": "2026-12-21",
+    "per": 5.79,
+    "pbr": 0.372
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-12-22 02:13 KST",
+    "checked_at": "2026-12-23 00:20 KST",
     "matched": 56,
     "total": 56,
     "message": ""
