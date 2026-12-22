@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-22 02:13 KST",
+    "checked_at": "2026-12-23 00:19 KST",
     "corp_code": "01350869",
     "reports_total": 21,
     "new_reports": [],
@@ -15,16 +15,16 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-22 02:13 KST",
-    "rows": 967,
-    "last_date": "2026-12-18",
-    "last_close": 28950,
+    "checked_at": "2026-12-23 00:19 KST",
+    "rows": 968,
+    "last_date": "2026-12-21",
+    "last_close": 29350,
     "source": "Yahoo Finance 316140.KS 일봉 (분할 반영 종가)",
     "index": "^KS11"
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-12-22 02:13 KST",
+    "checked_at": "2026-12-23 00:19 KST",
     "spike_days": 28,
     "with_major_disclosure": 8,
     "news_total": 130,
@@ -34,21 +34,21 @@
   },
   "search": {
     "status": "성공",
-    "checked_at": "2026-12-22 02:13 KST",
-    "rows": 832,
+    "checked_at": "2026-12-23 00:19 KST",
+    "rows": 836,
     "groups": [
       "우리금융지주",
       "KB금융",
       "신한지주",
       "하나금융지주"
     ],
-    "last_period": "2026-12-14",
+    "last_period": "2026-12-21",
     "source": "NAVER API HUB 검색어 트렌드 (주 단위, 상대 비율)"
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-12-22 02:13 KST",
-    "new": 17,
+    "checked_at": "2026-12-23 00:19 KST",
+    "new": 0,
     "total": 130,
     "first": "2026-10-23 16:21",
     "pages": 10,
@@ -56,22 +56,22 @@
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-12-22 02:13 KST",
+    "checked_at": "2026-12-23 00:19 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-12-22 02:13 KST",
-    "rows": 673,
-    "as_of": "2026-12-18",
-    "per": 7.06,
-    "pbr": 0.538
+    "checked_at": "2026-12-23 00:19 KST",
+    "rows": 674,
+    "as_of": "2026-12-21",
+    "per": 7.16,
+    "pbr": 0.545
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-12-22 02:13 KST",
+    "checked_at": "2026-12-23 00:19 KST",
     "matched": 50,
     "total": 50,
     "message": ""
