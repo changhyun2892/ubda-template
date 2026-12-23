@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-23 00:23 KST",
+ "built_at": "2026-12-24 00:13 KST",
  "method": "같은 산업 기업 사이 백분위(0~100, 50 = 가운데) · 성향별 가중치는 UBDA가 임의로 정한 기준 · 투자 권유 아님",
  "weights": {
   "stable": {
@@ -122,7 +122,7 @@
    "focus": "수익성과 가격의 균형",
    "score": 57,
    "level": "보통",
-   "comment": "부채비율 18%(업종 7곳 중 1위)는 강점, PBR 21.82배(업종 7곳 중 7위)는 확인할 지점",
+   "comment": "부채비율 18%(업종 7곳 중 1위)는 강점, PBR 20.40배(업종 7곳 중 7위)는 확인할 지점",
    "parts": [
     {
      "key": "axis:profit",
@@ -161,9 +161,9 @@
   "active": {
    "label": "적극투자형",
    "focus": "성장과 주가 흐름",
-   "score": 45,
+   "score": 57,
    "level": "보통",
-   "comment": "영업이익률 43.6%(업종 7곳 중 2위)는 강점, 1년 시장 대비 수익률 +13.2%p(업종 7곳 중 6위)는 확인할 지점 · 2023년 이후 주가 급변일 40일",
+   "comment": "영업이익률 43.6%(업종 7곳 중 2위)는 강점, 영업이익 증가율 -1.6%(업종 6곳 중 4위)는 확인할 지점 · 2023년 이후 주가 급변일 40일",
    "parts": [
     {
      "key": "axis:growth",
@@ -177,9 +177,9 @@
      "key": "ret_1y",
      "label": "1년 시장 대비 수익률",
      "weight": 0.3,
-     "score": 17,
-     "best": "ret_1y",
-     "worst": "ret_1y"
+     "score": null,
+     "best": null,
+     "worst": null
     },
     {
      "key": "axis:profit",
@@ -302,8 +302,8 @@
   },
   "per": {
    "label": "PER",
-   "value": 89.17,
-   "text": "89.2배",
+   "value": 83.37,
+   "text": "83.4배",
    "pctile": 20,
    "rank": 5,
    "n": 6,
@@ -311,8 +311,8 @@
   },
   "pbr": {
    "label": "PBR",
-   "value": 21.82,
-   "text": "21.82배",
+   "value": 20.4,
+   "text": "20.40배",
    "pctile": 0,
    "rank": 7,
    "n": 7,
@@ -320,8 +320,8 @@
   },
   "div_yield": {
    "label": "배당수익률",
-   "value": 0.445,
-   "text": "0.45%",
+   "value": 0.476,
+   "text": "0.48%",
    "pctile": 67,
    "rank": 3,
    "n": 7,
@@ -329,7 +329,7 @@
   },
   "vol_1y": {
    "label": "주가 변동성(연환산)",
-   "value": 107.02551153343933,
+   "value": 107.0311261285471,
    "text": "107.0%",
    "pctile": 17,
    "rank": 6,
@@ -347,13 +347,13 @@
   },
   "ret_1y": {
    "label": "1년 시장 대비 수익률",
-   "value": 13.167129857828774,
-   "text": "+13.2%p",
-   "pctile": 17,
-   "rank": 6,
-   "n": 7,
+   "value": null,
+   "text": "–",
+   "pctile": null,
+   "rank": null,
+   "n": 0,
    "higher_better": true
   }
  },
- "stock_asof": "2026-12-21"
+ "stock_asof": "2026-12-22"
 }
