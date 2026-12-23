@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-23 00:21 KST",
+    "checked_at": "2026-12-24 00:12 KST",
     "corp_code": "01061327",
     "reports_total": 16,
     "new_reports": [],
@@ -15,16 +15,16 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-23 00:21 KST",
-    "rows": 968,
-    "last_date": "2026-12-21",
-    "last_close": 25800,
+    "checked_at": "2026-12-24 00:12 KST",
+    "rows": 969,
+    "last_date": "2026-12-22",
+    "last_close": 25550,
     "source": "Yahoo Finance 214150.KQ 일봉 (분할 반영 종가)",
     "index": "^KQ11"
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-12-23 00:22 KST",
+    "checked_at": "2026-12-24 00:12 KST",
     "spike_days": 40,
     "with_major_disclosure": 12,
     "news_total": 416,
@@ -34,7 +34,7 @@
   },
   "search": {
     "status": "성공",
-    "checked_at": "2026-12-23 00:21 KST",
+    "checked_at": "2026-12-24 00:12 KST",
     "rows": 418,
     "groups": [
       "클래시스",
@@ -45,7 +45,7 @@
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-12-23 00:21 KST",
+    "checked_at": "2026-12-24 00:12 KST",
     "new": 0,
     "total": 416,
     "first": "2026-06-04 06:02",
@@ -54,22 +54,22 @@
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-12-23 00:21 KST",
+    "checked_at": "2026-12-24 00:12 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-12-23 00:22 KST",
-    "rows": 914,
-    "as_of": "2026-12-21",
-    "per": 15.17,
-    "pbr": 3.041
+    "checked_at": "2026-12-24 00:12 KST",
+    "rows": 915,
+    "as_of": "2026-12-22",
+    "per": 15.03,
+    "pbr": 3.011
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-12-23 00:21 KST",
+    "checked_at": "2026-12-24 00:12 KST",
     "matched": 56,
     "total": 56,
     "message": ""
