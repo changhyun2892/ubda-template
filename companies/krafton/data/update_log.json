@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-23 00:17 KST",
+    "checked_at": "2026-12-24 00:10 KST",
     "corp_code": "00760971",
     "reports_total": 17,
     "new_reports": [],
@@ -15,62 +15,55 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-23 00:17 KST",
-    "rows": 968,
-    "last_date": "2026-12-21",
-    "last_close": 191300,
+    "checked_at": "2026-12-24 00:10 KST",
+    "rows": 969,
+    "last_date": "2026-12-22",
+    "last_close": 195900,
     "source": "Yahoo Finance 259960.KS 일봉 (분할 반영 종가)",
     "index": "^KS11"
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-12-23 00:18 KST",
+    "checked_at": "2026-12-24 00:10 KST",
     "spike_days": 35,
     "with_major_disclosure": 9,
-    "news_total": 1921,
+    "news_total": 1922,
     "disclosures_total": 479,
     "disclosures_new": 0,
     "rule": "시장 대비 = 등락률 − 베타×시장지수 등락률(베타는 직전 250거래일, 수정주가). |시장 대비| ≥ 평소 변동폭의 2.5배 또는 ≥ 5.0%, 연도별 상위 10일"
   },
   "search": {
-    "status": "성공",
-    "checked_at": "2026-12-23 00:17 KST",
-    "rows": 627,
-    "groups": [
-      "크래프톤",
-      "엔씨소프트",
-      "넷마블"
-    ],
-    "last_period": "2026-12-21",
-    "source": "NAVER API HUB 검색어 트렌드 (주 단위, 상대 비율)"
+    "status": "실패",
+    "checked_at": "2026-12-24 00:10 KST",
+    "message": "요청 오류 400: {\"error\":{\"errorCode\":500,\"message\":\"검색 트렌드 API 호출 오류\"}}"
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-12-23 00:18 KST",
-    "new": 3,
-    "total": 1921,
+    "checked_at": "2026-12-24 00:10 KST",
+    "new": 1,
+    "total": 1922,
     "first": "2026-11-05 23:10",
-    "pages": 10,
+    "pages": 7,
     "source": "NAVER API HUB 뉴스 검색 (제목에 회사명 포함 기사만)"
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-12-23 00:17 KST",
+    "checked_at": "2026-12-24 00:10 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-12-23 00:18 KST",
-    "rows": 916,
-    "as_of": "2026-12-21",
-    "per": 20.61,
-    "pbr": 1.213
+    "checked_at": "2026-12-24 00:10 KST",
+    "rows": 917,
+    "as_of": "2026-12-22",
+    "per": 21.11,
+    "pbr": 1.242
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-12-23 00:17 KST",
+    "checked_at": "2026-12-24 00:10 KST",
     "matched": 49,
     "total": 49,
     "message": ""

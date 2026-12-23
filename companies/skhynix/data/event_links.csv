@@ -70,3 +70,206 @@ date,rcept_dt,category,major,report_nm,flr_nm,rcept_no,viewer_url
 2026-03-04,20260303,합병·분할,Y,[기재정정]영업양수결정(종속회사의주요경영사항),SK하이닉스,20260303801392,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260303801392
 2026-03-04,20260303,증자·사채,Y,[기재정정]유상증자결정(종속회사의주요경영사항),SK하이닉스,20260303801410,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260303801410
 2026-03-04,20260304,기타,,감사보고서제출,SK하이닉스,20260304801318,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260304801318
+2026-12-22,20261221,자기주식,Y,자기주식취득결과보고서,SK하이닉스,20261221000336,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000336
+2026-12-22,20261222,기타,,특수관계인과의내부거래,SK하이닉스,20261222000403,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000403
+2026-12-22,20261222,기타,,동일인등출자계열회사와의상품ㆍ용역거래,SK하이닉스,20261222000415,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000415
+2026-12-22,20261222,기타,,동일인등출자계열회사와의상품ㆍ용역거래,SK하이닉스,20261222000434,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000434
+2026-12-22,20261222,기타,,동일인등출자계열회사와의상품ㆍ용역거래,SK하이닉스,20261222000445,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000445
+2026-12-22,20261222,기타,,동일인등출자계열회사와의상품ㆍ용역거래,SK하이닉스,20261222000452,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000452
+2026-12-22,20261222,기타,,동일인등출자계열회사와의상품ㆍ용역거래,SK하이닉스,20261222000456,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000456
+2026-12-22,20261222,기타,,동일인등출자계열회사와의상품ㆍ용역거래변경,SK하이닉스,20261222000461,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000461
+2026-12-22,20261222,기타,,동일인등출자계열회사와의상품ㆍ용역거래,SK하이닉스,20261222000469,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000469
+2026-12-22,20261222,기타,,동일인등출자계열회사와의상품ㆍ용역거래변경,SK하이닉스,20261222000475,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000475
+2026-12-22,20261222,기타,,동일인등출자계열회사와의상품ㆍ용역거래,SK하이닉스,20261222000481,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000481
+2026-12-22,20261222,기타,,동일인등출자계열회사와의상품ㆍ용역거래,SK하이닉스,20261222000498,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000498
+2026-12-22,20261222,기타,,특수관계인에대한부동산임대,SK하이닉스,20261222000509,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000509
+2026-12-22,20261222,기타,,특수관계인에대한부동산임대,SK하이닉스,20261222000511,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000511
+2026-12-22,20261222,기타,,특수관계인에대한증여,SK하이닉스,20261222000515,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000515
+2026-12-22,20261221,보도,,[THE Biz&CEO] SK하이닉스 위상 바꾼 곽노정… 차세대 AI 메모리도 정조...,the-biz.co.kr,,http://www.the-biz.co.kr/news/articleView.html?idxno=733678
+2026-12-22,20261221,보도,,"[더벨]SK하이닉스, 청주 P&T6 조기 가동…HBM4 생산 확대",thebell.co.kr,,https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612181421330280105212
+2026-12-22,20261221,보도,,[SV 리포트] 인재·기술·자금 나눈다…협력사와 함께 키우는 SK하이닉스...,socialvalue.kr,,https://www.socialvalue.kr/news/view/1065580052551270
+2026-12-22,20261221,보도,,"코스피, 美 기술주 랠리에 반등 기대…삼성전자·SK하이닉스 향방은",slist.kr,,https://www.slist.kr/news/articleView.html?idxno=791206
+2026-12-22,20261221,보도,,[증시키워드] 삼성전자·SK하이닉스 혼조…안랩 5%대 급등·두산에너빌...,etoday.co.kr,,https://www.etoday.co.kr/news/view/2663148
+2026-12-22,20261221,보도,,"미 상원 반도체 수출통제법 통과…삼성전자·SK하이닉스 악재일까, 호재...",topstarnews.net,,https://www.topstarnews.net/news/articleView.html?idxno=16305585
+2026-12-22,20261221,보도,,KB證 “메모리 품귀 2028년까지 간다…삼성전자·SK하이닉스 수혜 지속”,etoday.co.kr,,https://www.etoday.co.kr/news/view/2663152
+2026-12-22,20261221,보도,,"삼성전자·SK하이닉스, 올해 반도체 설비투자 120조원대...AI 수요 대응 ...",m-economynews.com,,https://www.m-economynews.com/news/article.html?no=74643
+2026-12-22,20261221,보도,,"KB증권 ""메모리 공급 부족 2028년까지 지속…삼성전자·SK하이닉스 최선...",popcornnews.net,,http://www.popcornnews.net/news/articleView.html?idxno=144848
+2026-12-22,20261221,보도,,호텔 침대까지 싹 빼더니…SK하이닉스 면접장 대체 어떻길래,hankyung.com,,https://n.news.naver.com/mnews/article/015/0005367865?sid=101
+2026-12-22,20261221,보도,,"“삼성전자·SK하이닉스, 실적 악화 우려 선반영…주가 반등 가능”",biz.chosun.com,,https://n.news.naver.com/mnews/article/366/0001212884?sid=101
+2026-12-22,20261221,보도,,"마이크론은 버린 모바일 낸드, SK하이닉스가 놓지 않는 이유",dealsite.co.kr,,https://dealsite.co.kr/articles/174903
+2026-12-22,20261221,보도,,美 대중국 AI칩 규제 강화…삼성전자·SK하이닉스 프리마켓서 강세,ziksir.com,,https://www.ziksir.com/news/articleView.html?idxno=157691
+2026-12-22,20261221,보도,,"삼성·SK하이닉스, 120조 투자 승부수…AI 반도체 주도권 잡는다",hansbiz.co.kr,,http://www.hansbiz.co.kr/news/articleView.html?idxno=896415
+2026-12-22,20261221,보도,,"SK하이닉스, 일본 반도체 공장 신설 검토…""확정된 바 없어""",hansbiz.co.kr,,http://www.hansbiz.co.kr/news/articleView.html?idxno=896420
+2026-12-22,20261221,보도,,"삼성·SK하이닉스, 올해 설비투자 120조 쏟아붓는다",sentv.co.kr,,https://www.sentv.co.kr/article/view/sentv202612210013
+2026-12-22,20261221,보도,,[2026 반도체·AI 10대 뉴스] 삼성전자·SK하이닉스 분기 이익 190조···...,polinews.co.kr,,https://www.polinews.co.kr/news/articleView.html?idxno=751231
+2026-12-22,20261221,보도,,"[특징주] 삼성전자·SK하이닉스, 美 증시 훈풍에 동반 상승",viva100.com,,https://www.viva100.com/article/20261221500142
+2026-12-22,20261221,보도,,코스피 1.21% 오른 5212.94 출발…삼성전자·SK하이닉스 동반 강세,gukjenews.com,,https://www.gukjenews.com/news/articleView.html?idxno=3787998
+2026-12-22,20261221,보도,,"[특징주] 삼성전자, 장 초반 0.6% 상승…SK하이닉스는 보합",yna.co.kr,,https://n.news.naver.com/mnews/article/001/0016510591?sid=101
+2026-12-22,20261221,보도,,"삼성전자·SK하이닉스, 올해 반도체 설비투자 120조원대...내년에도 확대...",ppss.kr,,https://www.ppss.kr/news/articleView.html?idxno=327715
+2026-12-22,20261221,보도,,"유니테스트, SK하이닉스와 반도체 검사장비 공급 계약 체결",topstarnews.net,,https://www.topstarnews.net/news/articleView.html?idxno=16305695
+2026-12-22,20261221,보도,,"삼성·SK하이닉스, 올해 설비투자에 120조 투입…주주환원 200조",youthdaily.co.kr,,https://www.youthdaily.co.kr/news/article.html?no=231452
+2026-12-22,20261221,보도,,"[속보] 유니테스트, SK하이닉스와 356억원 규모 HBM4 검사장비 공급계약...",cbci.co.kr,,https://www.cbci.co.kr/news/articleView.html?idxno=637976
+2026-12-22,20261221,보도,,용인 SK하이닉스 방류수에 '세계 최고 수준' 수질기준…고삼저수지 우회...,mbn.co.kr,,https://n.news.naver.com/mnews/article/057/0001983543?sid=102
+2026-12-22,20261221,보도,,"[특징주] 삼성전자·SK하이닉스, 美 반도체 수출 규제.. '혼조세'",g-enews.com,,https://www.g-enews.com/view.php?ud=20261221093728926244093b5d4e_1
+2026-12-22,20261221,보도,,"유니테스트, SK하이닉스와 356억 규모 공급계약 체결",jasm.co.kr,,https://www.jasm.co.kr/news/view/328764/?sc=Naver
+2026-12-22,20261221,보도,,"“2028년까지 메모리 공급 부족”⋯KB증권, 삼성전자·SK하이닉스 최선...",viva100.com,,https://www.viva100.com/article/20261221500235
+2026-12-22,20261221,보도,,"[공시]유니테스트, SK하이닉스에 356억원 규모 HBM4 검사장비 공급",finomy.com,,http://www.finomy.com/news/articleView.html?idxno=270573
+2026-12-22,20261221,보도,,"SK하이닉스, 코스피 반도체 주도권 이어갈까…주간 상승률 5.15%",jemin.com,,https://www.jemin.com/news/articleView.html?idxno=853865
+2026-12-22,20261221,보도,,美 AI 투자 우려 완화...삼성전자·SK하이닉스는 '장중 혼조',choicenews.co.kr,,http://www.choicenews.co.kr/news/articleView.html?idxno=174201
+2026-12-22,20261221,보도,,"삼성전자·SK하이닉스, 120조 투자경쟁…AI 반도체 생산부터 패키징까지...",seouleconews.com,,http://www.seouleconews.com/news/articleView.html?idxno=95782
+2026-12-22,20261221,보도,,"HBM 79% 쥔 삼성·SK하이닉스, 美 칩 통제법의 '조건부 승자'",g-enews.com,,https://www.g-enews.com/view.php?ud=202612211102137982fbbec65dfb_1
+2026-12-22,20261221,보도,,"[특징주] 유니테스트, SK하이닉스와 반도체 검사장비 공급계약에 강세",biztribune.co.kr,,http://www.biztribune.co.kr/news/articleView.html?idxno=364762
+2026-12-22,20261221,보도,,"""SK하이닉스, 면접만 보러 가도 되나요?""…지원자들 앞에 펼쳐진 뜻밖의...",view.asiae.co.kr,,https://n.news.naver.com/mnews/article/277/0005859051?sid=101
+2026-12-22,20261221,보도,,삼성·SK하이닉스 올해 설비투자 120조원대…용인·HBM4 속도전,gokorea.kr,,https://www.gokorea.kr/news/articleView.html?idxno=889945
+2026-12-22,20261221,보도,,"“삼성전자, 내년 HBM 출하량 1위 전망… 점유율 40%로 SK하이닉스 추월...",biz.chosun.com,,https://n.news.naver.com/mnews/article/366/0001212982?sid=105
+2026-12-22,20261221,보도,,"삼성전자, 내년 HBM 출하량 1위 전망…SK하이닉스 추월하나",slist.kr,,https://www.slist.kr/news/articleView.html?idxno=791357
+2026-12-22,20261221,보도,,"SK하이닉스에 전력 공급… 한국남동발전, 해남 태양광에 금융조달 협약",newscj.com,,https://www.newscj.com/news/articleView.html?idxno=3459195
+2026-12-22,20261221,보도,,"삼성전자, 내년 HBM 출하량 점유율 40%로 1위 전망…SK하이닉스는 2위",mk.co.kr,,https://n.news.naver.com/mnews/article/009/0005780596?sid=101
+2026-12-22,20261221,보도,,SK하이닉스·삼성전자 3.2조원 거래…현대차·정보보안주 강세,kjdaily.com,,http://www.kjdaily.com/article.php?aid=1797823355695984276
+2026-12-22,20261221,보도,,"이코노미스트 ""韓, 올해 경제 성적 2위""…삼성·SK하이닉스 덕",newsis.com,,https://n.news.naver.com/mnews/article/003/0014396615?sid=104
+2026-12-22,20261221,보도,,"삼성전자·SK하이닉스에 中 창신까지…미래에셋운용, 메모리 패권 경쟁...",popcornnews.net,,http://www.popcornnews.net/news/articleView.html?idxno=144940
+2026-12-22,20261221,보도,,"韓, 英이코노미스트 선정 올해 경제 성적 2위…""삼성·SK하이닉스 수혜...",ajunews.com,,https://www.ajunews.com/view/20261221131158055
+2026-12-22,20261221,보도,,"[영상]삼성전자·SK하이닉스, 올해 설비투자 120조원대 전망",businessplus.kr,,https://www.businessplus.kr/news/articleView.html?idxno=121814
+2026-12-22,20261221,보도,,"삼성전자·SK하이닉스, 반도체 투자 120조…내년 더 늘린다",metroseoul.co.kr,,https://www.metroseoul.co.kr/article/20261221500496
+2026-12-22,20261221,보도,,"삼성전자·SK하이닉스, 올해 반도체 설비투자 120조원대… 중장기 속도...",newscj.com,,https://www.newscj.com/news/articleView.html?idxno=3459220
+2026-12-22,20261221,보도,,"삼성전자, 내년 HBM 출하량 1위 오른다…점유율 40%로 SK하이닉스 추월",asiatime.co.kr,,https://www.asiatime.co.kr/article/20261221500311
+2026-12-22,20261221,보도,,"마이크론, 2028년 물량 절반 가까이 계약… 삼성전자·SK하이닉스 공급...",s-journal.co.kr,,https://www.s-journal.co.kr/news/articleView.html?idxno=46594
+2026-12-22,20261221,보도,,SK하이닉스 124만6000원…1조9152억원 거래 속 연말 HBM 증산 점검,job-post.co.kr,,https://www.job-post.co.kr/news/articleView.html?idxno=246731
+2026-12-22,20261221,보도,,"“보안 때문인데…” ‘호텔 면접’ 화제 된 SK하이닉스, 연말까지 대규...",dnews.co.kr,,https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612210948216060114
+2026-12-22,20261221,보도,,"삼성전자·SK하이닉스, 올해 반도체 설비투자 120조 원대 전망",news.bbsi.co.kr,,https://news.bbsi.co.kr/news/articleView.html?idxno=4126085
+2026-12-22,20261221,보도,,"삼성전자, 내년 HBM 출하량 40% 1위 전망…SK하이닉스 추월할 듯",edaily.co.kr,,https://n.news.naver.com/mnews/article/018/0006428685?sid=101
+2026-12-22,20261221,보도,,"[공시 Pick] 유니테스트, SK하이닉스와 356억 수주에 장중 10%대 급등",news2day.co.kr,,https://www.news2day.co.kr/article/20261221500173
+2026-12-22,20261221,보도,,"""삼성전자, 내년 HBM 점유율 40% 1위 등극…SK하이닉스 37% 2위""",news1.kr,,https://n.news.naver.com/mnews/article/421/0009356983?sid=101
+2026-12-22,20261221,보도,,테스 11만3500원…SK하이닉스 장비 계약 규모 184억원,job-post.co.kr,,https://www.job-post.co.kr/news/articleView.html?idxno=246794
+2026-12-22,20261221,보도,,"[르포] ""9만평 땅에 전력·용수 다 갖췄어요"" SK하이닉스 팹 기대감에 들...",newsis.com,,https://n.news.naver.com/mnews/article/003/0014396998?sid=101
+2026-12-22,20261221,보도,,"삼성전자, 내년 HBM 출하량 1위 전망…SK하이닉스 제칠까",ppss.kr,,https://www.ppss.kr/news/articleView.html?idxno=327808
+2026-12-22,20261221,보도,,"""삼성전자, 내년 HBM 출하량 1위 탈환""…SK하이닉스 제치고 40% 전망",delighti.co.kr,,https://www.delighti.co.kr/news/articleView.html?idxno=127158
+2026-12-22,20261221,보도,,"삼성전자, 내년 HBM 출하량 1위 전망…SK하이닉스 추월",metroseoul.co.kr,,https://www.metroseoul.co.kr/article/20261221500719
+2026-12-22,20261221,보도,,"삼성전자·SK하이닉스, HBM 완판 이후 경쟁…추가 물량에 가격 프리미엄...",greened.kr,,https://www.greened.kr/news/articleView.html?idxno=358118
+2026-12-22,20261221,보도,,김보라 안성시장 “SK하이닉스 방류수 철저 관리…농업용수·농지 보호...,kyeonggi.com,,https://n.news.naver.com/mnews/article/666/0000137642?sid=102
+2026-12-22,20261221,보도,,"삼성전자, 내년 HBM 출하량 세계 1위 전망… SK하이닉스 추월 예상",hankookilbo.com,,https://n.news.naver.com/mnews/article/469/0000972727?sid=105
+2026-12-22,20261221,보도,,"미래에셋운용, 글로벌 메모리 반도체 ETF 출시…삼성·SK하이닉스 담는...",daily.hankooki.com,,https://daily.hankooki.com/news/articleView.html?idxno=1437598
+2026-12-22,20261221,보도,,"삼성전자, 내년 HBM 출하량 점유율 1위 전망… HBM4 앞세워 SK하이닉스 추...",mediawatch.kr,,https://www.mediawatch.kr/news/article.html?no=262210
+2026-12-22,20261221,보도,,삼성전자 내년 HBM 출하량 세계 1위 전망...SK하이닉스 추월,kgnews.co.kr,,https://www.kgnews.co.kr/news/article.html?no=924607
+2026-12-22,20261221,보도,,현대차 주가 15.23% 급등...삼성전자·SK하이닉스 동반 상승,slist.kr,,https://www.slist.kr/news/articleView.html?idxno=791413
+2026-12-22,20261221,보도,,올해 삼성전자·SK하이닉스 반도체 설비투자 120조대 전망,mbnmoney.mbn.co.kr,,http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005988639
+2026-12-22,20261221,보도,,삼성전자·SK하이닉스부터 팹리스까지…시스템반도체 투자 열기,pinpointnews.co.kr,,https://www.pinpointnews.co.kr/news/articleView.html?idxno=516367
+2026-12-22,20261221,보도,,"삼성전자, 수출 호조에 4.2% 급등…SK하이닉스도 1.8%↑(종합)",yna.co.kr,,https://n.news.naver.com/mnews/article/001/0016512151?sid=101
+2026-12-22,20261221,보도,,"삼성전자, 내년 HBM 출하량 SK하이닉스 제치고 1위 전망",news.einfomax.co.kr,,https://news.einfomax.co.kr/news/articleView.html?idxno=4450650
+2026-12-22,20261221,보도,,[거래소 외국인] 현대차 집중 매수…삼성전자·SK하이닉스는 대량 매도,pinpointnews.co.kr,,https://www.pinpointnews.co.kr/news/articleView.html?idxno=516376
+2026-12-22,20261221,보도,,[거래소 기관] 삼성전자·SK하이닉스 대거 매수…이차전지·바이오는 팔...,pinpointnews.co.kr,,https://www.pinpointnews.co.kr/news/articleView.html?idxno=516378
+2026-12-22,20261221,보도,,'18만전자' 회복하며 4.21% 상승…SK하이닉스도 1.80% 올라,kado.net,,https://n.news.naver.com/mnews/article/654/0000218305?sid=101
+2026-12-22,20261221,보도,,수출 237% 급증에 악재 뚫었다…삼성전자 4.2%·SK하이닉스 1.8%↑,globalepic.co.kr,,https://www.globalepic.co.kr/view.php?ud=2026122116080832597cc35ccc5c_29
+2026-12-22,20261221,보도,,"카운터포인트 ""삼성전자, 내년 HBM 점유율 1위…SK하이닉스는 3p 차이로...",newsworks.co.kr,,https://www.newsworks.co.kr/news/articleView.html?idxno=907566
+2026-12-22,20261221,보도,,"AI 반도체 호황 이끈 'GPU 담보대출' 불안, 삼성전자 SK하이닉스 메모리...",businesspost.co.kr,,https://www.businesspost.co.kr/BP?command=article_view&num=454978
+2026-12-22,20261221,보도,,반도체 악재에도 주가는 버텼다…삼성전자·SK하이닉스 반등 이어갈까,pinpointnews.co.kr,,https://www.pinpointnews.co.kr/news/articleView.html?idxno=516406
+2026-12-22,20261221,보도,,삼성전자 4% 넘게 급등…SK하이닉스도 1.8% 상승,biz.sbs.co.kr,,https://n.news.naver.com/mnews/article/374/0000550587?sid=101
+2026-12-22,20261221,보도,,삼성전자 4.21%·SK하이닉스 1.80% 상승 마감,kjdaily.com,,http://www.kjdaily.com/article.php?aid=1797838222695995276
+2026-12-22,20261221,보도,,[코스피 지수선물 옵션] 삼성전자·SK하이닉스 선물 거래 집중…자동차...,pinpointnews.co.kr,,https://www.pinpointnews.co.kr/news/articleView.html?idxno=516410
+2026-12-22,20261221,보도,,"'엎치락뒤치락' HBM…""삼성전자, 내년 SK하이닉스 제치고 1위"" 전망",newsian.co.kr,,https://www.newsian.co.kr/news/articleView.html?idxno=103576
+2026-12-22,20261221,보도,,"삼성전자, 수출 호조에 4.2% 급등…SK하이닉스도 1.8%↑",getnews.co.kr,,https://www.getnews.co.kr/news/articleView.html?idxno=891486
+2026-12-22,20261221,보도,,SK하이닉스 해외 무기한 선물 한달 98조원…본주 거래액 맞먹어,yna.co.kr,,https://n.news.naver.com/mnews/article/001/0016512352?sid=101
+2026-12-22,20261221,보도,,삼성전자·SK하이닉스 공매도 36% 감소…12월 잔고 흐름은 정반대,topstarnews.net,,https://www.topstarnews.net/news/articleView.html?idxno=16306075
+2026-12-22,20261221,보도,,“삼성전자가 SK하이닉스 앞설 것”…HBM 판도 바뀌나,mk.co.kr,,https://n.news.naver.com/mnews/article/024/0000110493?sid=101
+2026-12-22,20261221,보도,,SK하이닉스 해외 무기한 선물 한달 98조원…본주 거래액 맞먹어,biz.sbs.co.kr,,https://n.news.naver.com/mnews/article/374/0000550600?sid=101
+2026-12-22,20261221,보도,,"삼성전자·SK하이닉스, 올해 반도체 투자 120조원대…AI 시장 선점 '속도...",smarttimes.co.kr,,http://www.smarttimes.co.kr/news/articleView.html?idxno=51643
+2026-12-22,20261221,보도,,"삼성전자·SK하이닉스, 4분기도 사상 최대 전망…전방 수요 둔화 변수로",ddaily.co.kr,,https://n.news.naver.com/mnews/article/138/0002252891?sid=105
+2026-12-22,20261221,보도,,"삼성전자, 내년 HBM 점유율 40% 전망…SK하이닉스 앞서나",m-i.kr,,https://www.m-i.kr/news/articleView.html?idxno=2033699
+2026-12-22,20261221,보도,,"안성시, SK하이닉스 방류수 추가협약…수질은 법으로 묶고 바이패스는 ...",joongboo.com,,https://www.joongboo.com/news/articleView.html?idxno=363745877
+2026-12-22,20261221,보도,,"설비투자·주주환원에도 현금 체력 견조...SK하이닉스, 재무안정성 유지",wolyo.co.kr,,https://www.wolyo.co.kr/news/articleView.html?idxno=322479
+2026-12-22,20261221,보도,,"[ESGX 이슈 5] 정부·SK하이닉스, 탄소제거 산업 육성…미래 실적 선구매",etoday.co.kr,,https://www.etoday.co.kr/news/view/2663397
+2026-12-22,20261221,보도,,"삼성전자·SK하이닉스, 올해 반도체 설비투자 120조원대 전망",biz.chosun.com,,https://n.news.naver.com/mnews/article/366/0001213105?sid=105
+2026-12-22,20261221,보도,,"삼성전자, 4.2% 급등 '18만 5,600원'…SK하이닉스도 1.8% 오른 124만 7,000 ...",ikbc.co.kr,,https://n.news.naver.com/mnews/article/660/0000124107?sid=101
+2026-12-22,20261221,보도,,"이찬진, 레버리지 ETF 상장폐지 논의…삼성전자·SK하이닉스 투자금은 ...",topstarnews.net,,https://www.topstarnews.net/news/articleView.html?idxno=16306130
+2026-12-22,20261221,보도,,"SK하이닉스, 국장만큼 코인 선물 거래…차트로 본 99% 추격전 '규제 딜레...",financialpost.co.kr,,https://www.financialpost.co.kr/news/articleView.html?idxno=308014
+2026-12-22,20261221,보도,,60조 자사주 매입에도 밀린 SK하이닉스…주가 방어 '한계',sidae.com,,https://n.news.naver.com/mnews/article/417/0001168702?sid=101
+2026-12-22,20261221,보도,,"해외 상장 SK하이닉스 ‘무기한 선물’, 11월 98조원 거래…본주 맞먹어",hani.co.kr,,https://n.news.naver.com/mnews/article/028/0002837909?sid=101
+2026-12-22,20261221,보도,,"SK하이닉스, 해외 ‘무기한 선물’ 11월 한달 98조…본주 거래액 맞먹어",segye.com,,https://n.news.naver.com/mnews/article/022/0004184770?sid=101
+2026-12-22,20261221,보도,,SK하이닉스 협력사간 특수배관 특허분쟁…BKM 잇단 패소,zdnet.co.kr,,https://n.news.naver.com/mnews/article/092/0002450475?sid=105
+2026-12-22,20261221,보도,,삼성전자 HBM 점유율 40% 역전 전망…SK하이닉스 동반 성장·파운드리 수...,topstarnews.net,,https://www.topstarnews.net/news/articleView.html?idxno=16306284
+2026-12-22,20261221,보도,,"SK하이닉스 사내벤처서 출발한 더에이스컴퍼니, 반도체 공정 AI로 국무총...",venturesquare.net,,https://www.venturesquare.net/1139046/
+2026-12-22,20261221,보도,,코인시장서도 뜨거운 SK하이닉스…한 달 거래액만 98조원,wowtv.co.kr,,https://n.news.naver.com/mnews/article/215/0001277026?sid=101
+2026-12-22,20261222,보도,,"KB증권 ""메모리 공급 부족 지속""…삼성전자·SK하이닉스 최선호주",kjdaily.com,,http://www.kjdaily.com/article.php?aid=1797866490695980276
+2026-12-22,20261222,보도,,SK하이닉스 해외 무기한 선물 거래 98조원…본주 거래액 맞먹어,kjdaily.com,,http://www.kjdaily.com/article.php?aid=1797866668695998276
+2026-12-22,20261222,보도,,"삼성전자·SK하이닉스, 올해 설비투자 120조원대 전망",kjdaily.com,,http://www.kjdaily.com/article.php?aid=1797866901695978276
+2026-12-22,20261222,보도,,"KB증권 ""삼성전자, 내년 HBM 점유율 40%…SK하이닉스 제치고 1위""",popcornnews.net,,http://www.popcornnews.net/news/articleView.html?idxno=145015
+2026-12-22,20261222,보도,,"""삼성전자, 내년 HBM 시장 1위 전망…SK하이닉스 앞지른다""",edaily.co.kr,,https://n.news.naver.com/mnews/article/018/0006428999?sid=101
+2026-12-22,20261222,보도,,"삼성전자, 내년 HBM 왕좌 탈환?⋯점유율 40%로 SK하이닉스 추월 전망",autodaily.co.kr,,https://www.autodaily.co.kr/news/articleView.html?idxno=603178
+2026-12-22,20261222,보도,,美 기술주 강세에도 반도체는 약세…삼성전자·SK하이닉스 프리마켓서 ...,ziksir.com,,https://www.ziksir.com/news/articleView.html?idxno=157907
+2026-12-22,20261222,보도,,"SK하이닉스, 美·英·EU에 'sHBM' 상표 출원…표준형·맞춤형 HBM 구분하...",pinpointnews.co.kr,,https://www.pinpointnews.co.kr/news/articleView.html?idxno=516368
+2026-12-22,20261222,보도,,"KB證 “삼성전자, 내년 HBM 점유율 40%…SK하이닉스 제치고 1위” [코주부...",sedaily.com,,https://n.news.naver.com/mnews/article/011/0004695279?sid=101
+2026-12-22,20261222,보도,,"호텔 빌리고 마카롱까지···SK하이닉스, '채용 쇼' 벌이나",the-today.com,,https://www.the-today.com/news/articleView.html?idxno=95554
+2026-12-22,20261222,보도,,"[온체인 주식선물] SK하이닉스, 정규장 종가보다 1.18% 할인",tokenpost.kr,,https://www.tokenpost.kr/news/insights/458387
+2026-12-22,20261222,보도,,"KB증권 ""삼성전자, 내년 HBM 시장 1위 탈환.. SK하이닉스 추월""",g-enews.com,,https://www.g-enews.com/view.php?ud=20261222082950993144093b5d4e_1
+2026-12-22,20261222,보도,,"[증시전망대] 美, 中 AI반도체 더 조인다…삼성·SK하이닉스 '직격탄 vs ...",newsroad.co.kr,,http://www.newsroad.co.kr/news/articleView.html?idxno=69989
+2026-12-22,20261222,보도,,"[속보]삼성전자, SK하이닉스 나란히 약보합 개장",newsis.com,,https://n.news.naver.com/mnews/article/003/0014398330?sid=101
+2026-12-22,20261222,보도,,"""판 뒤집힌다""...SK하이닉스, '충격' 전망",magazine.hankyung.com,,https://n.news.naver.com/mnews/article/050/0000114771?sid=101
+2026-12-22,20261222,보도,,"SK하이닉스, 삼성전자에 HBM 1위 내주나…점유율 하락에도 출하량 늘어...",topstarnews.net,,https://www.topstarnews.net/news/articleView.html?idxno=16306649
+2026-12-22,20261222,보도,,"美 의회, 대중국 반도체 수출 빗장 더 죈다…삼성·SK하이닉스 영향은",jnilbo.com,,https://www.jnilbo.com/news/articleView.html?idxno=90000096001
+2026-12-22,20261222,보도,,"SK하이닉스, 20조원 자사주 취득 완료...주주환원·임직원 보상 활용",hansbiz.co.kr,,http://www.hansbiz.co.kr/news/articleView.html?idxno=896992
+2026-12-22,20261222,보도,,코스피 0.54% 내린 5261.63 개장…삼성전자·SK하이닉스 약세,gukjenews.com,,https://www.gukjenews.com/news/articleView.html?idxno=3789294
+2026-12-22,20261222,보도,,"[특징주] 삼성전자·SK하이닉스, 美 대중 반도체 규제 강화에 동반 약세",viva100.com,,https://www.viva100.com/article/20261222500175
+2026-12-22,20261222,보도,,"[위클리오늘] 삼전, 2027년 HBM 점유율 1위 전망…SK하이닉스 추월한다",weeklytoday.com,,http://www.weeklytoday.com/news/articleView.html?idxno=806446
+2026-12-22,20261222,보도,,"코스피, 외국인·기관 순매도에 약세.. 삼성전자·SK하이닉스 하락",smarttoday.co.kr,,https://www.smarttoday.co.kr/ko-kr/articles/114826
+2026-12-22,20261222,보도,,[특징주] 美 대중 반도체 규제 우려 확산…삼성전자·SK하이닉스 동반 ...,ekn.kr,,https://www.ekn.kr/web/view.php?key=20261222026246533
+2026-12-22,20261222,보도,,"[특징주] 삼성전자·SK하이닉스, 美 수출 규제 강화.. 동반 '하락'",g-enews.com,,https://www.g-enews.com/view.php?ud=20261222093156253644093b5d4e_1
+2026-12-22,20261222,보도,,[특징주] 美 반도체 규제 강화⋯삼성전자·SK하이닉스 2%대↓,inews24.com,,https://n.news.naver.com/mnews/article/031/0001086038?sid=101
+2026-12-22,20261222,보도,,코스피 하락 출발…美 반도체 수출통제 강화에 삼성전자·SK하이닉스 약...,mediafine.co.kr,,https://www.mediafine.co.kr/news/articleView.html?idxno=97246
+2026-12-22,20261222,보도,,美 대중 수출규제 우려…삼성전자·SK하이닉스 2% 하락[핫종목],news1.kr,,https://n.news.naver.com/mnews/article/421/0009358368?sid=101
+2026-12-22,20261222,보도,,"삼성전자, 내년 HBM 점유율 40% 전망…SK하이닉스 제치고 1위",sedaily.com,,https://n.news.naver.com/mnews/article/011/0004695346?sid=101
+2026-12-22,20261222,보도,,10년 전 SK하이닉스에 1억 넣어 집 샀다던 소유...드디어 입 열었다,insight.co.kr,,https://www.insight.co.kr/news/587051
+2026-12-22,20261222,보도,,[메가이슈] 美 반도체 수출통제법 하원 통과…삼성·SK하이닉스 '양날의...,megaeconomy.co.kr,,https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065575586339374
+2026-12-22,20261222,보도,,"SK하이닉스, 美 4개 부문 사업계획 하나로…커스텀 HBM 시대 대응",newspim.com,,https://www.newspim.com/news/view/20261222000561
+2026-12-22,20261222,보도,,"미래에셋운용, 글로벌 메모리 톱10 ETF 상장…삼성전자·SK하이닉스 등 ...",beyondpost.co.kr,,http://www.beyondpost.co.kr/view.php?ud=202612221044583676be44c0aacd_30
+2026-12-22,20261222,보도,,SK하이닉스 '방류수'에 농민 불안 … 우회관로 완공까지 5년,safetimes.co.kr,,https://www.safetimes.co.kr/news/articleView.html?idxno=248838
+2026-12-22,20261222,보도,,"젠슨 황 사태 후폭풍, 삼성·SK하이닉스까지…中공장 장비 반입 ‘빨간...",joongang.co.kr,,https://n.news.naver.com/mnews/article/025/0003574349?sid=105
+2026-12-22,20261222,보도,,"SK하이닉스, 솔리다임 인수 조건 해제 눈앞…낸드사업 더 유리해진다",bloter.net,,https://n.news.naver.com/mnews/article/293/0000095213?sid=101
+2026-12-22,20261222,보도,,엔비디아發 수출통제 후폭풍…삼성전자·SK하이닉스도 '촉각',m-i.kr,,https://www.m-i.kr/news/articleView.html?idxno=2034017
+2026-12-22,20261222,보도,,삼성전자·SK하이닉스 주가 하락…외국인 10거래일간 7조7천억원 순매도...,topstarnews.net,,https://www.topstarnews.net/news/articleView.html?idxno=16306821
+2026-12-22,20261222,보도,,"삼성전자·SK하이닉스, 日 반도체 핵심 부품 확보 비상..국내 기업 MKP에...",kpenews.com,,https://kpenews.com/View.aspx?No=4369534
+2026-12-22,20261222,보도,,미국 의회 대중 반도체 봉쇄법 가결..삼성·SK하이닉스 장비 수출도 압...,kpenews.com,,https://kpenews.com/View.aspx?No=4369488
+2026-12-22,20261222,보도,,삼성전자·SK하이닉스 동반 약세… 美 반도체 수출통제 강화에 中 사업...,mediawatch.kr,,https://www.mediawatch.kr/news/article.html?no=262228
+2026-12-22,20261222,보도,,삼성전자·SK하이닉스 2.3조원 거래…전날보다 26.6%↓,kjdaily.com,,http://www.kjdaily.com/article.php?aid=1797910397696086276
+2026-12-22,20261222,보도,,"[2026 IT 결산] 삼성전자·SK하이닉스, 반도체 장기계약의 이면",newsroad.co.kr,,http://www.newsroad.co.kr/news/articleView.html?idxno=70013
+2026-12-22,20261222,보도,,"코스피, 2%대 급락하며 5100선…삼성전자 18만원·SK하이닉스 120만원 붕...",slist.kr,,https://www.slist.kr/news/articleView.html?idxno=791691
+2026-12-22,20261222,보도,,"소유, 10년 전 SK하이닉스 1억 투자설 해명 ""그랬으면 연예인 안 했을 것...",tvdaily.co.kr,,https://m.entertain.naver.com/article/440/0000057122
+2026-12-22,20261222,보도,,"[단독] SK하이닉스, 美 실밸에 ‘AI 테스트베드’ 구축...데이터센터에...",chosun.com,,https://n.news.naver.com/mnews/article/023/0004016879?sid=105
+2026-12-22,20261222,보도,,SK하이닉스 ADR 美 상장 5개월…국내 주식과 가격 격차 확대,newspim.com,,https://www.newspim.com/news/view/20261222000376
+2026-12-22,20261222,보도,,"SK하이닉스, 내년 1분기 P&T6에 'HBM4 테스터' 48대 반입 윤곽",fetv.co.kr,,https://www.fetv.co.kr/news/articleView.html?idxno=315804
+2026-12-22,20261222,보도,,"[2026 오너십 권력지도]SK하이닉스·KT&G, CEO 성적표부터 바꿨다.",the-today.com,,https://www.the-today.com/news/articleView.html?idxno=95568
+2026-12-22,20261222,보도,,"삼성, HBM4E 생산 확대 본격화…2027년 SK하이닉스 제치고 HBM 시장 1위 전...",kbench.com,,https://kbench.com/?q=node/284367
+2026-12-22,20261222,보도,,"SK하이닉스, 120만원선 내줘…4분기 HBM4 주력 제품으로 제시",job-post.co.kr,,https://www.job-post.co.kr/news/articleView.html?idxno=247053
+2026-12-22,20261222,보도,,삼성전자·SK하이닉스 이어 삼성전기도 웃는다…AI 호황에 영업익 5조원...,joongangenews.com,,https://www.joongangenews.com/news/articleView.html?idxno=572836
+2026-12-22,20261222,보도,,"[서학개미 레이더] SK하이닉스 주가 4.5% 급락…코스피 장중 5,200 깨졌다",coinreaders.com,,http://coinreaders.com/280448
+2026-12-22,20261222,보도,,"삼성전자, SK하이닉스 제치고 2027년 글로벌 'HBM 출하량 1위' 등극 전망",opinionnews.co.kr,,http://www.opinionnews.co.kr/news/articleView.html?idxno=148713
+2026-12-22,20261222,보도,,"삼성전자, 내년 SK하이닉스 앞선다?…KB證, HBM 시장 점유율 역전 전망",fnnews.com,,https://n.news.naver.com/mnews/article/014/0005623108?sid=101
+2026-12-22,20261222,보도,,"[속보]삼성전자 3.61%, SK하이닉스 5.21% 하락 마감",newsis.com,,https://n.news.naver.com/mnews/article/003/0014400077?sid=101
+2026-12-22,20261222,보도,,"삼성전자, 내년 HBM 점유율 40%…SK하이닉스 제친다",jnilbo.com,,https://www.jnilbo.com/news/articleView.html?idxno=90000096302
+2026-12-22,20261222,보도,,안성시 SK하이닉스 방류수 안전대책 발표…바이패스 완공 전까지 관리 ...,kgnews.co.kr,,https://www.kgnews.co.kr/news/article.html?no=924699
+2026-12-22,20261222,보도,,코스피 2.2% 하락 마감…美 반도체 수출통제 우려에 SK하이닉스 5.2%↓,etnews.com,,https://n.news.naver.com/mnews/article/030/0003499746?sid=101
+2026-12-22,20261222,보도,,[거래소 외국인] 삼성전자·SK하이닉스 팔고 셀트리온·바이오주 집중 ...,pinpointnews.co.kr,,https://www.pinpointnews.co.kr/news/articleView.html?idxno=516791
+2026-12-22,20261222,보도,,"코스피, 어제 상승분 대부분 반납‥삼성전자 3%↓·SK하이닉스 5%↓",imnews.imbc.com,,https://n.news.naver.com/mnews/article/214/0001543759?sid=101
+2026-12-22,20261222,보도,,삼성전자·SK하이닉스 주가 급락에도 공매도 67% 감소…외국인 매도 주...,topstarnews.net,,https://www.topstarnews.net/news/articleView.html?idxno=16307025
+2026-12-22,20261222,보도,,"정부, 반도체 전력망 예타 면제·2.5조 보증..SK하이닉스 용인 1호 1분기...",kpenews.com,,https://kpenews.com/View.aspx?No=4370232
+2026-12-22,20261222,보도,,"美, 대중 반도체 수출규제 강화…삼성전자·SK하이닉스에도 불똥",imaeil.com,,https://n.news.naver.com/mnews/article/088/0001047312?sid=101
+2026-12-22,20261222,보도,,AI 데이터센터 투자 확대…HD현대일렉트릭·SK하이닉스 주목,pinpointnews.co.kr,,https://www.pinpointnews.co.kr/news/articleView.html?idxno=516813
+2026-12-22,20261222,보도,,"안성 고삼 주민들, “5년간 오폐수 방류 용인한 셈”...SK하이닉스 방류...",kgnews.co.kr,,https://www.kgnews.co.kr/news/article.html?no=924856
+2026-12-22,20261222,보도,,[코스피 지수선물 옵션] 삼성전자·SK하이닉스 선물 동반 급락…자동차...,pinpointnews.co.kr,,https://www.pinpointnews.co.kr/news/articleView.html?idxno=516825
+2026-12-22,20261222,보도,,삼성전자 3.61%·SK하이닉스 5.21% 하락 마감,kjdaily.com,,http://www.kjdaily.com/article.php?aid=1797925751696101276
+2026-12-22,20261222,보도,,"반도체 수출 237% 뛰었는데…삼성·SK하이닉스, 메모리 고점론 넘어설까",socialvalue.kr,,https://www.socialvalue.kr/news/view/1065600422049472
+2026-12-22,20261222,보도,,中 잡으려는 美에 '새우등'…삼성전자·SK하이닉스 주가 동반 하락,imaeil.com,,https://n.news.naver.com/mnews/article/088/0001047355?sid=101
+2026-12-22,20261222,보도,,"SK하이닉스, 미국 실리콘밸리에 AI 칩 테스트베드 구축",yna.co.kr,,https://n.news.naver.com/mnews/article/001/0016515131?sid=101
+2026-12-22,20261222,보도,,"SK하이닉스, 미국 실리콘밸리에 AI 칩 테스트베드 구축 진행",livebiz.today,,https://www.livebiz.today/news/articleView.html?idxno=207961
+2026-12-22,20261222,보도,,"SK하이닉스, 美 실리콘밸리에 AI 테스트베드 구축",news.einfomax.co.kr,,https://news.einfomax.co.kr/news/articleView.html?idxno=4450892
+2026-12-22,20261222,보도,,"SK하이닉스 미국 실리콘밸리에 'AI 테스트베드' 구축, 고객사 칩과 조합...",businesspost.co.kr,,https://www.businesspost.co.kr/BP?command=article_view&num=455118
+2026-12-22,20261222,보도,,"SK하이닉스, 美 실리콘밸리에 AI 칩 테스트 베드 … 차세대 메모리 검증",biz.newdaily.co.kr,,https://biz.newdaily.co.kr/site/data/html/2026/12/22/2026122250367.html
+2026-12-22,20261222,보도,,"[그래픽] SK하이닉스, 미국 실리콘밸리에 테스트용 데이터센터 구축",yna.co.kr,,https://n.news.naver.com/mnews/article/001/0016515166?sid=101
+2026-12-22,20261222,보도,,"SK하이닉스, 美실리콘밸리에 AI메모리 테스트베드 구축..고객사와 협력...",fnnews.com,,https://n.news.naver.com/mnews/article/014/0005623323?sid=101
+2026-12-22,20261222,보도,,"SK하이닉스, 美 실리콘밸리에 'AI 칩 테스트베드' 구축",yonhapnewstv.co.kr,,https://n.news.naver.com/mnews/article/422/0000938911?sid=101
+2026-12-22,20261222,보도,,"SK하이닉스, 실리콘밸리에 시험용 AI 칩 데이터센터 구축",view.asiae.co.kr,,https://n.news.naver.com/mnews/article/277/0005859912?sid=101
+2026-12-22,20261222,보도,,"SK하이닉스, 미국 실리콘밸리에 AI 칩 테스트베드 구축",segye.com,,https://n.news.naver.com/mnews/article/022/0004185137?sid=101
+2026-12-22,20261222,보도,,삼성전자·SK하이닉스 거래대금 4.7조원…32.77% 감소,kjdaily.com,,http://www.kjdaily.com/article.php?aid=1797939981696197276
+2026-12-22,20261222,보도,,"SK하이닉스, ‘AI칩+메모리’ 실전 검증 거점 美에 만든다",g-enews.com,,https://www.g-enews.com/view.php?ud=20261222204629463327fa31d75c_1
+2026-12-22,20261222,보도,,"SK하이닉스, 美 실리콘밸리에 AI 테스트베드 구축…차세대 메모리 검증",dnews.co.kr,,https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612222050344940506
+2026-12-22,20261222,보도,,"SK하이닉스, 美 실리콘밸리에 AI 테스트베드 구축",newsinside.kr,,https://www.newsinside.kr/news/articleView.html?idxno=5077337
+2026-12-22,20261222,보도,,"SK하이닉스, 美 실리콘밸리에 AI 데이터센터 구축…엔비디아·AMD와 메모...",joongangenews.com,,https://www.joongangenews.com/news/articleView.html?idxno=572986
