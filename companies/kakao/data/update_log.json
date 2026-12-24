@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-24 00:10 KST",
+    "checked_at": "2026-12-25 00:05 KST",
     "corp_code": "00258801",
     "reports_total": 29,
     "new_reports": [],
@@ -15,55 +15,61 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-24 00:10 KST",
-    "rows": 969,
-    "last_date": "2026-12-22",
-    "last_close": 30400,
+    "checked_at": "2026-12-25 00:05 KST",
+    "rows": 970,
+    "last_date": "2026-12-23",
+    "last_close": 30700,
     "source": "Yahoo Finance 035720.KS 일봉 (분할 반영 종가)",
     "index": "^KS11"
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-12-24 00:10 KST",
+    "checked_at": "2026-12-25 00:05 KST",
     "spike_days": 34,
     "with_major_disclosure": 6,
-    "news_total": 6486,
+    "news_total": 6743,
     "disclosures_total": 901,
-    "disclosures_new": 1,
+    "disclosures_new": 0,
     "rule": "시장 대비 = 등락률 − 베타×시장지수 등락률(베타는 직전 250거래일, 수정주가). |시장 대비| ≥ 평소 변동폭의 2.5배 또는 ≥ 5.0%, 연도별 상위 10일"
   },
   "search": {
-    "status": "실패",
-    "checked_at": "2026-12-24 00:10 KST",
-    "message": "요청 오류 400: {\"error\":{\"errorCode\":500,\"message\":\"검색 트렌드 API 호출 오류\"}}"
+    "status": "성공",
+    "checked_at": "2026-12-25 00:05 KST",
+    "rows": 418,
+    "groups": [
+      "카카오",
+      "NAVER"
+    ],
+    "last_period": "2026-12-21",
+    "source": "NAVER API HUB 검색어 트렌드 (주 단위, 상대 비율)"
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-12-24 00:10 KST",
-    "new": 275,
-    "total": 6486,
+    "checked_at": "2026-12-25 00:05 KST",
+    "new": 257,
+    "total": 6743,
     "first": "2026-11-12 15:26",
     "pages": 10,
     "source": "NAVER API HUB 뉴스 검색 (제목에 회사명 포함 기사만)"
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-12-24 00:10 KST",
+    "checked_at": "2026-12-25 00:05 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-12-24 00:10 KST",
-    "rows": 917,
-    "as_of": "2026-12-22",
-    "per": 35.34,
-    "pbr": 1.138
+    "checked_at": "2026-12-25 00:05 KST",
+    "rows": 918,
+    "as_of": "2026-12-23",
+    "per": 35.68,
+    "pbr": 1.149
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-12-24 00:10 KST",
+    "checked_at": "2026-12-25 00:05 KST",
     "matched": 53,
     "total": 53,
     "message": ""
