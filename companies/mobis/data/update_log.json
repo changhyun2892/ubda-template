@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-24 00:10 KST",
+    "checked_at": "2026-12-25 00:06 KST",
     "corp_code": "00164788",
     "reports_total": 19,
     "new_reports": [],
@@ -15,26 +15,26 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-24 00:10 KST",
-    "rows": 969,
-    "last_date": "2026-12-22",
-    "last_close": 450500,
+    "checked_at": "2026-12-25 00:06 KST",
+    "rows": 970,
+    "last_date": "2026-12-23",
+    "last_close": 444500,
     "source": "Yahoo Finance 012330.KS 일봉 (분할 반영 종가)",
     "index": "^KS11"
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-12-24 00:11 KST",
+    "checked_at": "2026-12-25 00:06 KST",
     "spike_days": 34,
     "with_major_disclosure": 9,
-    "news_total": 1669,
+    "news_total": 1713,
     "disclosures_total": 615,
     "disclosures_new": 0,
     "rule": "시장 대비 = 등락률 − 베타×시장지수 등락률(베타는 직전 250거래일, 수정주가). |시장 대비| ≥ 평소 변동폭의 2.5배 또는 ≥ 5.0%, 연도별 상위 10일"
   },
   "search": {
     "status": "성공",
-    "checked_at": "2026-12-24 00:10 KST",
+    "checked_at": "2026-12-25 00:06 KST",
     "rows": 627,
     "groups": [
       "현대모비스",
@@ -46,31 +46,31 @@
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-12-24 00:10 KST",
-    "new": 21,
-    "total": 1669,
+    "checked_at": "2026-12-25 00:06 KST",
+    "new": 44,
+    "total": 1713,
     "first": "2026-11-03 21:43",
     "pages": 10,
     "source": "NAVER API HUB 뉴스 검색 (제목에 회사명 포함 기사만)"
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-12-24 00:10 KST",
+    "checked_at": "2026-12-25 00:06 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-12-24 00:11 KST",
-    "rows": 952,
-    "as_of": "2026-12-22",
-    "per": 12.07,
-    "pbr": 0.805
+    "checked_at": "2026-12-25 00:06 KST",
+    "rows": 953,
+    "as_of": "2026-12-23",
+    "per": 11.91,
+    "pbr": 0.794
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-12-24 00:10 KST",
+    "checked_at": "2026-12-25 00:06 KST",
     "matched": 56,
     "total": 56,
     "message": ""
