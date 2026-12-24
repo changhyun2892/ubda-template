@@ -1,5 +1,5 @@
 {
- "started_at": "2026-12-24 00:09:43 KST",
+ "started_at": "2026-12-25 00:05:17 KST",
  "steps": [
   "collect",
   "shares",
@@ -14,52 +14,6 @@
   "verify"
  ],
  "companies": {
-  "ibk": {
-   "collect": {
-    "sec": 1.1,
-    "result": 0
-   },
-   "shares": {
-    "sec": 0.1,
-    "result": 0
-   },
-   "text": {
-    "sec": 0.1,
-    "result": 0
-   },
-   "fincheck": {
-    "sec": 0.1,
-    "result": 0
-   },
-   "stock": {
-    "sec": 0.7,
-    "result": 0
-   },
-   "search": {
-    "sec": 3.8,
-    "result": 0
-   },
-   "news": {
-    "sec": 11.4,
-    "result": 0
-   },
-   "events": {
-    "sec": 1.1,
-    "result": 0
-   },
-   "valuation": {
-    "sec": 0.1,
-    "result": 0
-   },
-   "build": {
-    "sec": 0.2,
-    "result": 0
-   },
-   "verify": {
-    "sec": 0.1,
-    "result": 0
-   }
-  },
   "jinair": {
    "collect": {
     "sec": 1.2,
@@ -78,19 +32,19 @@
     "result": 0
    },
    "stock": {
-    "sec": 0.4,
+    "sec": 0.8,
     "result": 0
    },
    "search": {
-    "sec": 2.2,
+    "sec": 1.7,
     "result": 0
    },
    "news": {
-    "sec": 5.0,
+    "sec": 4.9,
     "result": 0
    },
    "events": {
-    "sec": 1.1,
+    "sec": 1.7,
     "result": 0
    },
    "valuation": {
@@ -98,7 +52,7 @@
     "result": 0
    },
    "build": {
-    "sec": 0.2,
+    "sec": 0.3,
     "result": 0
    },
    "verify": {
@@ -108,7 +62,7 @@
   },
   "kbfg": {
    "collect": {
-    "sec": 1.4,
+    "sec": 1.8,
     "result": 0
    },
    "shares": {
@@ -128,15 +82,15 @@
     "result": 0
    },
    "search": {
-    "sec": 2.9,
+    "sec": 2.5,
     "result": 0
    },
    "news": {
-    "sec": 6.2,
+    "sec": 9.8,
     "result": 0
    },
    "events": {
-    "sec": 0.9,
+    "sec": 1.1,
     "result": 0
    },
    "valuation": {
@@ -144,7 +98,7 @@
     "result": 0
    },
    "build": {
-    "sec": 0.3,
+    "sec": 0.4,
     "result": 0
    },
    "verify": {
@@ -174,15 +128,15 @@
     "result": 0
    },
    "search": {
-    "sec": 3.9,
+    "sec": 3.8,
     "result": 0
    },
    "news": {
-    "sec": 8.5,
+    "sec": 12.3,
     "result": 0
    },
    "events": {
-    "sec": 1.0,
+    "sec": 1.1,
     "result": 0
    },
    "valuation": {
@@ -190,7 +144,7 @@
     "result": 0
    },
    "build": {
-    "sec": 0.2,
+    "sec": 0.3,
     "result": 0
    },
    "verify": {
@@ -220,15 +174,15 @@
     "result": 0
    },
    "search": {
-    "sec": 2.7,
+    "sec": 2.8,
     "result": 0
    },
    "news": {
-    "sec": 12.4,
+    "sec": 12.7,
     "result": 0
    },
    "events": {
-    "sec": 1.5,
+    "sec": 1.1,
     "result": 0
    },
    "valuation": {
@@ -236,7 +190,7 @@
     "result": 0
    },
    "build": {
-    "sec": 0.2,
+    "sec": 0.3,
     "result": 0
    },
    "verify": {
@@ -246,7 +200,7 @@
   },
   "modetour": {
    "collect": {
-    "sec": 1.1,
+    "sec": 1.0,
     "result": 0
    },
    "shares": {
@@ -266,107 +220,15 @@
     "result": 0
    },
    "search": {
-    "sec": 1.7,
+    "sec": 1.3,
     "result": 0
    },
    "news": {
-    "sec": 2.4,
+    "sec": 2.6,
     "result": 0
    },
    "events": {
-    "sec": 0.8,
-    "result": 0
-   },
-   "valuation": {
-    "sec": 0.1,
-    "result": 0
-   },
-   "build": {
-    "sec": 0.2,
-    "result": 0
-   },
-   "verify": {
-    "sec": 0.1,
-    "result": 0
-   }
-  },
-  "nongshim": {
-   "collect": {
-    "sec": 1.1,
-    "result": 0
-   },
-   "shares": {
-    "sec": 0.1,
-    "result": 0
-   },
-   "text": {
-    "sec": 0.1,
-    "result": 0
-   },
-   "fincheck": {
-    "sec": 0.1,
-    "result": 0
-   },
-   "stock": {
-    "sec": 0.4,
-    "result": 0
-   },
-   "search": {
-    "sec": 3.9,
-    "result": 0
-   },
-   "news": {
-    "sec": 2.4,
-    "result": 0
-   },
-   "events": {
-    "sec": 1.0,
-    "result": 0
-   },
-   "valuation": {
-    "sec": 0.1,
-    "result": 0
-   },
-   "build": {
-    "sec": 0.2,
-    "result": 0
-   },
-   "verify": {
-    "sec": 0.1,
-    "result": 0
-   }
-  },
-  "samsungelec": {
-   "collect": {
-    "sec": 0.8,
-    "result": 0
-   },
-   "shares": {
-    "sec": 0.1,
-    "result": 0
-   },
-   "text": {
-    "sec": 0.1,
-    "result": 0
-   },
-   "fincheck": {
-    "sec": 0.1,
-    "result": 0
-   },
-   "stock": {
-    "sec": 0.4,
-    "result": 0
-   },
-   "search": {
-    "sec": 2.9,
-    "result": 0
-   },
-   "news": {
-    "sec": 12.3,
-    "result": 0
-   },
-   "events": {
-    "sec": 1.0,
+    "sec": 0.9,
     "result": 0
    },
    "valuation": {
@@ -382,9 +244,9 @@
     "result": 0
    }
   },
-  "semco": {
+  "nongshim": {
    "collect": {
-    "sec": 0.8,
+    "sec": 0.9,
     "result": 0
    },
    "shares": {
@@ -408,11 +270,11 @@
     "result": 0
    },
    "news": {
-    "sec": 12.4,
+    "sec": 5.0,
     "result": 0
    },
    "events": {
-    "sec": 1.0,
+    "sec": 1.4,
     "result": 0
    },
    "valuation": {
@@ -420,7 +282,99 @@
     "result": 0
    },
    "build": {
-    "sec": 0.2,
+    "sec": 0.3,
+    "result": 0
+   },
+   "verify": {
+    "sec": 0.1,
+    "result": 0
+   }
+  },
+  "samsungelec": {
+   "collect": {
+    "sec": 1.1,
+    "result": 0
+   },
+   "shares": {
+    "sec": 0.1,
+    "result": 0
+   },
+   "text": {
+    "sec": 0.1,
+    "result": 0
+   },
+   "fincheck": {
+    "sec": 0.1,
+    "result": 0
+   },
+   "stock": {
+    "sec": 0.4,
+    "result": 0
+   },
+   "search": {
+    "sec": 1.3,
+    "result": 0
+   },
+   "news": {
+    "sec": 12.7,
+    "result": 0
+   },
+   "events": {
+    "sec": 1.1,
+    "result": 0
+   },
+   "valuation": {
+    "sec": 0.1,
+    "result": 0
+   },
+   "build": {
+    "sec": 0.4,
+    "result": 0
+   },
+   "verify": {
+    "sec": 0.1,
+    "result": 0
+   }
+  },
+  "semco": {
+   "collect": {
+    "sec": 1.1,
+    "result": 0
+   },
+   "shares": {
+    "sec": 0.1,
+    "result": 0
+   },
+   "text": {
+    "sec": 0.1,
+    "result": 0
+   },
+   "fincheck": {
+    "sec": 0.1,
+    "result": 0
+   },
+   "stock": {
+    "sec": 0.5,
+    "result": 0
+   },
+   "search": {
+    "sec": 1.1,
+    "result": 0
+   },
+   "news": {
+    "sec": 12.3,
+    "result": 0
+   },
+   "events": {
+    "sec": 1.1,
+    "result": 0
+   },
+   "valuation": {
+    "sec": 0.1,
+    "result": 0
+   },
+   "build": {
+    "sec": 0.3,
     "result": 0
    },
    "verify": {
@@ -430,7 +384,7 @@
   },
   "skhynix": {
    "collect": {
-    "sec": 0.8,
+    "sec": 1.0,
     "result": 0
    },
    "shares": {
@@ -458,7 +412,7 @@
     "result": 0
    },
    "events": {
-    "sec": 0.9,
+    "sec": 1.1,
     "result": 0
    },
    "valuation": {
@@ -466,7 +420,7 @@
     "result": 0
    },
    "build": {
-    "sec": 0.2,
+    "sec": 0.3,
     "result": 0
    },
    "verify": {
@@ -476,7 +430,7 @@
   },
   "apr": {
    "collect": {
-    "sec": 1.2,
+    "sec": 1.1,
     "result": 0
    },
    "shares": {
@@ -496,15 +450,15 @@
     "result": 0
    },
    "search": {
-    "sec": 1.8,
+    "sec": 1.2,
     "result": 0
    },
    "news": {
-    "sec": 1.3,
+    "sec": 2.4,
     "result": 0
    },
    "events": {
-    "sec": 0.9,
+    "sec": 0.8,
     "result": 0
    },
    "valuation": {
@@ -512,7 +466,7 @@
     "result": 0
    },
    "build": {
-    "sec": 0.2,
+    "sec": 0.3,
     "result": 0
    },
    "verify": {
@@ -538,19 +492,19 @@
     "result": 0
    },
    "stock": {
-    "sec": 0.4,
+    "sec": 0.5,
     "result": 0
    },
    "search": {
-    "sec": 2.8,
+    "sec": 1.8,
     "result": 0
    },
    "news": {
-    "sec": 1.3,
+    "sec": 2.6,
     "result": 0
    },
    "events": {
-    "sec": 0.9,
+    "sec": 1.0,
     "result": 0
    },
    "valuation": {
@@ -592,11 +546,11 @@
     "result": 0
    },
    "news": {
-    "sec": 2.4,
+    "sec": 2.5,
     "result": 0
    },
    "events": {
-    "sec": 1.0,
+    "sec": 0.9,
     "result": 0
    },
    "valuation": {
@@ -604,7 +558,7 @@
     "result": 0
    },
    "build": {
-    "sec": 0.2,
+    "sec": 0.3,
     "result": 0
    },
    "verify": {
@@ -614,53 +568,7 @@
   },
   "haitai": {
    "collect": {
-    "sec": 1.0,
-    "result": 0
-   },
-   "shares": {
-    "sec": 0.1,
-    "result": 0
-   },
-   "text": {
-    "sec": 0.1,
-    "result": 0
-   },
-   "fincheck": {
-    "sec": 0.1,
-    "result": 0
-   },
-   "stock": {
-    "sec": 0.4,
-    "result": 0
-   },
-   "search": {
-    "sec": 1.1,
-    "result": 0
-   },
-   "news": {
-    "sec": 4.9,
-    "result": 0
-   },
-   "events": {
     "sec": 0.8,
-    "result": 0
-   },
-   "valuation": {
-    "sec": 0.1,
-    "result": 0
-   },
-   "build": {
-    "sec": 0.2,
-    "result": 0
-   },
-   "verify": {
-    "sec": 0.1,
-    "result": 0
-   }
-  },
-  "hanmisemi": {
-   "collect": {
-    "sec": 1.0,
     "result": 0
    },
    "shares": {
@@ -684,7 +592,53 @@
     "result": 0
    },
    "news": {
-    "sec": 9.7,
+    "sec": 1.3,
+    "result": 0
+   },
+   "events": {
+    "sec": 0.9,
+    "result": 0
+   },
+   "valuation": {
+    "sec": 0.1,
+    "result": 0
+   },
+   "build": {
+    "sec": 0.2,
+    "result": 0
+   },
+   "verify": {
+    "sec": 0.1,
+    "result": 0
+   }
+  },
+  "hanmisemi": {
+   "collect": {
+    "sec": 0.8,
+    "result": 0
+   },
+   "shares": {
+    "sec": 0.1,
+    "result": 0
+   },
+   "text": {
+    "sec": 0.1,
+    "result": 0
+   },
+   "fincheck": {
+    "sec": 0.1,
+    "result": 0
+   },
+   "stock": {
+    "sec": 0.4,
+    "result": 0
+   },
+   "search": {
+    "sec": 1.1,
+    "result": 0
+   },
+   "news": {
+    "sec": 12.3,
     "result": 0
    },
    "events": {
@@ -706,6 +660,52 @@
   },
   "hdksoe": {
    "collect": {
+    "sec": 0.8,
+    "result": 0
+   },
+   "shares": {
+    "sec": 0.1,
+    "result": 0
+   },
+   "text": {
+    "sec": 0.1,
+    "result": 0
+   },
+   "fincheck": {
+    "sec": 0.1,
+    "result": 0
+   },
+   "stock": {
+    "sec": 0.4,
+    "result": 0
+   },
+   "search": {
+    "sec": 1.3,
+    "result": 0
+   },
+   "news": {
+    "sec": 12.6,
+    "result": 0
+   },
+   "events": {
+    "sec": 1.2,
+    "result": 0
+   },
+   "valuation": {
+    "sec": 0.1,
+    "result": 0
+   },
+   "build": {
+    "sec": 0.3,
+    "result": 0
+   },
+   "verify": {
+    "sec": 0.1,
+    "result": 0
+   }
+  },
+  "ibk": {
+   "collect": {
     "sec": 1.0,
     "result": 0
    },
@@ -726,11 +726,11 @@
     "result": 0
    },
    "search": {
-    "sec": 1.7,
+    "sec": 1.2,
     "result": 0
    },
    "news": {
-    "sec": 12.2,
+    "sec": 12.4,
     "result": 0
    },
    "events": {
@@ -742,7 +742,7 @@
     "result": 0
    },
    "build": {
-    "sec": 0.2,
+    "sec": 0.3,
     "result": 0
    },
    "verify": {
@@ -751,7 +751,7 @@
    }
   }
  },
- "finished_at": "2026-12-24 00:13:04 KST",
+ "finished_at": "2026-12-25 00:08:45 KST",
  "failed": [],
  "deferred": []
 }

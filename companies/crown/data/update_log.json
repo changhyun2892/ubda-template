@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-24 00:12 KST",
+    "checked_at": "2026-12-25 00:07 KST",
     "corp_code": "01205329",
     "reports_total": 17,
     "new_reports": [],
@@ -15,16 +15,16 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-24 00:12 KST",
-    "rows": 969,
-    "last_date": "2026-12-22",
-    "last_close": 6880,
+    "checked_at": "2026-12-25 00:07 KST",
+    "rows": 970,
+    "last_date": "2026-12-23",
+    "last_close": 6840,
     "source": "Yahoo Finance 264900.KS 일봉 (분할 반영 종가)",
     "index": "^KS11"
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-12-24 00:12 KST",
+    "checked_at": "2026-12-25 00:07 KST",
     "spike_days": 20,
     "with_major_disclosure": 1,
     "news_total": 434,
@@ -34,7 +34,7 @@
   },
   "search": {
     "status": "성공",
-    "checked_at": "2026-12-24 00:12 KST",
+    "checked_at": "2026-12-25 00:07 KST",
     "rows": 833,
     "groups": [
       "크라운제과",
@@ -47,8 +47,8 @@
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-12-24 00:12 KST",
-    "new": 1,
+    "checked_at": "2026-12-25 00:07 KST",
+    "new": 0,
     "total": 434,
     "first": "2026-06-30 08:56",
     "pages": 2,
@@ -56,22 +56,22 @@
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-12-24 00:12 KST",
+    "checked_at": "2026-12-25 00:07 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-12-24 00:12 KST",
-    "rows": 909,
-    "as_of": "2026-12-22",
-    "per": 9.44,
-    "pbr": 0.38
+    "checked_at": "2026-12-25 00:07 KST",
+    "rows": 910,
+    "as_of": "2026-12-23",
+    "per": 9.39,
+    "pbr": 0.378
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-12-24 00:12 KST",
+    "checked_at": "2026-12-25 00:07 KST",
     "matched": 56,
     "total": 56,
     "message": ""
