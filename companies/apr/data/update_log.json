@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:07 KST",
+    "checked_at": "2026-12-26 00:09 KST",
     "corp_code": "01190568",
     "reports_total": 16,
     "new_reports": [],
@@ -15,16 +15,16 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:07 KST",
-    "rows": 687,
-    "last_date": "2026-12-23",
-    "last_close": 296000,
+    "checked_at": "2026-12-26 00:09 KST",
+    "rows": 688,
+    "last_date": "2026-12-24",
+    "last_close": 284000,
     "source": "Yahoo Finance 278470.KS 일봉 (분할 반영 종가)",
     "index": "^KS11"
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:07 KST",
+    "checked_at": "2026-12-26 00:09 KST",
     "spike_days": 30,
     "with_major_disclosure": 6,
     "news_total": 1382,
@@ -34,7 +34,7 @@
   },
   "search": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:07 KST",
+    "checked_at": "2026-12-26 00:09 KST",
     "rows": 627,
     "groups": [
       "에이피알",
@@ -46,8 +46,8 @@
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:07 KST",
-    "new": 2,
+    "checked_at": "2026-12-26 00:09 KST",
+    "new": 0,
     "total": 1382,
     "first": "2026-10-19 14:26",
     "pages": 2,
@@ -55,22 +55,22 @@
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:07 KST",
+    "checked_at": "2026-12-26 00:09 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:07 KST",
-    "rows": 687,
-    "as_of": "2026-12-23",
-    "per": 23.69,
-    "pbr": 16.689
+    "checked_at": "2026-12-26 00:09 KST",
+    "rows": 688,
+    "as_of": "2026-12-24",
+    "per": 22.73,
+    "pbr": 16.013
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:07 KST",
+    "checked_at": "2026-12-26 00:09 KST",
     "matched": 52,
     "total": 52,
     "message": ""

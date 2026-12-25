@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:07 KST",
+    "checked_at": "2026-12-26 00:10 KST",
     "corp_code": "00428321",
     "reports_total": 20,
     "new_reports": [],
@@ -15,16 +15,16 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:07 KST",
-    "rows": 970,
-    "last_date": "2026-12-23",
-    "last_close": 4465,
+    "checked_at": "2026-12-26 00:10 KST",
+    "rows": 971,
+    "last_date": "2026-12-24",
+    "last_close": 4450,
     "source": "Yahoo Finance 101530.KS 일봉 (분할 반영 종가)",
     "index": "^KS11"
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:07 KST",
+    "checked_at": "2026-12-26 00:10 KST",
     "spike_days": 25,
     "with_major_disclosure": 2,
     "news_total": 749,
@@ -34,7 +34,7 @@
   },
   "search": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:07 KST",
+    "checked_at": "2026-12-26 00:10 KST",
     "rows": 833,
     "groups": [
       "해태제과",
@@ -47,31 +47,31 @@
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:07 KST",
-    "new": 1,
+    "checked_at": "2026-12-26 00:10 KST",
+    "new": 0,
     "total": 749,
     "first": "2026-09-21 08:56",
-    "pages": 1,
+    "pages": 2,
     "source": "NAVER API HUB 뉴스 검색 (제목에 회사명 포함 기사만)"
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:07 KST",
+    "checked_at": "2026-12-26 00:10 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:07 KST",
-    "rows": 909,
-    "as_of": "2026-12-23",
-    "per": 5.84,
-    "pbr": 0.375
+    "checked_at": "2026-12-26 00:10 KST",
+    "rows": 910,
+    "as_of": "2026-12-24",
+    "per": 5.82,
+    "pbr": 0.374
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:07 KST",
+    "checked_at": "2026-12-26 00:10 KST",
     "matched": 56,
     "total": 56,
     "message": ""

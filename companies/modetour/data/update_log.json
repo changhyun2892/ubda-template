@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:06 KST",
+    "checked_at": "2026-12-26 00:08 KST",
     "corp_code": "00456218",
     "reports_total": 17,
     "new_reports": [],
@@ -9,7 +9,7 @@
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:06 KST",
+    "checked_at": "2026-12-26 00:08 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
@@ -22,16 +22,16 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:06 KST",
-    "rows": 970,
-    "last_date": "2026-12-23",
-    "last_close": 9370,
+    "checked_at": "2026-12-26 00:08 KST",
+    "rows": 971,
+    "last_date": "2026-12-24",
+    "last_close": 9280,
     "source": "Yahoo Finance 080160.KQ 일봉 (분할 반영 종가)",
     "index": "^KQ11"
   },
   "search": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:06 KST",
+    "checked_at": "2026-12-26 00:08 KST",
     "rows": 418,
     "groups": [
       "모두투어",
@@ -42,8 +42,8 @@
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:06 KST",
-    "new": 9,
+    "checked_at": "2026-12-26 00:08 KST",
+    "new": 0,
     "total": 617,
     "first": "2026-08-07 14:32",
     "pages": 2,
@@ -51,7 +51,7 @@
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:06 KST",
+    "checked_at": "2026-12-26 00:08 KST",
     "spike_days": 21,
     "with_major_disclosure": 1,
     "news_total": 617,
@@ -61,15 +61,15 @@
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:06 KST",
-    "rows": 915,
-    "as_of": "2026-12-23",
-    "per": 44.19,
-    "pbr": 1.837
+    "checked_at": "2026-12-26 00:08 KST",
+    "rows": 916,
+    "as_of": "2026-12-24",
+    "per": 43.76,
+    "pbr": 1.819
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:06 KST",
+    "checked_at": "2026-12-26 00:08 KST",
     "matched": 52,
     "total": 52,
     "message": ""
