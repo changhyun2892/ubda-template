@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:08 KST",
+    "checked_at": "2026-12-26 00:10 KST",
     "corp_code": "00980122",
     "reports_total": 20,
     "new_reports": [],
@@ -15,16 +15,16 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:08 KST",
-    "rows": 970,
-    "last_date": "2026-12-23",
-    "last_close": 23950,
+    "checked_at": "2026-12-26 00:10 KST",
+    "rows": 971,
+    "last_date": "2026-12-24",
+    "last_close": 24200,
     "source": "Yahoo Finance 175330.KS 일봉 (분할 반영 종가)",
     "index": "^KS11"
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:08 KST",
+    "checked_at": "2026-12-26 00:11 KST",
     "spike_days": 28,
     "with_major_disclosure": 3,
     "news_total": 58,
@@ -34,7 +34,7 @@
   },
   "search": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:08 KST",
+    "checked_at": "2026-12-26 00:10 KST",
     "rows": 555,
     "groups": [
       "JB금융지주",
@@ -46,7 +46,7 @@
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:08 KST",
+    "checked_at": "2026-12-26 00:10 KST",
     "new": 0,
     "total": 58,
     "first": "2026-08-13 19:40",
@@ -55,22 +55,22 @@
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:08 KST",
+    "checked_at": "2026-12-26 00:10 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:08 KST",
-    "rows": 757,
-    "as_of": "2026-12-23",
-    "per": 6.06,
-    "pbr": 0.727
+    "checked_at": "2026-12-26 00:11 KST",
+    "rows": 758,
+    "as_of": "2026-12-24",
+    "per": 6.12,
+    "pbr": 0.735
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:08 KST",
+    "checked_at": "2026-12-26 00:10 KST",
     "matched": 50,
     "total": 50,
     "message": ""

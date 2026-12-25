@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:07 KST",
+    "checked_at": "2026-12-26 00:09 KST",
     "corp_code": "01009789",
     "reports_total": 19,
     "new_reports": [],
@@ -15,16 +15,16 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:07 KST",
-    "rows": 970,
-    "last_date": "2026-12-23",
-    "last_close": 351500,
+    "checked_at": "2026-12-26 00:09 KST",
+    "rows": 971,
+    "last_date": "2026-12-24",
+    "last_close": 344000,
     "source": "Yahoo Finance 192820.KS 일봉 (분할 반영 종가)",
     "index": "^KS11"
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:07 KST",
+    "checked_at": "2026-12-26 00:10 KST",
     "spike_days": 40,
     "with_major_disclosure": 15,
     "news_total": 1237,
@@ -34,7 +34,7 @@
   },
   "search": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:07 KST",
+    "checked_at": "2026-12-26 00:09 KST",
     "rows": 418,
     "groups": [
       "코스맥스",
@@ -45,31 +45,31 @@
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:07 KST",
-    "new": 9,
+    "checked_at": "2026-12-26 00:10 KST",
+    "new": 0,
     "total": 1237,
     "first": "2026-10-14 09:16",
-    "pages": 2,
+    "pages": 1,
     "source": "NAVER API HUB 뉴스 검색 (제목에 회사명 포함 기사만)"
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:07 KST",
+    "checked_at": "2026-12-26 00:09 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:07 KST",
-    "rows": 916,
-    "as_of": "2026-12-23",
-    "per": 18.3,
-    "pbr": 6.246
+    "checked_at": "2026-12-26 00:10 KST",
+    "rows": 917,
+    "as_of": "2026-12-24",
+    "per": 17.91,
+    "pbr": 6.112
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:07 KST",
+    "checked_at": "2026-12-26 00:09 KST",
     "matched": 56,
     "total": 56,
     "message": ""
