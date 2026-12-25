@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:05 KST",
+    "checked_at": "2026-12-26 00:08 KST",
     "corp_code": "00105873",
     "reports_total": 16,
     "new_reports": [],
@@ -15,16 +15,16 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:05 KST",
-    "rows": 970,
-    "last_date": "2026-12-23",
-    "last_close": 6980,
+    "checked_at": "2026-12-26 00:08 KST",
+    "rows": 971,
+    "last_date": "2026-12-24",
+    "last_close": 7020,
     "source": "Yahoo Finance 034220.KS 일봉 (분할 반영 종가)",
     "index": "^KS11"
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:06 KST",
+    "checked_at": "2026-12-26 00:08 KST",
     "spike_days": 26,
     "with_major_disclosure": 6,
     "news_total": 794,
@@ -34,7 +34,7 @@
   },
   "search": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:05 KST",
+    "checked_at": "2026-12-26 00:08 KST",
     "rows": 627,
     "groups": [
       "LG디스플레이",
@@ -46,8 +46,8 @@
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:05 KST",
-    "new": 12,
+    "checked_at": "2026-12-26 00:08 KST",
+    "new": 0,
     "total": 794,
     "first": "2026-10-22 14:44",
     "pages": 10,
@@ -55,22 +55,22 @@
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:05 KST",
+    "checked_at": "2026-12-26 00:08 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:06 KST",
-    "rows": 923,
-    "as_of": "2026-12-23",
+    "checked_at": "2026-12-26 00:08 KST",
+    "rows": 924,
+    "as_of": "2026-12-24",
     "per": null,
-    "pbr": 0.56
+    "pbr": 0.564
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:05 KST",
+    "checked_at": "2026-12-26 00:08 KST",
     "matched": 52,
     "total": 56,
     "message": ""

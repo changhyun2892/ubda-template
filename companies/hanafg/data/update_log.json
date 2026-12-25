@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:08 KST",
+    "checked_at": "2026-12-26 00:10 KST",
     "corp_code": "00547583",
     "reports_total": 22,
     "new_reports": [],
@@ -15,16 +15,16 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:08 KST",
-    "rows": 970,
-    "last_date": "2026-12-23",
-    "last_close": 112800,
+    "checked_at": "2026-12-26 00:10 KST",
+    "rows": 971,
+    "last_date": "2026-12-24",
+    "last_close": 113600,
     "source": "Yahoo Finance 086790.KS 일봉 (분할 반영 종가)",
     "index": "^KS11"
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:08 KST",
+    "checked_at": "2026-12-26 00:10 KST",
     "spike_days": 26,
     "with_major_disclosure": 5,
     "news_total": 230,
@@ -34,7 +34,7 @@
   },
   "search": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:08 KST",
+    "checked_at": "2026-12-26 00:10 KST",
     "rows": 836,
     "groups": [
       "하나금융지주",
@@ -47,8 +47,8 @@
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:08 KST",
-    "new": 31,
+    "checked_at": "2026-12-26 00:10 KST",
+    "new": 0,
     "total": 230,
     "first": "2026-10-12 12:22",
     "pages": 2,
@@ -56,22 +56,22 @@
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:08 KST",
+    "checked_at": "2026-12-26 00:10 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:08 KST",
-    "rows": 676,
-    "as_of": "2026-12-23",
-    "per": 7.28,
-    "pbr": 0.668
+    "checked_at": "2026-12-26 00:10 KST",
+    "rows": 677,
+    "as_of": "2026-12-24",
+    "per": 7.33,
+    "pbr": 0.673
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:08 KST",
+    "checked_at": "2026-12-26 00:10 KST",
     "matched": 48,
     "total": 48,
     "message": ""
