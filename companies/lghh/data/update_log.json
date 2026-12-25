@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:05 KST",
+    "checked_at": "2026-12-26 00:08 KST",
     "corp_code": "00356370",
     "reports_total": 16,
     "new_reports": [],
@@ -15,16 +15,16 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:06 KST",
-    "rows": 970,
-    "last_date": "2026-12-23",
-    "last_close": 239000,
+    "checked_at": "2026-12-26 00:08 KST",
+    "rows": 971,
+    "last_date": "2026-12-24",
+    "last_close": 237500,
     "source": "Yahoo Finance 051900.KS 일봉 (분할 반영 종가)",
     "index": "^KS11"
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:06 KST",
+    "checked_at": "2026-12-26 00:08 KST",
     "spike_days": 30,
     "with_major_disclosure": 12,
     "news_total": 1095,
@@ -34,7 +34,7 @@
   },
   "search": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:06 KST",
+    "checked_at": "2026-12-26 00:08 KST",
     "rows": 418,
     "groups": [
       "LG생활건강",
@@ -45,8 +45,8 @@
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:06 KST",
-    "new": 4,
+    "checked_at": "2026-12-26 00:08 KST",
+    "new": 0,
     "total": 1095,
     "first": "2026-11-02 14:18",
     "pages": 5,
@@ -54,22 +54,22 @@
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:06 KST",
+    "checked_at": "2026-12-26 00:08 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:06 KST",
-    "rows": 918,
-    "as_of": "2026-12-23",
+    "checked_at": "2026-12-26 00:08 KST",
+    "rows": 919,
+    "as_of": "2026-12-24",
     "per": null,
-    "pbr": 0.727
+    "pbr": 0.723
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-12-25 00:06 KST",
+    "checked_at": "2026-12-26 00:08 KST",
     "matched": 56,
     "total": 56,
     "message": ""
