@@ -629,3 +629,5 @@ rcept_no,rcept_dt,report_nm,flr_nm,rm,category,viewer_url
 20261209800440,20261209,현금ㆍ현물배당결정(자회사의 주요경영사항),iM금융지주,유,배당,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800440
 20261211800162,20261211,주주명부폐쇄기간또는기준일설정,iM금융지주,유,기타,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800162
 20261211800192,20261211,기타경영사항(자율공시) (배당기준일 안내),iM금융지주,유,배당,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800192
+20261229000494,20261229,주요사항보고서(자기주식취득결정),iM금융지주,,자기주식,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000494
+20261229800641,20261229,주식소각결정,iM금융지주,유,자기주식,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800641
