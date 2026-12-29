@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-29 03:09 KST",
+    "checked_at": "2026-12-30 00:57 KST",
     "corp_code": "00982023",
     "reports_total": 18,
     "new_reports": [],
@@ -15,16 +15,16 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-29 03:09 KST",
-    "rows": 971,
-    "last_date": "2026-12-24",
-    "last_close": 27300,
+    "checked_at": "2026-12-30 00:57 KST",
+    "rows": 972,
+    "last_date": "2026-12-28",
+    "last_close": 26950,
     "source": "Yahoo Finance 257720.KQ 일봉 (분할 반영 종가)",
     "index": "^KQ11"
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-12-29 03:09 KST",
+    "checked_at": "2026-12-30 00:57 KST",
     "spike_days": 40,
     "with_major_disclosure": 13,
     "news_total": 254,
@@ -34,20 +34,20 @@
   },
   "search": {
     "status": "성공",
-    "checked_at": "2026-12-29 03:09 KST",
-    "rows": 627,
+    "checked_at": "2026-12-30 00:57 KST",
+    "rows": 630,
     "groups": [
       "실리콘투",
       "아모레퍼시픽",
       "LG생활건강"
     ],
-    "last_period": "2026-12-21",
+    "last_period": "2026-12-28",
     "source": "NAVER API HUB 검색어 트렌드 (주 단위, 상대 비율)"
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-12-29 03:09 KST",
-    "new": 1,
+    "checked_at": "2026-12-30 00:57 KST",
+    "new": 0,
     "total": 254,
     "first": "2026-08-25 00:46",
     "pages": 10,
@@ -55,22 +55,22 @@
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-12-29 03:09 KST",
+    "checked_at": "2026-12-30 00:57 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-12-29 03:09 KST",
-    "rows": 917,
-    "as_of": "2026-12-24",
-    "per": 11.5,
-    "pbr": 2.744
+    "checked_at": "2026-12-30 00:57 KST",
+    "rows": 918,
+    "as_of": "2026-12-28",
+    "per": 11.35,
+    "pbr": 2.709
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-12-29 03:09 KST",
+    "checked_at": "2026-12-30 00:57 KST",
     "matched": 56,
     "total": 56,
     "message": ""
