@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-29 03:08 KST",
+    "checked_at": "2026-12-30 00:59 KST",
     "corp_code": "00261443",
     "reports_total": 18,
     "new_reports": [],
@@ -15,16 +15,16 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-29 03:08 KST",
-    "rows": 971,
-    "last_date": "2026-12-24",
-    "last_close": 183300,
+    "checked_at": "2026-12-30 00:59 KST",
+    "rows": 972,
+    "last_date": "2026-12-28",
+    "last_close": 184300,
     "source": "Yahoo Finance 036570.KS 일봉 (분할 반영 종가)",
     "index": "^KS11"
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-12-29 03:08 KST",
+    "checked_at": "2026-12-30 01:00 KST",
     "spike_days": 38,
     "with_major_disclosure": 6,
     "news_total": 48,
@@ -34,19 +34,19 @@
   },
   "search": {
     "status": "성공",
-    "checked_at": "2026-12-29 03:08 KST",
-    "rows": 627,
+    "checked_at": "2026-12-30 00:59 KST",
+    "rows": 630,
     "groups": [
       "엔씨소프트",
       "크래프톤",
       "넷마블"
     ],
-    "last_period": "2026-12-21",
+    "last_period": "2026-12-28",
     "source": "NAVER API HUB 검색어 트렌드 (주 단위, 상대 비율)"
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-12-29 03:08 KST",
+    "checked_at": "2026-12-30 00:59 KST",
     "new": 0,
     "total": 48,
     "first": "2026-08-06 12:16",
@@ -55,22 +55,22 @@
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-12-29 03:08 KST",
+    "checked_at": "2026-12-30 00:59 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-12-29 03:08 KST",
-    "rows": 918,
-    "as_of": "2026-12-24",
-    "per": 12.44,
-    "pbr": 1.044
+    "checked_at": "2026-12-30 01:00 KST",
+    "rows": 919,
+    "as_of": "2026-12-28",
+    "per": 12.51,
+    "pbr": 1.049
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-12-29 03:08 KST",
+    "checked_at": "2026-12-30 00:59 KST",
     "matched": 51,
     "total": 51,
     "message": ""
