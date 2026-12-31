@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2026-12-31 00:36 KST",
+    "checked_at": "2027-01-01 00:43 KST",
     "corp_code": "00878915",
     "reports_total": 26,
     "new_reports": [],
@@ -15,16 +15,16 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2026-12-31 00:36 KST",
-    "rows": 973,
-    "last_date": "2026-12-29",
-    "last_close": 16100,
+    "checked_at": "2027-01-01 00:43 KST",
+    "rows": 974,
+    "last_date": "2026-12-30",
+    "last_close": 16150,
     "source": "Yahoo Finance 139130.KS 일봉 (분할 반영 종가)",
     "index": "^KS11"
   },
   "events": {
     "status": "성공",
-    "checked_at": "2026-12-31 00:36 KST",
+    "checked_at": "2027-01-01 00:44 KST",
     "spike_days": 30,
     "with_major_disclosure": 8,
     "news_total": 174,
@@ -34,7 +34,7 @@
   },
   "search": {
     "status": "성공",
-    "checked_at": "2026-12-31 00:36 KST",
+    "checked_at": "2027-01-01 00:43 KST",
     "rows": 558,
     "groups": [
       "iM금융지주",
@@ -46,8 +46,8 @@
   },
   "news": {
     "status": "성공",
-    "checked_at": "2026-12-31 00:36 KST",
-    "new": 4,
+    "checked_at": "2027-01-01 00:43 KST",
+    "new": 0,
     "total": 174,
     "first": "2026-10-13 07:00",
     "pages": 10,
@@ -55,22 +55,22 @@
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2026-12-31 00:36 KST",
+    "checked_at": "2027-01-01 00:43 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2026-12-31 00:36 KST",
-    "rows": 760,
-    "as_of": "2026-12-29",
-    "per": 5.9,
-    "pbr": 0.398
+    "checked_at": "2027-01-01 00:44 KST",
+    "rows": 761,
+    "as_of": "2026-12-30",
+    "per": 5.92,
+    "pbr": 0.399
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2026-12-31 00:36 KST",
+    "checked_at": "2027-01-01 00:43 KST",
     "matched": 48,
     "total": 48,
     "message": ""
