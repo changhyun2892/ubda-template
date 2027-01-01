@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2027-01-01 00:44 KST",
+    "checked_at": "2027-01-02 01:02 KST",
     "corp_code": "00252135",
     "reports_total": 18,
     "new_reports": [],
@@ -15,7 +15,7 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2027-01-01 00:44 KST",
+    "checked_at": "2027-01-02 01:02 KST",
     "rows": 974,
     "last_date": "2026-12-30",
     "last_close": 142000,
@@ -24,7 +24,7 @@
   },
   "events": {
     "status": "성공",
-    "checked_at": "2027-01-01 00:44 KST",
+    "checked_at": "2027-01-02 01:02 KST",
     "spike_days": 40,
     "with_major_disclosure": 6,
     "news_total": 195,
@@ -34,7 +34,7 @@
   },
   "search": {
     "status": "성공",
-    "checked_at": "2027-01-01 00:44 KST",
+    "checked_at": "2027-01-02 01:02 KST",
     "rows": 630,
     "groups": [
       "주성엔지니어링",
@@ -46,8 +46,8 @@
   },
   "news": {
     "status": "성공",
-    "checked_at": "2027-01-01 00:44 KST",
-    "new": 1,
+    "checked_at": "2027-01-02 01:02 KST",
+    "new": 0,
     "total": 195,
     "first": "2026-11-05 10:44",
     "pages": 10,
@@ -55,14 +55,14 @@
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2027-01-01 00:44 KST",
+    "checked_at": "2027-01-02 01:02 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2027-01-01 00:44 KST",
+    "checked_at": "2027-01-02 01:02 KST",
     "rows": 921,
     "as_of": "2026-12-30",
     "per": 234.56,
@@ -70,7 +70,7 @@
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2027-01-01 00:44 KST",
+    "checked_at": "2027-01-02 01:02 KST",
     "matched": 52,
     "total": 52,
     "message": ""

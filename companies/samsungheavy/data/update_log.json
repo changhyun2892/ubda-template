@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2027-01-01 00:45 KST",
+    "checked_at": "2027-01-02 01:03 KST",
     "corp_code": "00126478",
     "reports_total": 19,
     "new_reports": [],
@@ -15,7 +15,7 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2027-01-01 00:45 KST",
+    "checked_at": "2027-01-02 01:03 KST",
     "rows": 974,
     "last_date": "2026-12-30",
     "last_close": 15910,
@@ -24,7 +24,7 @@
   },
   "events": {
     "status": "성공",
-    "checked_at": "2027-01-01 00:45 KST",
+    "checked_at": "2027-01-02 01:03 KST",
     "spike_days": 34,
     "with_major_disclosure": 9,
     "news_total": 1183,
@@ -34,7 +34,7 @@
   },
   "search": {
     "status": "성공",
-    "checked_at": "2027-01-01 00:45 KST",
+    "checked_at": "2027-01-02 01:03 KST",
     "rows": 623,
     "groups": [
       "삼성중공업",
@@ -46,8 +46,8 @@
   },
   "news": {
     "status": "성공",
-    "checked_at": "2027-01-01 00:45 KST",
-    "new": 3,
+    "checked_at": "2027-01-02 01:03 KST",
+    "new": 0,
     "total": 1183,
     "first": "2026-10-29 13:34",
     "pages": 10,
@@ -55,14 +55,14 @@
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2027-01-01 00:45 KST",
+    "checked_at": "2027-01-02 01:03 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2027-01-01 00:45 KST",
+    "checked_at": "2027-01-02 01:03 KST",
     "rows": 929,
     "as_of": "2026-12-30",
     "per": 15.2,
@@ -70,7 +70,7 @@
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2027-01-01 00:45 KST",
+    "checked_at": "2027-01-02 01:03 KST",
     "matched": 55,
     "total": 55,
     "message": ""

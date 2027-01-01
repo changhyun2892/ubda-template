@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2027-01-01 00:42 KST",
+    "checked_at": "2027-01-02 01:01 KST",
     "corp_code": "01061327",
     "reports_total": 16,
     "new_reports": [],
@@ -15,7 +15,7 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2027-01-01 00:42 KST",
+    "checked_at": "2027-01-02 01:01 KST",
     "rows": 974,
     "last_date": "2026-12-30",
     "last_close": 26450,
@@ -24,7 +24,7 @@
   },
   "events": {
     "status": "성공",
-    "checked_at": "2027-01-01 00:43 KST",
+    "checked_at": "2027-01-02 01:01 KST",
     "spike_days": 40,
     "with_major_disclosure": 12,
     "news_total": 420,
@@ -34,7 +34,7 @@
   },
   "search": {
     "status": "성공",
-    "checked_at": "2027-01-01 00:42 KST",
+    "checked_at": "2027-01-02 01:01 KST",
     "rows": 420,
     "groups": [
       "클래시스",
@@ -45,7 +45,7 @@
   },
   "news": {
     "status": "성공",
-    "checked_at": "2027-01-01 00:42 KST",
+    "checked_at": "2027-01-02 01:01 KST",
     "new": 0,
     "total": 420,
     "first": "2026-06-04 06:02",
@@ -54,14 +54,14 @@
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2027-01-01 00:42 KST",
+    "checked_at": "2027-01-02 01:01 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2027-01-01 00:43 KST",
+    "checked_at": "2027-01-02 01:01 KST",
     "rows": 920,
     "as_of": "2026-12-30",
     "per": 15.55,
@@ -69,7 +69,7 @@
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2027-01-01 00:42 KST",
+    "checked_at": "2027-01-02 01:01 KST",
     "matched": 56,
     "total": 56,
     "message": ""
