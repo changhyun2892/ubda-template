@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2027-01-01 00:42 KST",
+    "checked_at": "2027-01-02 01:00 KST",
     "corp_code": "01350869",
     "reports_total": 21,
     "new_reports": [],
@@ -15,7 +15,7 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2027-01-01 00:42 KST",
+    "checked_at": "2027-01-02 01:00 KST",
     "rows": 974,
     "last_date": "2026-12-30",
     "last_close": 30000,
@@ -24,7 +24,7 @@
   },
   "events": {
     "status": "성공",
-    "checked_at": "2027-01-01 00:42 KST",
+    "checked_at": "2027-01-02 01:00 KST",
     "spike_days": 28,
     "with_major_disclosure": 8,
     "news_total": 181,
@@ -34,7 +34,7 @@
   },
   "search": {
     "status": "성공",
-    "checked_at": "2027-01-01 00:42 KST",
+    "checked_at": "2027-01-02 01:00 KST",
     "rows": 840,
     "groups": [
       "우리금융지주",
@@ -47,7 +47,7 @@
   },
   "news": {
     "status": "성공",
-    "checked_at": "2027-01-01 00:42 KST",
+    "checked_at": "2027-01-02 01:00 KST",
     "new": 0,
     "total": 181,
     "first": "2026-10-23 16:21",
@@ -56,14 +56,14 @@
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2027-01-01 00:42 KST",
+    "checked_at": "2027-01-02 01:00 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2027-01-01 00:42 KST",
+    "checked_at": "2027-01-02 01:00 KST",
     "rows": 680,
     "as_of": "2026-12-30",
     "per": 7.31,
@@ -71,7 +71,7 @@
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2027-01-01 00:42 KST",
+    "checked_at": "2027-01-02 01:00 KST",
     "matched": 50,
     "total": 50,
     "message": ""

@@ -1,7 +1,7 @@
 {
   "dart": {
     "status": "성공",
-    "checked_at": "2027-01-01 00:45 KST",
+    "checked_at": "2027-01-02 01:03 KST",
     "corp_code": "00141529",
     "reports_total": 17,
     "new_reports": [],
@@ -9,7 +9,7 @@
   },
   "stock": {
     "status": "성공",
-    "checked_at": "2027-01-01 00:45 KST",
+    "checked_at": "2027-01-02 01:03 KST",
     "rows": 974,
     "last_date": "2026-12-30",
     "last_close": 320000,
@@ -24,7 +24,7 @@
   },
   "events": {
     "status": "성공",
-    "checked_at": "2027-01-01 00:45 KST",
+    "checked_at": "2027-01-02 01:03 KST",
     "spike_days": 29,
     "with_major_disclosure": 3,
     "news_total": 1608,
@@ -34,7 +34,7 @@
   },
   "search": {
     "status": "성공",
-    "checked_at": "2027-01-01 00:45 KST",
+    "checked_at": "2027-01-02 01:03 KST",
     "rows": 1050,
     "groups": [
       "오뚜기",
@@ -48,7 +48,7 @@
   },
   "news": {
     "status": "성공",
-    "checked_at": "2027-01-01 00:45 KST",
+    "checked_at": "2027-01-02 01:03 KST",
     "new": 0,
     "total": 1608,
     "first": "2026-10-28 17:52",
@@ -57,14 +57,14 @@
   },
   "shares": {
     "status": "성공",
-    "checked_at": "2027-01-01 00:45 KST",
+    "checked_at": "2027-01-02 01:03 KST",
     "new_share_reports": 0,
     "new_dividend_reports": 0,
     "new_owner_reports": 0
   },
   "valuation": {
     "status": "성공",
-    "checked_at": "2027-01-01 00:45 KST",
+    "checked_at": "2027-01-02 01:03 KST",
     "rows": 921,
     "as_of": "2026-12-30",
     "per": 19.99,
@@ -72,7 +72,7 @@
   },
   "fincheck": {
     "status": "성공",
-    "checked_at": "2027-01-01 00:45 KST",
+    "checked_at": "2027-01-02 01:03 KST",
     "matched": 56,
     "total": 56,
     "message": ""
